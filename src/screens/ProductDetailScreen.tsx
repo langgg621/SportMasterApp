@@ -175,7 +175,9 @@ export default function ProductDetailScreen({ route, navigation }: { route: any;
       {/* THANH THANH TOÁN NỔI */}
       <View style={styles.footer}>
         <View style={styles.footerContent}>
-          <Text style={styles.footerPrice}>{finalPrice} ₽</Text>
+          <TouchableOpacity style={styles.addToCartBtn} onPress={() => navigation.navigate('Checkout')}>
+            <Text style={styles.addToCartText}>К оформлению</Text>
+          </TouchableOpacity>
           <TouchableOpacity style={styles.addToCartBtn} onPress={handleAddToCart} disabled={adding}>
             {adding ? <ActivityIndicator color="#fff" /> : <Text style={styles.addToCartText}>В корзину</Text>}
           </TouchableOpacity>

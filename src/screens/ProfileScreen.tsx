@@ -119,7 +119,9 @@ export default function ProfileScreen({ navigation }: { navigation: any }) {
           </View>
 
           <View style={styles.bottomSheetWrapper}>
-            <View style={styles.handleWrapper}><View style={styles.dragHandle} /></View>
+            <View style={styles.handleWrapper}>
+            <View style={styles.dragHandle} />
+          </View>
                         
             // Trong ProfileScreen.tsx, tìm đến đoạn render menu:
             <View style={styles.menuList}>

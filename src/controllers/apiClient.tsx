@@ -1,9 +1,4 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
-
-// ⚠️ QUAN TRỌNG: Thay đổi IP này
-// - Nếu chạy máy ảo Android (Android Studio): dùng 'http://10.0.2.2:3000/api'
-// - Nếu chạy iOS Simulator: dùng 'http://localhost:3000/api'
-// - Nếu chạy trên điện thoại thật (Expo Go): dùng IP mạng LAN của máy tính (VD: 'http://192.168.1.15:3000/api')
 const BASE_URL = 'http://10.0.2.2:3000/api';
 
 const getHeaders = async (isFormData = false) => {
