@@ -1,6 +1,6 @@
-import React, { useState, useEffect, useMemo } from 'react';
+import React, { useState, useEffect, useMemo, useRef } from 'react';
 import {
-  View, Text, StyleSheet, ScrollView, TouchableOpacity, Modal, ActivityIndicator
+  View, Text, StyleSheet, ScrollView, TouchableOpacity, Modal
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { Ionicons, MaterialCommunityIcons } from '@expo/vector-icons';
@@ -8,34 +8,37 @@ import { Ionicons, MaterialCommunityIcons } from '@expo/vector-icons';
 import { useCart } from '../hooks/useCart';
 import { useFloatingNav } from '../hooks/useFloatingNav';
 import { productController } from '../controllers/productController';
-import {systemKeyController} from '../controllers/systemKeyController'; // Import API Lấy Chip
+import { systemKeyController } from '../controllers/systemKeyController';
 import { Product } from '../models';
 import { SystemKey } from '../models/systemKey';
 import FloatingNavBar from '../components/FloatingNavBar';
 import { ProductCard } from '../components/ProductCard';
+import { LoadingView } from '../components/LoadingView';
+import { ErrorView } from '../components/ErrorView';
+import { EmptyResults } from '../components/EmptyResults';
 
-export default function SearchResultScreen({ route, navigation }: { route: any; navigation: any }) {  
+export default function SearchResultScreen({ route, navigation }: { route: any; navigation: any }) {
   const keyword = route?.params?.keyword || '';
-  // Lấy các filter được truyền từ FilterScreen sang
   const passedFilters = useMemo(
-  () => route?.params?.filters || {},
-  [route?.params?.filters]
-);
+    () => route?.params?.filters || {},
+    [route?.params?.filters]
+  );
 
   const { addToCart } = useCart();
   const floatingNav = useFloatingNav(navigation);
-  
+
   const [currentSort, setCurrentSort] = useState('newest');
   const [productList, setProductList] = useState<Product[]>([]);
   const [loading, setLoading] = useState(true);
+  const [error, setError] = useState<string | null>(null);
+  const [hasLoaded, setHasLoaded] = useState(false);
+  const requestId = useRef(0);
   const [isSortModalVisible, setIsSortModalVisible] = useState(false);
 
-  // State cho Sort và Chip (Lấy từ API)
   const [sortOptions, setSortOptions] = useState<SystemKey[]>([]);
   const [filterChips, setFilterChips] = useState<SystemKey[]>([]);
   const [activeFilter, setActiveFilter] = useState<string | null>(null);
 
-  // Lấy danh sách Sort và Chip từ DB
   useEffect(() => {
     const fetchSystemKeys = async () => {
       try {
@@ -45,39 +48,34 @@ export default function SearchResultScreen({ route, navigation }: { route: any; 
         ]);
         setSortOptions(sorts || []);
         setFilterChips(filters || []);
-      } catch (error) {
-        console.error('Lỗi khi lấy dữ liệu Sort/Filter:', error);
+      } catch (err) {
+        console.error('Lỗi khi lấy dữ liệu Sort/Filter:', err);
       }
     };
 
     fetchSystemKeys();
   }, []);
 
-  // Hàm gọi API lấy sản phẩm
   const fetchProducts = async () => {
+    const myId = ++requestId.current; // đánh số mỗi lần gọi
     setLoading(true);
+    setError(null);
     try {
-      const queryParams: any = {
-        keyword,
-        sortBy: currentSort,
-        ...passedFilters // Gộp các bộ lọc từ FilterScreen
-      };
-
-      // Xử lý logic lọc cho Chip (nếu có)
-      if (activeFilter === 'FILTER_PRICE') queryParams.maxPrice = 5000; 
-      // Thêm các logic lọc khác cho Chip tại đây
-
+      const queryParams: any = { keyword, sortBy: currentSort, ...passedFilters };
+      if (activeFilter === 'FILTER_PRICE') queryParams.maxPrice = 5000;
       const queryString = new URLSearchParams(queryParams as any).toString();
       const res = await productController.getAll(queryString);
+      if (myId !== requestId.current) return; // đã có lần gọi mới hơn -> bỏ kết quả cũ
       setProductList(res.items || []);
-    } catch (error) {
-      console.error(error);
+      setHasLoaded(true);
+    } catch (e: any) {
+      if (myId !== requestId.current) return;
+      setError(e?.message || 'Не удалось загрузить товары');
     } finally {
-      setLoading(false);
+      if (myId === requestId.current) setLoading(false);
     }
   };
 
-  // Gọi lại API khi Sort, Filter truyền sang, hoặc Chip thay đổi
   useEffect(() => {
     fetchProducts();
   }, [keyword, currentSort, passedFilters, activeFilter]);
@@ -93,8 +91,8 @@ export default function SearchResultScreen({ route, navigation }: { route: any; 
     try {
       await addToCart(product.id, firstSize, product.colors?.[0]?.colorID || null, 1);
       alert('Добавлено в корзину!');
-    } catch (error: any) {
-      alert(error.message);
+    } catch (err: any) {
+      alert(err.message);
     }
   };
 
@@ -105,7 +103,7 @@ export default function SearchResultScreen({ route, navigation }: { route: any; 
         <TouchableOpacity onPress={() => navigation.goBack()} style={styles.backBtn}>
           <Ionicons name="arrow-back" size={22} color="#111" />
         </TouchableOpacity>
-        
+
         <TouchableOpacity style={styles.searchBarBox} onPress={() => navigation.goBack()}>
           <Ionicons name="search-outline" size={16} color="#8e8e93" style={{ marginRight: 6 }} />
           <Text style={styles.searchText} numberOfLines={1}>{keyword || 'Поиск'}</Text>
@@ -121,36 +119,35 @@ export default function SearchResultScreen({ route, navigation }: { route: any; 
         <View style={styles.titleSection}>
           <View style={styles.rowBetween}>
             <Text style={styles.screenMainTitle}>{keyword || 'Результаты'}</Text>
-          </View>  
+          </View>
           <View style={styles.rowBetween}>
-            <Text style={styles.totalCountText}>{`${productList.length} товаров`}</Text>
+            <Text style={styles.totalCountText}>
+              {loading || error ? '' : `${productList.length} товаров`}
+            </Text>
           </View>
         </View>
 
         {/* Filter Bar */}
         <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={styles.filterScroll}>
-          {/* Nút Sort */}
-          <TouchableOpacity 
-            style={[styles.iconButton, currentSort !== 'newest' && styles.iconButtonActive]} 
+          <TouchableOpacity
+            style={[styles.iconButton, currentSort !== 'newest' && styles.iconButtonActive]}
             onPress={() => setIsSortModalVisible(true)}
           >
-            <MaterialCommunityIcons name="sort-variant" size={24} color={currentSort !== 'newest' ? '#fff' : '#111'} />      
+            <MaterialCommunityIcons name="sort-variant" size={24} color={currentSort !== 'newest' ? '#fff' : '#111'} />
           </TouchableOpacity>
 
-          {/* Nút Mở Màn Hình Lọc */}
-          <TouchableOpacity 
+          <TouchableOpacity
             style={styles.iconButton}
             onPress={() => navigation.navigate('Filter', { keyword, currentResults: productList })}
           >
             <Ionicons name="options-outline" size={20} color="#111" />
           </TouchableOpacity>
 
-          {/* Render Chip từ API */}
           {filterChips.map((chip) => {
             const isActive = activeFilter === chip.codeValue;
             return (
-              <TouchableOpacity 
-                key={chip.id} 
+              <TouchableOpacity
+                key={chip.id}
                 style={[styles.filterChipItem, isActive && styles.filterChipActive]}
                 onPress={() => setActiveFilter(isActive ? null : chip.codeValue)}
               >
@@ -164,7 +161,11 @@ export default function SearchResultScreen({ route, navigation }: { route: any; 
 
         {/* Product Grid List */}
         {loading ? (
-          <ActivityIndicator size="large" style={{ marginTop: 50 }} />
+          <LoadingView text="Ищем товары..." />
+        ) : error ? (
+          <ErrorView message={error} onRetry={fetchProducts} />
+        ) : hasLoaded && productList.length === 0 ? (
+          <EmptyResults />
         ) : (
           <View style={styles.productGrid}>
             {productList.map((item) => (
@@ -175,9 +176,6 @@ export default function SearchResultScreen({ route, navigation }: { route: any; 
                 onAddToCart={() => handleQuickAdd(item)}
               />
             ))}
-            {productList.length === 0 && (
-              <Text style={{ textAlign: 'center', width: '100%', marginTop: 40, color: '#888' }}>Ничего не найдено</Text>
-            )}
           </View>
         )}
       </ScrollView>

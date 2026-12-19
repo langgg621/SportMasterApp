@@ -27,5 +27,9 @@ export const userController = {
   getProfileMenu: async (): Promise<ProfileMenuItem[]> => {
     const res = await apiClient.get('/profile/menu');
     return res.data;
-  }
+  },
+  getUnreadChatCount: async (userId = 'me'): Promise<number> => {
+  const res = await apiClient.get(`/chat/${userId}/unread`);
+  return Number(res?.data?.count ?? res?.data ?? 0);
+},
 };

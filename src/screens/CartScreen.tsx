@@ -19,12 +19,12 @@ const PAYMENT_METHODS = [
 export default function CartScreen({ navigation }: { navigation: any }) {
   const { items: cartItems, totalCount, removeItem, updateQuantity, addToCart } = useCart();
   const { user } = useAuth();
-  
+
   const [isFooterVisible, setIsFooterVisible] = useState(true);
   const [selectedItems, setSelectedItems] = useState<{ [key: string]: boolean }>({});
   const [useBonus, setUseBonus] = useState(true);
   const [promoCode, setPromoCode] = useState('');
-  
+
   const [quantityModalVisible, setQuantityModalVisible] = useState(false);
   const [editingItem, setEditingItem] = useState<any>(null);
   const [tempQuantity, setTempQuantity] = useState<number>(1);
@@ -35,13 +35,75 @@ export default function CartScreen({ navigation }: { navigation: any }) {
     productController.getByFlag('new_collection', 4).then(setHitProducts).catch(console.error);
   }, []);
 
+  const normalizedCartItems = useMemo(() => {
+    return (cartItems || []).map((item: any, idx: number) => {
+      const prod = item.product || item.Product || {};
+      const quantity = Math.max(1, Number(item.quantity ?? item.Quantity ?? 1) || 1);
+      const unitPrice =
+        Number(
+          item.unitPrice ??
+            item.UnitPrice ??
+            item.price ??
+            item.Price ??
+            item.salePrice ??
+            item.SalePrice ??
+            prod.salePrice ??
+            prod.SalePrice ??
+            prod.price ??
+            prod.Price ??
+            0
+        ) || 0;
+
+      const rawLineTotal = item.lineTotal ?? item.LineTotal;
+      const lineTotal =
+        rawLineTotal !== undefined && rawLineTotal !== null && Number(rawLineTotal) > 0
+          ? Number(rawLineTotal)
+          : unitPrice * quantity;
+
+      const prodImages = Array.isArray(prod.images) ? prod.images : Array.isArray(prod.image) ? prod.image : [];
+      const itemImages = Array.isArray(item.images) ? item.images : Array.isArray(item.image) ? item.image : [];
+      const imageUrl =
+        (typeof item.imageUrl === 'string' && item.imageUrl) ||
+        (typeof item.ImageUrl === 'string' && item.ImageUrl) ||
+        (typeof item.image_url === 'string' && item.image_url) ||
+        (typeof item.image === 'string' && item.image) ||
+        itemImages[0] ||
+        (typeof prod.imageUrl === 'string' && prod.imageUrl) ||
+        (typeof prod.ImageUrl === 'string' && prod.imageUrl) ||
+        (typeof prod.image === 'string' && prod.image) ||
+        prodImages[0] ||
+        '';
+
+      return {
+        ...item,
+        id: String(item.id ?? item.cartItemId ?? item.CartItemID ?? `ci_${idx}`),
+        quantity,
+        unitPrice,
+        lineTotal,
+        imageUrl,
+        productName:
+          item.productName ||
+          item.ProductName ||
+          item.name ||
+          item.Name ||
+          prod.name ||
+          prod.productName ||
+          'Товар',
+        colorName: item.colorName || item.ColorName || item.color || prod.colorName || 'Черный',
+        sizeName: item.sizeName || item.SizeName || item.size || prod.sizeName || '',
+      };
+    });
+  }, [cartItems]);
+
   useEffect(() => {
     setSelectedItems((prev) => {
       const next: { [key: string]: boolean } = {};
-      cartItems.forEach((item: any) => { next[item.id] = prev[item.id] !== undefined ? prev[item.id] : true; });
+      normalizedCartItems.forEach((item: any) => {
+        next[item.id] = prev[item.id] !== undefined ? prev[item.id] : true;
+      });
       return next;
     });
-  }, [cartItems]);
+  }, [normalizedCartItems]);
 
   const handleScroll = (event: any) => {
     const { layoutMeasurement, contentOffset, contentSize } = event.nativeEvent;
@@ -50,16 +112,21 @@ export default function CartScreen({ navigation }: { navigation: any }) {
   };
 
   const toggleSelectItem = (id: string) => setSelectedItems((prev) => ({ ...prev, [id]: !prev[id] }));
-  const isAllSelected = cartItems.length > 0 && cartItems.every((item: any) => selectedItems[item.id]);
+  const isAllSelected =
+    normalizedCartItems.length > 0 && normalizedCartItems.every((item: any) => selectedItems[item.id]);
   const toggleSelectAll = () => {
     const nextState = !isAllSelected;
     const newSelected: { [key: string]: boolean } = {};
-    cartItems.forEach((item: any) => { newSelected[item.id] = nextState; });
+    normalizedCartItems.forEach((item: any) => {
+      newSelected[item.id] = nextState;
+    });
     setSelectedItems(newSelected);
   };
 
   const handleDeleteSelected = async () => {
-    for (const item of cartItems) { if (selectedItems[item.id]) await removeItem(item.id); }
+    for (const item of normalizedCartItems) {
+      if (selectedItems[item.id]) await removeItem(item.id);
+    }
   };
 
   const handleSaveQuantity = async () => {
@@ -67,13 +134,16 @@ export default function CartScreen({ navigation }: { navigation: any }) {
       try {
         await updateQuantity(editingItem.id, tempQuantity);
         setQuantityModalVisible(false);
-      } catch (error: any) { alert(error.message); }
+      } catch (error: any) {
+        alert(error.message);
+      }
     }
   };
 
-  const selectedCartItems = cartItems.filter((i: any) => selectedItems[i.id]);
+  const selectedCartItems = normalizedCartItems.filter((i: any) => selectedItems[i.id]);
   const totalSelectedPrice = selectedCartItems.reduce((sum, item) => sum + (item.lineTotal || 0), 0);
   const bonusEarned = Math.floor(totalSelectedPrice * 0.05);
+  const effectiveCount = Math.max(totalCount || 0, normalizedCartItems.length);
 
   return (
     <SafeAreaView style={styles.container} edges={['top']}>
@@ -82,10 +152,10 @@ export default function CartScreen({ navigation }: { navigation: any }) {
         <TouchableOpacity style={styles.shareBtn}><Feather name="share" size={20} color="#111" /></TouchableOpacity>
       </View>
 
-      <ScrollView 
-        contentContainerStyle={{ paddingBottom: 160 }} 
-        showsVerticalScrollIndicator={false} 
-        onScroll={handleScroll} 
+      <ScrollView
+        contentContainerStyle={{ paddingBottom: 160 }}
+        showsVerticalScrollIndicator={false}
+        onScroll={handleScroll}
         scrollEventThrottle={400}
       >
         {/* Địa chỉ & Banner giao hàng */}
@@ -95,14 +165,14 @@ export default function CartScreen({ navigation }: { navigation: any }) {
             <Text style={styles.locationText} numberOfLines={1}>{user?.address || 'Томск, Буяновский переулок, 3А'}</Text>
             <Ionicons name="chevron-forward" size={16} color="#888" />
           </TouchableOpacity>
-          
+
           <View style={styles.freeShipBanner}>
-            <Text style={styles.freeShipText}>Ура! Для вас <Text style={{color: '#00a651', fontWeight: 'bold'}}>бесплатная доставка</Text></Text>
+            <Text style={styles.freeShipText}>Ура! Для вас <Text style={{ color: '#00a651', fontWeight: 'bold' }}>бесплатная доставка</Text></Text>
             <Ionicons name="chevron-forward" size={16} color="#888" />
           </View>
         </View>
 
-        {totalCount === 0 ? (
+        {effectiveCount === 0 ? (
           <View style={styles.emptyContainer}>
             <Text style={styles.emptyTitle}>Вы пока не добавили товары</Text>
             <TouchableOpacity style={styles.startShoppingBtn} onPress={() => navigation.navigate('CatelogyTab')}>
@@ -125,28 +195,39 @@ export default function CartScreen({ navigation }: { navigation: any }) {
             </View>
 
             {/* Danh sách sản phẩm */}
-            {cartItems.map((item: any) => {
+            {normalizedCartItems.map((item: any) => {
               const isChecked = !!selectedItems[item.id];
               return (
                 <View key={item.id} style={styles.cartCard}>
                   <TouchableOpacity style={[styles.checkbox, isChecked && styles.checkboxChecked]} onPress={() => toggleSelectItem(item.id)}>
                     {isChecked && <Ionicons name="checkmark" size={14} color="#fff" />}
                   </TouchableOpacity>
-                  
-                  <Image source={{ uri: item.imageUrl }} style={styles.cardImg} />
+
+                  {item.imageUrl ? (
+                    <Image source={{ uri: item.imageUrl }} style={styles.cardImg} />
+                  ) : (
+                    <View style={styles.cardImg} />
+                  )}
 
                   <View style={{ flex: 1, marginLeft: 10 }}>
                     <View style={styles.itemHeaderRow}>
                       <Text style={styles.cardTitle} numberOfLines={2}>{item.productName}</Text>
                       <TouchableOpacity><Ionicons name="ellipsis-horizontal" size={18} color="#888" /></TouchableOpacity>
                     </View>
-                    
+
                     <Text style={styles.cardMeta}>Цвет: {item.colorName || 'Черный'}</Text>
                     <Text style={styles.cardMeta}>Размер: {item.sizeName}</Text>
 
                     <View style={styles.priceQtyRow}>
-                      <Text style={styles.cardPrice}>{item.lineTotal?.toLocaleString()} ₽</Text>
-                      <TouchableOpacity style={styles.qtyDropdownBtn} onPress={() => { setEditingItem(item); setTempQuantity(item.quantity); setQuantityModalVisible(true); }}>
+                      <Text style={styles.cardPrice}>{(item.lineTotal || 0).toLocaleString()} ₽</Text>
+                      <TouchableOpacity
+                        style={styles.qtyDropdownBtn}
+                        onPress={() => {
+                          setEditingItem(item);
+                          setTempQuantity(item.quantity);
+                          setQuantityModalVisible(true);
+                        }}
+                      >
                         <Text style={styles.qtyDropdownBtnText}>{item.quantity}</Text>
                         <Ionicons name="chevron-down" size={16} color="#111" />
                       </TouchableOpacity>
@@ -166,7 +247,13 @@ export default function CartScreen({ navigation }: { navigation: any }) {
             {/* Mã giảm giá & Tính tiền */}
             <View style={{ marginTop: 16 }}>
               <View style={styles.promoInputBox}>
-                <TextInput placeholder="Введите промокод" placeholderTextColor="#888" style={styles.promoInput} value={promoCode} onChangeText={setPromoCode} />
+                <TextInput
+                  placeholder="Введите промокод"
+                  placeholderTextColor="#888"
+                  style={styles.promoInput}
+                  value={promoCode}
+                  onChangeText={setPromoCode}
+                />
               </View>
 
               <View style={styles.summaryTableCard}>
@@ -185,7 +272,7 @@ export default function CartScreen({ navigation }: { navigation: any }) {
                 {PAYMENT_METHODS.map((method) => (
                   <TouchableOpacity key={method.id} style={styles.paymentMethodCard}>
                     <View style={styles.paymentIconBox}>
-                      {method.id === 'split' && <Text style={{color: '#005bff', fontWeight: 'bold'}}>LP</Text>}
+                      {method.id === 'split' && <Text style={{ color: '#005bff', fontWeight: 'bold' }}>LP</Text>}
                       {method.id === 'plait' && <MaterialCommunityIcons name="credit-card-outline" size={24} color="#005bff" />}
                       {method.id === 'sberbank' && <MaterialCommunityIcons name="bank-outline" size={24} color="#005bff" />}
                     </View>
@@ -211,7 +298,7 @@ export default function CartScreen({ navigation }: { navigation: any }) {
       </ScrollView>
 
       {/* THANH THANH TOÁN NỔI (Floating Footer) */}
-      {totalCount > 0 && totalSelectedPrice > 0 && isFooterVisible && (
+      {effectiveCount > 0 && totalSelectedPrice > 0 && isFooterVisible && (
         <View style={styles.floatingFooterPill}>
           <Text style={styles.pillPrice}>{totalSelectedPrice.toLocaleString()} ₽</Text>
           <TouchableOpacity style={styles.checkoutBtn} onPress={() => navigation.navigate('Checkout')}>
@@ -221,7 +308,13 @@ export default function CartScreen({ navigation }: { navigation: any }) {
       )}
 
       {/* Modal chọn số lượng */}
-      <CartQuantityModal visible={quantityModalVisible} currentQty={tempQuantity} onSelectQty={setTempQuantity} onClose={() => setQuantityModalVisible(false)} onSave={handleSaveQuantity} />
+      <CartQuantityModal
+        visible={quantityModalVisible}
+        currentQty={tempQuantity}
+        onSelectQty={setTempQuantity}
+        onClose={() => setQuantityModalVisible(false)}
+        onSave={handleSaveQuantity}
+      />
     </SafeAreaView>
   );
 }
@@ -267,7 +360,7 @@ const styles = StyleSheet.create({
   summaryValue: { fontSize: 15, color: '#666' },
   summaryBoldLabel: { fontSize: 16, fontWeight: 'bold', color: '#111' },
   summaryBoldValue: { fontSize: 16, fontWeight: 'bold', color: '#111' },
-  
+
   // Phương thức thanh toán
   paymentMethodsSection: { marginBottom: 20 },
   paymentMethodCard: { flexDirection: 'row', alignItems: 'flex-start', paddingVertical: 16, borderBottomWidth: 1, borderBottomColor: '#f0f0f0' },
@@ -277,7 +370,7 @@ const styles = StyleSheet.create({
   tagAvailable: { backgroundColor: '#00c853', paddingHorizontal: 6, paddingVertical: 2, borderRadius: 4 },
   tagAvailableText: { fontSize: 11, fontWeight: 'bold', color: '#fff' },
   linkText: { fontSize: 14, color: '#005bff', marginTop: 8 },
-  
+
   fullCheckoutBtn: { backgroundColor: '#005bff', height: 54, borderRadius: 12, justifyContent: 'center', alignItems: 'center', marginBottom: 30 },
   fullCheckoutText: { color: '#fff', fontSize: 16, fontWeight: 'bold' },
 

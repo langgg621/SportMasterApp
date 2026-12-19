@@ -1,5 +1,6 @@
 import { useState, useEffect, useCallback } from 'react';
 import AsyncStorage from '@react-native-async-storage/async-storage';
+import { USE_MOCK } from '../config';
 import { cartController } from '../controllers/cartController';
 import { CartItem } from '../models';
 
@@ -27,20 +28,22 @@ export const useCart = () => {
   };
 
   // 1. Lấy giỏ hàng từ API
-    const fetchCart = useCallback(async () => {
+  const fetchCart = useCallback(async () => {
     try {
       setLoading(true);
-      
-      // 1. KIỂM TRA TOKEN TRƯỚC KHI GỌI API
-      const token = await AsyncStorage.getItem('@SportMaster:token');
-      if (!token) {
-        updateGlobalCart([]); // Nếu không có token -> Giỏ hàng rỗng
-        return; 
+
+      // 1. KIỂM TRA TOKEN TRƯỚC KHI GỌI API (bỏ qua khi bật USE_MOCK)
+      if (!USE_MOCK) {
+        const token = await AsyncStorage.getItem('@SportMaster:token');
+        if (!token) {
+          updateGlobalCart([]); // Nếu không có token -> Giỏ hàng rỗng
+          return;
+        }
       }
 
-      // 2. Nếu có token -> Gọi API
+      // 2. Gọi API (hoặc mock qua apiClient)
       const data = await cartController.getCart();
-      updateGlobalCart(data);
+      updateGlobalCart(Array.isArray(data) ? data : []);
     } catch (error) {
       console.error('Lỗi lấy giỏ hàng:', error);
       updateGlobalCart([]); // Nếu lỗi (vd: token hết hạn) cũng reset về rỗng
@@ -60,12 +63,11 @@ export const useCart = () => {
   const addToCart = async (productId: string, sizeId: string, colorId: string | null, quantity: number = 1) => {
     try {
       setLoading(true);
-      // Gọi API thật, Backend sẽ trả về list giỏ hàng mới
       const newCart = await cartController.addToCart(productId, sizeId, colorId, quantity);
-      updateGlobalCart(newCart);
-      return true; // Trả về true để UI biết là đã thêm thành công
+      updateGlobalCart(Array.isArray(newCart) ? newCart : []);
+      return true;
     } catch (error: any) {
-      throw new Error(error.message); // Ném lỗi tiếng Nga (vd: OUT_OF_STOCK) cho UI bắt
+      throw new Error(error.message);
     } finally {
       setLoading(false);
     }
@@ -75,7 +77,7 @@ export const useCart = () => {
   const updateQuantity = async (cartItemId: string, quantity: number) => {
     try {
       const newCart = await cartController.updateQuantity(cartItemId, quantity);
-      updateGlobalCart(newCart);
+      updateGlobalCart(Array.isArray(newCart) ? newCart : []);
     } catch (error: any) {
       console.error(error.message);
     }
@@ -85,7 +87,7 @@ export const useCart = () => {
   const removeItem = async (cartItemId: string) => {
     try {
       const newCart = await cartController.removeItem(cartItemId);
-      updateGlobalCart(newCart);
+      updateGlobalCart(Array.isArray(newCart) ? newCart : []);
     } catch (error: any) {
       console.error(error.message);
     }
@@ -102,7 +104,7 @@ export const useCart = () => {
   };
 
   // Tính tổng số lượng món đồ (để hiện Badge đỏ)
-  const totalCount = items.reduce((sum, item) => sum + item.quantity, 0);
+  const totalCount = items.reduce((sum, item) => sum + Number(item.quantity ?? 0), 0);
 
   return {
     items,

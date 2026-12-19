@@ -1,23 +1,51 @@
-import React, { useMemo } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import { View, Text, StyleSheet, ScrollView, TouchableOpacity, Image } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { Ionicons } from '@expo/vector-icons';
-import { categoryController } from '../controllers/catalogController';
+import { catalogController } from '../controllers/catalogController';
 import { userController } from '../controllers/userController';
 
 export default function CatalogScreen({ navigation }: { navigation: any }) {
-  // usp_get_catalog_sections -> rows { sectionType, id, title, image, sortOrder }
-  const rows: any[] = useMemo(() => categoryController.getCatalogSections(), []);
-  const unreadChat = userController.getUnreadChatCount();
+  const [rows, setRows] = useState<any[]>([]);
+  const [unreadChat, setUnreadChat] = useState<number>(0);
+
+  useEffect(() => {
+    let mounted = true;
+
+    (async () => {
+      try {
+        const sections = await (catalogController as any).getCatalogSections?.();
+        if (mounted && Array.isArray(sections)) {
+          setRows(sections);
+        }
+      } catch {
+        if (mounted) setRows([]);
+      }
+
+      try {
+        const count = await (userController as any).getUnreadChatCount?.();
+        if (mounted && typeof count === 'number') {
+          setUnreadChat(count);
+        }
+      } catch {
+        if (mounted) setUnreadChat(0);
+      }
+    })();
+
+    return () => {
+      mounted = false;
+    };
+  }, []);
 
   const serviceCards = useMemo(() => rows.filter((r) => r.sectionType === 'service'), [rows]);
-  // Các lưới còn lại (gender / category / sport...) được nhóm theo sectionType, giữ nguyên thứ tự DB trả về
   const gridSections = useMemo(() => {
     const groups: Record<string, any[]> = {};
-    rows.filter((r) => r.sectionType !== 'service').forEach((r) => {
-      if (!groups[r.sectionType]) groups[r.sectionType] = [];
-      groups[r.sectionType].push(r);
-    });
+    rows
+      .filter((r) => r.sectionType !== 'service')
+      .forEach((r) => {
+        if (!groups[r.sectionType]) groups[r.sectionType] = [];
+        groups[r.sectionType].push(r);
+      });
     return Object.values(groups);
   }, [rows]);
 
@@ -31,7 +59,11 @@ export default function CatalogScreen({ navigation }: { navigation: any }) {
         </TouchableOpacity>
         <TouchableOpacity style={styles.chatBtn} onPress={() => navigation.navigate('SearchScreen')}>
           <Ionicons name="chatbubble-outline" size={22} color="#111" />
-          {unreadChat > 0 && <View style={styles.chatBadge}><Text style={styles.chatBadgeText}>{unreadChat}</Text></View>}
+          {unreadChat > 0 && (
+            <View style={styles.chatBadge}>
+              <Text style={styles.chatBadgeText}>{unreadChat}</Text>
+            </View>
+          )}
         </TouchableOpacity>
       </View>
 

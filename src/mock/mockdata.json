@@ -1,0 +1,6077 @@
+{
+  "app_settings": [
+    {
+      "SettingKey": "bonus.earn_percent.1",
+      "SettingValue": "5",
+      "Description": "Процент кэшбэка для стандартного уровня"
+    },
+    {
+      "SettingKey": "bonus.earn_percent.2",
+      "SettingValue": "10",
+      "Description": "Процент кэшбэка для золотого уровня"
+    },
+    {
+      "SettingKey": "bonus.earn_percent.3",
+      "SettingValue": "15",
+      "Description": "Процент кэшбэка для VIP-уровня"
+    },
+    {
+      "SettingKey": "order.pay_window_minutes",
+      "SettingValue": "60",
+      "Description": "Время на оплату заказа (в минутах)"
+    }
+  ],
+  "banners": [
+    {
+      "BannerID": "bn111111-1111-1111-1111-111111111111",
+      "Title": "Скидки месяца",
+      "ImageUrl": "https://images.unsplash.com/photo-1607083206869-4c7672e72a8a?w=800",
+      "LinkUrl": "CatalogTab",
+      "IsActive": 1,
+      "DisplayOrder": 1,
+      "Type": 1
+    },
+    {
+      "BannerID": "bn222222-2222-2222-2222-222222222222",
+      "Title": "СПОРТ МИЛЛИОН БОНУСОВ",
+      "ImageUrl": "https://images.unsplash.com/photo-1517649763962-0c623066013b?w=800",
+      "LinkUrl": "HomeTab",
+      "IsActive": 1,
+      "DisplayOrder": 2,
+      "Type": 1
+    }
+  ],
+  "bonus_point": [
+    {
+      "BonusID": 1,
+      "UserID": "u1111111-1111-1111-1111-111111111111",
+      "BonusPoint": 200,
+      "BonusExpired": "2027-03-20T23:59:59.000Z",
+      "IsActive": 1
+    }
+  ],
+  "brands": [
+    {
+      "BrandID": "b1111111-1111-1111-1111-111111111111",
+      "Name": "PUMA",
+      "logo_url": "../constants/brands/puma.png"
+    },
+    {
+      "BrandID": "b2222222-2222-2222-2222-222222222222",
+      "Name": "FILA",
+      "logo_url": "../constants/brands/fila.png"
+    },
+    {
+      "BrandID": "b3333333-3333-3333-3333-333333333333",
+      "Name": "Kappa",
+      "logo_url": "../constants/brands/kappa.png"
+    },
+    {
+      "BrandID": "b4444444-4444-4444-4444-444444444444",
+      "Name": "Outventure",
+      "logo_url": "../constants/brands/outventure.png"
+    },
+    {
+      "BrandID": "b5555555-5555-5555-5555-555555555555",
+      "Name": "Demix",
+      "logo_url": "../constants/brands/demix.png"
+    },
+    {
+      "BrandID": "b6666666-6666-6666-6666-666666666666",
+      "Name": "Reloa",
+      "logo_url": ""
+    },
+    {
+      "BrandID": "b7777777-7777-7777-7777-777777777777",
+      "Name": "Nike",
+      "logo_url": ""
+    },
+    {
+      "BrandID": "b8888888-8888-8888-8888-888888888888",
+      "Name": "adidas",
+      "logo_url": ""
+    },
+    {
+      "BrandID": "b9999999-9999-9999-9999-999999999999",
+      "Name": "The North Face",
+      "logo_url": ""
+    },
+    {
+      "BrandID": "baaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+      "Name": "Reebok",
+      "logo_url": ""
+    }
+  ],
+  "cart_items": [
+    {
+      "ID": "1d42ac78-e170-11f1-904e-002b67aa92f3",
+      "UserID": "1a696152-e03d-11f1-a297-002b67aa92f3",
+      "ProductID": "p01",
+      "Quantity": 1,
+      "SizeID": "fa52ab79-e0ac-11f1-a297-002b67aa92f3",
+      "ColorID": "col11111-1111-1111-1111-111111111111",
+      "IsDelete": 1,
+      "CreateDate": "2026-11-16T10:45:06.000Z",
+      "UpdatedDate": "2026-11-16T16:35:11.000Z"
+    },
+    {
+      "ID": "1ea41a51-e334-11f1-904e-002b67aa92f3",
+      "UserID": "1a696152-e03d-11f1-a297-002b67aa92f3",
+      "ProductID": "p01",
+      "Quantity": 1,
+      "SizeID": "fa53ee5c-e0ac-11f1-a297-002b67aa92f3",
+      "ColorID": "col11111-1111-1111-1111-111111111111",
+      "IsDelete": 1,
+      "CreateDate": "2026-11-18T16:40:41.000Z",
+      "UpdatedDate": "2026-11-18T16:40:42.000Z"
+    },
+    {
+      "ID": "56fd73ae-e0b7-11f1-a297-002b67aa92f3",
+      "UserID": "1a696152-e03d-11f1-a297-002b67aa92f3",
+      "ProductID": "p31",
+      "Quantity": 1,
+      "SizeID": "fa508af3-e0ac-11f1-a297-002b67aa92f3",
+      "ColorID": "col11111-1111-1111-1111-111111111111",
+      "IsDelete": 1,
+      "CreateDate": "2026-11-15T12:42:26.000Z",
+      "UpdatedDate": "2026-11-15T12:42:58.000Z"
+    },
+    {
+      "ID": "5dab0140-e333-11f1-904e-002b67aa92f3",
+      "UserID": "1a696152-e03d-11f1-a297-002b67aa92f3",
+      "ProductID": "p01",
+      "Quantity": 1,
+      "SizeID": "fa53ee5c-e0ac-11f1-a297-002b67aa92f3",
+      "ColorID": "col11111-1111-1111-1111-111111111111",
+      "IsDelete": 1,
+      "CreateDate": "2026-11-18T16:35:17.000Z",
+      "UpdatedDate": "2026-11-18T16:40:31.000Z"
+    },
+    {
+      "ID": "68a1d386-e29f-11f1-904e-002b67aa92f3",
+      "UserID": "1a696152-e03d-11f1-a297-002b67aa92f3",
+      "ProductID": "p01",
+      "Quantity": 1,
+      "SizeID": "fa53ee5c-e0ac-11f1-a297-002b67aa92f3",
+      "ColorID": "col11111-1111-1111-1111-111111111111",
+      "IsDelete": 1,
+      "CreateDate": "2026-11-17T22:56:10.000Z",
+      "UpdatedDate": "2026-11-17T22:56:33.000Z"
+    },
+    {
+      "ID": "72cf0250-e29e-11f1-904e-002b67aa92f3",
+      "UserID": "1a696152-e03d-11f1-a297-002b67aa92f3",
+      "ProductID": "p07",
+      "Quantity": 1,
+      "SizeID": "fa52b07b-e0ac-11f1-a297-002b67aa92f3",
+      "ColorID": "col11111-1111-1111-1111-111111111111",
+      "IsDelete": 1,
+      "CreateDate": "2026-11-17T22:49:18.000Z",
+      "UpdatedDate": "2026-11-17T22:50:14.000Z"
+    },
+    {
+      "ID": "7904fbca-e99c-11f1-acd3-002b67aa92f3",
+      "UserID": "1a696152-e03d-11f1-a297-002b67aa92f3",
+      "ProductID": "p17",
+      "Quantity": 1,
+      "SizeID": "fa51bf6f-e0ac-11f1-a297-002b67aa92f3",
+      "ColorID": "col11111-1111-1111-1111-111111111111",
+      "IsDelete": 1,
+      "CreateDate": "2026-11-26T20:22:47.000Z",
+      "UpdatedDate": "2026-11-26T20:23:14.000Z"
+    },
+    {
+      "ID": "a9375e5f-e335-11f1-904e-002b67aa92f3",
+      "UserID": "1a696152-e03d-11f1-a297-002b67aa92f3",
+      "ProductID": "p01",
+      "Quantity": 2,
+      "SizeID": "fa53ee5c-e0ac-11f1-a297-002b67aa92f3",
+      "ColorID": "col11111-1111-1111-1111-111111111111",
+      "IsDelete": 1,
+      "CreateDate": "2026-11-18T16:51:43.000Z",
+      "UpdatedDate": "2026-11-18T16:56:30.000Z"
+    },
+    {
+      "ID": "aab98c48-e038-11f1-a297-002b67aa92f3",
+      "UserID": "u1111111-1111-1111-1111-111111111111",
+      "ProductID": "p5555555-5555-5555-5555-555555555555",
+      "Quantity": 1,
+      "SizeID": "3ca25cd5-e038-11f1-a297-002b67aa92f3",
+      "ColorID": "col11111-1111-1111-1111-111111111111",
+      "IsDelete": 0,
+      "CreateDate": "2026-11-14T21:35:41.000Z",
+      "UpdatedDate": null
+    },
+    {
+      "ID": "b3aefe4f-e99b-11f1-acd3-002b67aa92f3",
+      "UserID": "1a696152-e03d-11f1-a297-002b67aa92f3",
+      "ProductID": "p38",
+      "Quantity": 1,
+      "SizeID": "fa4f6e31-e0ac-11f1-a297-002b67aa92f3",
+      "ColorID": "col11111-1111-1111-1111-111111111111",
+      "IsDelete": 1,
+      "CreateDate": "2026-11-26T20:17:16.000Z",
+      "UpdatedDate": "2026-11-26T20:18:52.000Z"
+    },
+    {
+      "ID": "b423acbd-e336-11f1-904e-002b67aa92f3",
+      "UserID": "1a696152-e03d-11f1-a297-002b67aa92f3",
+      "ProductID": "p01",
+      "Quantity": 1,
+      "SizeID": "fa53ee5c-e0ac-11f1-a297-002b67aa92f3",
+      "ColorID": "col11111-1111-1111-1111-111111111111",
+      "IsDelete": 1,
+      "CreateDate": "2026-11-18T16:59:11.000Z",
+      "UpdatedDate": "2026-11-18T16:59:12.000Z"
+    },
+    {
+      "ID": "b9f2abdd-e0b5-11f1-a297-002b67aa92f3",
+      "UserID": "1a696152-e03d-11f1-a297-002b67aa92f3",
+      "ProductID": "p01",
+      "Quantity": 1,
+      "SizeID": "fa52ab79-e0ac-11f1-a297-002b67aa92f3",
+      "ColorID": "col11111-1111-1111-1111-111111111111",
+      "IsDelete": 1,
+      "CreateDate": "2026-11-15T12:30:53.000Z",
+      "UpdatedDate": "2026-11-16T10:38:31.000Z"
+    },
+    {
+      "ID": "c219fa4a-e337-11f1-904e-002b67aa92f3",
+      "UserID": "1a696152-e03d-11f1-a297-002b67aa92f3",
+      "ProductID": "p01",
+      "Quantity": 1,
+      "SizeID": "fa53ee5c-e0ac-11f1-a297-002b67aa92f3",
+      "ColorID": "col11111-1111-1111-1111-111111111111",
+      "IsDelete": 1,
+      "CreateDate": "2026-11-18T17:06:44.000Z",
+      "UpdatedDate": "2026-11-18T17:06:45.000Z"
+    },
+    {
+      "ID": "d707f942-e336-11f1-904e-002b67aa92f3",
+      "UserID": "1a696152-e03d-11f1-a297-002b67aa92f3",
+      "ProductID": "p01",
+      "Quantity": 1,
+      "SizeID": "fa53ee5c-e0ac-11f1-a297-002b67aa92f3",
+      "ColorID": "col11111-1111-1111-1111-111111111111",
+      "IsDelete": 1,
+      "CreateDate": "2026-11-18T17:00:10.000Z",
+      "UpdatedDate": "2026-11-18T17:00:10.000Z"
+    },
+    {
+      "ID": "f7565346-e337-11f1-904e-002b67aa92f3",
+      "UserID": "1a696152-e03d-11f1-a297-002b67aa92f3",
+      "ProductID": "p01",
+      "Quantity": 1,
+      "SizeID": "fa53ee5c-e0ac-11f1-a297-002b67aa92f3",
+      "ColorID": "col11111-1111-1111-1111-111111111111",
+      "IsDelete": 1,
+      "CreateDate": "2026-11-18T17:08:13.000Z",
+      "UpdatedDate": "2026-11-18T17:08:14.000Z"
+    }
+  ],
+  "catalog_sections": [
+    {
+      "ItemID": "sec-1",
+      "SectionType": "gender",
+      "Title": "Женщинам",
+      "ImageUrl": "https://tse4.mm.bing.net/th/id/OIP.P7JoURvqT8vLR3da1Ct50AHaLH?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "LinkUrl": "women",
+      "SortOrder": 201,
+      "IsActive": 1
+    },
+    {
+      "ItemID": "sec-2",
+      "SectionType": "gender",
+      "Title": "Мужчинам",
+      "ImageUrl": "https://tse1.mm.bing.net/th/id/OIP.kRudHBhWqe894WdB7oMfjwHaD4?r=0&w=1200&h=630&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "LinkUrl": "men",
+      "SortOrder": 202,
+      "IsActive": 1
+    },
+    {
+      "ItemID": "sec-3",
+      "SectionType": "gender",
+      "Title": "Детям",
+      "ImageUrl": "https://cdn.sportmaster.ru/upload/content/contentgate/prod/ru_sm/menus/%D0%B4%D0%B5%D0%B2%D0%BE%D1%87%D0%BA%D0%B8.png",
+      "LinkUrl": "kids",
+      "SortOrder": 203,
+      "IsActive": 1
+    },
+    {
+      "ItemID": "sec-4",
+      "SectionType": "sport",
+      "Title": "Бег",
+      "ImageUrl": "https://tse4.mm.bing.net/th/id/OIP.bSfPBvKqLS4TAYau7417XgHaE7?r=0&w=700&h=466&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "LinkUrl": "running",
+      "SortOrder": 401,
+      "IsActive": 1
+    },
+    {
+      "ItemID": "sec-5",
+      "SectionType": "sport",
+      "Title": "Фитнес",
+      "ImageUrl": "https://images.unsplash.com/photo-1517838277536-f5f99be501cd?w=500",
+      "LinkUrl": "fitness",
+      "SortOrder": 402,
+      "IsActive": 1
+    },
+    {
+      "ItemID": "sec-6",
+      "SectionType": "sport",
+      "Title": "Плавание",
+      "ImageUrl": "https://images.unsplash.com/photo-1530549387789-4c1017266635?w=500",
+      "LinkUrl": "swimming",
+      "SortOrder": 403,
+      "IsActive": 1
+    },
+    {
+      "ItemID": "sec-7",
+      "SectionType": "sport",
+      "Title": "Футбол",
+      "ImageUrl": "https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=500",
+      "LinkUrl": "football",
+      "SortOrder": 404,
+      "IsActive": 1
+    },
+    {
+      "ItemID": "sec-8",
+      "SectionType": "sport",
+      "Title": "Теннис",
+      "ImageUrl": "https://th.bing.com/th/id/OIP.9aj3XDj0GmZrXeSBES-NHgHaD5?w=314&h=180&c=7&r=0&o=7&pid=1.7&rm=3",
+      "LinkUrl": "tennis",
+      "SortOrder": 405,
+      "IsActive": 1
+    }
+  ],
+  "categories": [
+    {
+      "CategoryID": "c1111111-1111-1111-1111-111111111111",
+      "Name": "Обувь",
+      "Icon": "footsteps-outline",
+      "ParentID": null,
+      "IsActive": 1
+    },
+    {
+      "CategoryID": "c2222222-2222-2222-2222-222222222222",
+      "Name": "Одежда",
+      "Icon": "shirt-outline",
+      "ParentID": null,
+      "IsActive": 1
+    },
+    {
+      "CategoryID": "c3333333-3333-3333-3333-333333333333",
+      "Name": "Аксессуары",
+      "Icon": "basketball-outline",
+      "ParentID": null,
+      "IsActive": 1
+    },
+    {
+      "CategoryID": "c4444444-4444-4444-4444-444444444444",
+      "Name": "Тренажеры, фитнес",
+      "Icon": "barbell-outline",
+      "ParentID": null,
+      "IsActive": 1
+    }
+  ],
+  "chat_messages": [
+    {
+      "MessageID": "5b4c6e83-e03d-11f1-a297-002b67aa92f3",
+      "UserID": "1a696152-e03d-11f1-a297-002b67aa92f3",
+      "Sender": "user",
+      "Body": "Hello shop!",
+      "IsRead": 0,
+      "CreateDate": "2026-11-14T22:09:15.000Z"
+    },
+    {
+      "MessageID": "69df8c3f-e03d-11f1-a297-002b67aa92f3",
+      "UserID": "1a696152-e03d-11f1-a297-002b67aa92f3",
+      "Sender": "user",
+      "Body": "Hello shop!",
+      "IsRead": 0,
+      "CreateDate": "2026-11-14T22:09:39.000Z"
+    },
+    {
+      "MessageID": "aab41d4d-e038-11f1-a297-002b67aa92f3",
+      "UserID": "u1111111-1111-1111-1111-111111111111",
+      "Sender": "user",
+      "Body": "Здравствуйте! Где мой заказ?",
+      "IsRead": 1,
+      "CreateDate": "2026-11-14T21:35:41.000Z"
+    },
+    {
+      "MessageID": "aab422b9-e038-11f1-a297-002b67aa92f3",
+      "UserID": "u1111111-1111-1111-1111-111111111111",
+      "Sender": "support",
+      "Body": "Добрый день! Заказ уже в пути, ожидайте смс.",
+      "IsRead": 0,
+      "CreateDate": "2026-11-14T21:35:41.000Z"
+    }
+  ],
+  "collections": [
+    {
+      "CollectionID": "col-1",
+      "CollectionName": "Новая коллекция"
+    },
+    {
+      "CollectionID": "col-2",
+      "CollectionName": "Спортивная классика"
+    },
+    {
+      "CollectionID": "col-3",
+      "CollectionName": "Зимняя экипировка"
+    }
+  ],
+  "colors": [
+    {
+      "ColorID": "col-black",
+      "ColorName": "Черный",
+      "ColorType": "#111111"
+    },
+    {
+      "ColorID": "col-blue",
+      "ColorName": "Синий",
+      "ColorType": "#005BFF"
+    },
+    {
+      "ColorID": "col-red",
+      "ColorName": "Красный",
+      "ColorType": "#E53935"
+    },
+    {
+      "ColorID": "col-white",
+      "ColorName": "Белый",
+      "ColorType": "#FFFFFF"
+    },
+    {
+      "ColorID": "col11111-1111-1111-1111-111111111111",
+      "ColorName": "Белый",
+      "ColorType": "white"
+    },
+    {
+      "ColorID": "col22222-2222-2222-2222-222222222222",
+      "ColorName": "Черный",
+      "ColorType": "black"
+    },
+    {
+      "ColorID": "col33333-3333-3333-3333-333333333333",
+      "ColorName": "Бежевый",
+      "ColorType": "beige"
+    },
+    {
+      "ColorID": "col44444-4444-4444-4444-444444444444",
+      "ColorName": "Розовый",
+      "ColorType": "pink"
+    },
+    {
+      "ColorID": "col55555-5555-5555-5555-555555555555",
+      "ColorName": "Серый",
+      "ColorType": "gray"
+    },
+    {
+      "ColorID": "col66666-6666-6666-6666-666666666666",
+      "ColorName": "Синий",
+      "ColorType": "blue"
+    },
+    {
+      "ColorID": "col77777-7777-7777-7777-777777777777",
+      "ColorName": "Фиолетовый",
+      "ColorType": "purple"
+    },
+    {
+      "ColorID": "col88888-8888-8888-8888-888888888888",
+      "ColorName": "Зеленый",
+      "ColorType": "green"
+    },
+    {
+      "ColorID": "col99999-9999-9999-9999-999999999999",
+      "ColorName": "Бордовый",
+      "ColorType": "burgundy"
+    }
+  ],
+  "daily_deals": [
+    {
+      "DealID": "aab25a52-e038-11f1-a297-002b67aa92f3",
+      "ProductID": "p3333333-3333-3333-3333-333333333333",
+      "StartAt": "2026-11-13T21:35:41.000Z",
+      "EndAt": "2026-11-19T21:35:41.000Z",
+      "SortOrder": 1,
+      "IsActive": 1
+    },
+    {
+      "DealID": "aab26c58-e038-11f1-a297-002b67aa92f3",
+      "ProductID": "p4444444-4444-4444-4444-444444444444",
+      "StartAt": "2026-11-13T21:35:41.000Z",
+      "EndAt": "2026-11-19T21:35:41.000Z",
+      "SortOrder": 2,
+      "IsActive": 1
+    }
+  ],
+  "delivery_options": [
+    {
+      "OptionID": "do-1",
+      "GroupKey": "pickup",
+      "OptionCode": "store_pickup",
+      "Title": "Самовывоз из магазина",
+      "FeeAmount": 0.0,
+      "EtaDaysMin": 0,
+      "EtaDaysMax": 0,
+      "EtaMinutes": 15,
+      "PrepayPercent": 100,
+      "Note": "Через 15 минут",
+      "SortOrder": 1,
+      "IsActive": 1
+    },
+    {
+      "OptionID": "do-2",
+      "GroupKey": "delivery",
+      "OptionCode": "courier",
+      "Title": "Курьерская доставка",
+      "FeeAmount": 299.0,
+      "EtaDaysMin": 1,
+      "EtaDaysMax": 2,
+      "EtaMinutes": null,
+      "PrepayPercent": 100,
+      "Note": "Завтра",
+      "SortOrder": 2,
+      "IsActive": 1
+    },
+    {
+      "OptionID": "do-3",
+      "GroupKey": "delivery",
+      "OptionCode": "express",
+      "Title": "Экспресс-доставка",
+      "FeeAmount": 499.0,
+      "EtaDaysMin": 0,
+      "EtaDaysMax": 0,
+      "EtaMinutes": 120,
+      "PrepayPercent": 100,
+      "Note": "В течение 2 часов",
+      "SortOrder": 3,
+      "IsActive": 1
+    }
+  ],
+  "order_items": [
+    {
+      "ID": "053269a6-e1a1-11f1-904e-002b67aa92f3",
+      "OrderID": "0532365b-e1a1-11f1-904e-002b67aa92f3",
+      "ProductID": "p01",
+      "ColorID": "col11111-1111-1111-1111-111111111111",
+      "SizeID": "fa52ab79-e0ac-11f1-a297-002b67aa92f3",
+      "UnitPrice": 10791.0,
+      "Quantity": 1,
+      "LineTotal": 10791.0
+    },
+    {
+      "ID": "1843114f-e334-11f1-904e-002b67aa92f3",
+      "OrderID": "18430552-e334-11f1-904e-002b67aa92f3",
+      "ProductID": "p01",
+      "ColorID": "col11111-1111-1111-1111-111111111111",
+      "SizeID": "fa53ee5c-e0ac-11f1-a297-002b67aa92f3",
+      "UnitPrice": 10791.0,
+      "Quantity": 1,
+      "LineTotal": 10791.0
+    },
+    {
+      "ID": "1f12a6c0-e334-11f1-904e-002b67aa92f3",
+      "OrderID": "1f1295de-e334-11f1-904e-002b67aa92f3",
+      "ProductID": "p01",
+      "ColorID": "col11111-1111-1111-1111-111111111111",
+      "SizeID": "fa53ee5c-e0ac-11f1-a297-002b67aa92f3",
+      "UnitPrice": 10791.0,
+      "Quantity": 1,
+      "LineTotal": 10791.0
+    },
+    {
+      "ID": "31871714-e16f-11f1-904e-002b67aa92f3",
+      "OrderID": "31844f02-e16f-11f1-904e-002b67aa92f3",
+      "ProductID": "p01",
+      "ColorID": "col11111-1111-1111-1111-111111111111",
+      "SizeID": "fa52ab79-e0ac-11f1-a297-002b67aa92f3",
+      "UnitPrice": 10791.0,
+      "Quantity": 1,
+      "LineTotal": 10791.0
+    },
+    {
+      "ID": "5452f731-e336-11f1-904e-002b67aa92f3",
+      "OrderID": "5452eb98-e336-11f1-904e-002b67aa92f3",
+      "ProductID": "p01",
+      "ColorID": "col11111-1111-1111-1111-111111111111",
+      "SizeID": "fa53ee5c-e0ac-11f1-a297-002b67aa92f3",
+      "UnitPrice": 10791.0,
+      "Quantity": 2,
+      "LineTotal": 21582.0
+    },
+    {
+      "ID": "76298b1d-e29f-11f1-904e-002b67aa92f3",
+      "OrderID": "76292d2a-e29f-11f1-904e-002b67aa92f3",
+      "ProductID": "p01",
+      "ColorID": "col11111-1111-1111-1111-111111111111",
+      "SizeID": "fa53ee5c-e0ac-11f1-a297-002b67aa92f3",
+      "UnitPrice": 10791.0,
+      "Quantity": 1,
+      "LineTotal": 10791.0
+    },
+    {
+      "ID": "88f94efd-e99c-11f1-acd3-002b67aa92f3",
+      "OrderID": "88f8ee86-e99c-11f1-acd3-002b67aa92f3",
+      "ProductID": "p17",
+      "ColorID": "col11111-1111-1111-1111-111111111111",
+      "SizeID": "fa51bf6f-e0ac-11f1-a297-002b67aa92f3",
+      "UnitPrice": 3192.0,
+      "Quantity": 1,
+      "LineTotal": 3192.0
+    },
+    {
+      "ID": "942353e5-e29e-11f1-904e-002b67aa92f3",
+      "OrderID": "9420680b-e29e-11f1-904e-002b67aa92f3",
+      "ProductID": "p07",
+      "ColorID": "col11111-1111-1111-1111-111111111111",
+      "SizeID": "fa52b07b-e0ac-11f1-a297-002b67aa92f3",
+      "UnitPrice": 4543.0,
+      "Quantity": 1,
+      "LineTotal": 4543.0
+    },
+    {
+      "ID": "aab801ba-e038-11f1-a297-002b67aa92f3",
+      "OrderID": "o1111111-1111-1111-1111-111111111111",
+      "ProductID": "p1111111-1111-1111-1111-111111111111",
+      "ColorID": "col11111-1111-1111-1111-111111111111",
+      "SizeID": "3c9c6d6f-e038-11f1-a297-002b67aa92f3",
+      "UnitPrice": 3399.0,
+      "Quantity": 1,
+      "LineTotal": 3399.0
+    },
+    {
+      "ID": "b496c5ac-e336-11f1-904e-002b67aa92f3",
+      "OrderID": "b496b25a-e336-11f1-904e-002b67aa92f3",
+      "ProductID": "p01",
+      "ColorID": "col11111-1111-1111-1111-111111111111",
+      "SizeID": "fa53ee5c-e0ac-11f1-a297-002b67aa92f3",
+      "UnitPrice": 10791.0,
+      "Quantity": 1,
+      "LineTotal": 10791.0
+    },
+    {
+      "ID": "c2963cdd-e337-11f1-904e-002b67aa92f3",
+      "OrderID": "c296333d-e337-11f1-904e-002b67aa92f3",
+      "ProductID": "p01",
+      "ColorID": "col11111-1111-1111-1111-111111111111",
+      "SizeID": "fa53ee5c-e0ac-11f1-a297-002b67aa92f3",
+      "UnitPrice": 10791.0,
+      "Quantity": 1,
+      "LineTotal": 10791.0
+    },
+    {
+      "ID": "d77bb64e-e336-11f1-904e-002b67aa92f3",
+      "OrderID": "d77bad3d-e336-11f1-904e-002b67aa92f3",
+      "ProductID": "p01",
+      "ColorID": "col11111-1111-1111-1111-111111111111",
+      "SizeID": "fa53ee5c-e0ac-11f1-a297-002b67aa92f3",
+      "UnitPrice": 10791.0,
+      "Quantity": 1,
+      "LineTotal": 10791.0
+    },
+    {
+      "ID": "ecb16295-e99b-11f1-acd3-002b67aa92f3",
+      "OrderID": "ecb0962b-e99b-11f1-acd3-002b67aa92f3",
+      "ProductID": "p38",
+      "ColorID": "col11111-1111-1111-1111-111111111111",
+      "SizeID": "fa4f6e31-e0ac-11f1-a297-002b67aa92f3",
+      "UnitPrice": 419.3,
+      "Quantity": 1,
+      "LineTotal": 419.3
+    },
+    {
+      "ID": "f7ca721b-e337-11f1-904e-002b67aa92f3",
+      "OrderID": "f7ca68af-e337-11f1-904e-002b67aa92f3",
+      "ProductID": "p01",
+      "ColorID": "col11111-1111-1111-1111-111111111111",
+      "SizeID": "fa53ee5c-e0ac-11f1-a297-002b67aa92f3",
+      "UnitPrice": 10791.0,
+      "Quantity": 1,
+      "LineTotal": 10791.0
+    }
+  ],
+  "orders": [
+    {
+      "ID": "0532365b-e1a1-11f1-904e-002b67aa92f3",
+      "OrderNumber": "SM261116053239",
+      "UserID": "1a696152-e03d-11f1-a297-002b67aa92f3",
+      "PickupID": "pp-1",
+      "ShippingAddress": null,
+      "ShippingPhone": "0999999999",
+      "DeliveryType": "delivery",
+      "ShippingFee": 0.0,
+      "Subtotal": 10791.0,
+      "PaymentType": "СБП",
+      "TotalAmount": 10791.0,
+      "DiscountAmount": 0.0,
+      "Status": 1,
+      "CreateDate": "2026-11-16T16:35:11.000Z"
+    },
+    {
+      "ID": "18430552-e334-11f1-904e-002b67aa92f3",
+      "OrderNumber": "SM261118184305",
+      "UserID": "1a696152-e03d-11f1-a297-002b67aa92f3",
+      "PickupID": "pp-1",
+      "ShippingAddress": "Tomsk, Lenin Ave, 54",
+      "ShippingPhone": "0999999999",
+      "DeliveryType": "pickup",
+      "ShippingFee": 0.0,
+      "Subtotal": 10791.0,
+      "PaymentType": "СБП",
+      "TotalAmount": 10791.0,
+      "DiscountAmount": 0.0,
+      "Status": 1,
+      "CreateDate": "2026-11-18T16:40:31.000Z"
+    },
+    {
+      "ID": "1f1295de-e334-11f1-904e-002b67aa92f3",
+      "OrderNumber": "SM2611181F1296",
+      "UserID": "1a696152-e03d-11f1-a297-002b67aa92f3",
+      "PickupID": "pp-1",
+      "ShippingAddress": "Tomsk, Lenin Ave, 54",
+      "ShippingPhone": "0999999999",
+      "DeliveryType": "pickup",
+      "ShippingFee": 0.0,
+      "Subtotal": 10791.0,
+      "PaymentType": "СБП",
+      "TotalAmount": 10791.0,
+      "DiscountAmount": 0.0,
+      "Status": 1,
+      "CreateDate": "2026-11-18T16:40:42.000Z"
+    },
+    {
+      "ID": "31844f02-e16f-11f1-904e-002b67aa92f3",
+      "OrderNumber": "SM26111631847A",
+      "UserID": "1a696152-e03d-11f1-a297-002b67aa92f3",
+      "PickupID": "pp-1",
+      "ShippingAddress": null,
+      "ShippingPhone": "0999999999",
+      "DeliveryType": "pickup",
+      "ShippingFee": 0.0,
+      "Subtotal": 10791.0,
+      "PaymentType": "СБП",
+      "TotalAmount": 10791.0,
+      "DiscountAmount": 0.0,
+      "Status": 1,
+      "CreateDate": "2026-11-16T10:38:31.000Z"
+    },
+    {
+      "ID": "5452eb98-e336-11f1-904e-002b67aa92f3",
+      "OrderNumber": "SM2611185452EC",
+      "UserID": "1a696152-e03d-11f1-a297-002b67aa92f3",
+      "PickupID": "pp-1",
+      "ShippingAddress": "Tomsk, Lenin Ave, 54",
+      "ShippingPhone": "0999999999",
+      "DeliveryType": "pickup",
+      "ShippingFee": 0.0,
+      "Subtotal": 21582.0,
+      "PaymentType": "СБП",
+      "TotalAmount": 21582.0,
+      "DiscountAmount": 0.0,
+      "Status": 1,
+      "CreateDate": "2026-11-18T16:56:30.000Z"
+    },
+    {
+      "ID": "76292d2a-e29f-11f1-904e-002b67aa92f3",
+      "OrderNumber": "SM26111776292E",
+      "UserID": "1a696152-e03d-11f1-a297-002b67aa92f3",
+      "PickupID": "pp-1",
+      "ShippingAddress": null,
+      "ShippingPhone": "0999999999",
+      "DeliveryType": "pickup",
+      "ShippingFee": 0.0,
+      "Subtotal": 10791.0,
+      "PaymentType": "СБП",
+      "TotalAmount": 10791.0,
+      "DiscountAmount": 0.0,
+      "Status": 2,
+      "CreateDate": "2026-11-17T22:56:33.000Z"
+    },
+    {
+      "ID": "88f8ee86-e99c-11f1-acd3-002b67aa92f3",
+      "OrderNumber": "SM26112688F8EF",
+      "UserID": "1a696152-e03d-11f1-a297-002b67aa92f3",
+      "PickupID": "pp-1",
+      "ShippingAddress": null,
+      "ShippingPhone": "0999999999",
+      "DeliveryType": "pickup",
+      "ShippingFee": 0.0,
+      "Subtotal": 3192.0,
+      "PaymentType": "СБП",
+      "TotalAmount": 3192.0,
+      "DiscountAmount": 0.0,
+      "Status": 2,
+      "CreateDate": "2026-11-26T20:23:14.000Z"
+    },
+    {
+      "ID": "9420680b-e29e-11f1-904e-002b67aa92f3",
+      "OrderNumber": "SM261117942068",
+      "UserID": "1a696152-e03d-11f1-a297-002b67aa92f3",
+      "PickupID": "pp-1",
+      "ShippingAddress": null,
+      "ShippingPhone": "0999999999",
+      "DeliveryType": "pickup",
+      "ShippingFee": 0.0,
+      "Subtotal": 4543.0,
+      "PaymentType": "СБП",
+      "TotalAmount": 4543.0,
+      "DiscountAmount": 0.0,
+      "Status": 1,
+      "CreateDate": "2026-11-17T22:50:14.000Z"
+    },
+    {
+      "ID": "b496b25a-e336-11f1-904e-002b67aa92f3",
+      "OrderNumber": "SM261118B496B3",
+      "UserID": "1a696152-e03d-11f1-a297-002b67aa92f3",
+      "PickupID": "pp-1",
+      "ShippingAddress": "Tomsk, Lenin Ave, 54",
+      "ShippingPhone": "0999999999",
+      "DeliveryType": "pickup",
+      "ShippingFee": 0.0,
+      "Subtotal": 10791.0,
+      "PaymentType": "СБП",
+      "TotalAmount": 10791.0,
+      "DiscountAmount": 0.0,
+      "Status": 1,
+      "CreateDate": "2026-11-18T16:59:12.000Z"
+    },
+    {
+      "ID": "c296333d-e337-11f1-904e-002b67aa92f3",
+      "OrderNumber": "SM261118C29633",
+      "UserID": "1a696152-e03d-11f1-a297-002b67aa92f3",
+      "PickupID": "pp-1",
+      "ShippingAddress": "Tomsk, Lenin Ave, 54",
+      "ShippingPhone": "0999999999",
+      "DeliveryType": "pickup",
+      "ShippingFee": 0.0,
+      "Subtotal": 10791.0,
+      "PaymentType": "СБП",
+      "TotalAmount": 10791.0,
+      "DiscountAmount": 0.0,
+      "Status": 1,
+      "CreateDate": "2026-11-18T17:06:45.000Z"
+    },
+    {
+      "ID": "d77bad3d-e336-11f1-904e-002b67aa92f3",
+      "OrderNumber": "SM261118D77BAD",
+      "UserID": "1a696152-e03d-11f1-a297-002b67aa92f3",
+      "PickupID": "pp-1",
+      "ShippingAddress": "Tomsk, Lenin Ave, 54",
+      "ShippingPhone": "0999999999",
+      "DeliveryType": "pickup",
+      "ShippingFee": 0.0,
+      "Subtotal": 10791.0,
+      "PaymentType": "СБП",
+      "TotalAmount": 10791.0,
+      "DiscountAmount": 0.0,
+      "Status": 1,
+      "CreateDate": "2026-11-18T17:00:10.000Z"
+    },
+    {
+      "ID": "ecb0962b-e99b-11f1-acd3-002b67aa92f3",
+      "OrderNumber": "SM261126ECB0BF",
+      "UserID": "1a696152-e03d-11f1-a297-002b67aa92f3",
+      "PickupID": "pp-1",
+      "ShippingAddress": null,
+      "ShippingPhone": "0999999999",
+      "DeliveryType": "pickup",
+      "ShippingFee": 0.0,
+      "Subtotal": 419.3,
+      "PaymentType": "СБП",
+      "TotalAmount": 419.3,
+      "DiscountAmount": 0.0,
+      "Status": 2,
+      "CreateDate": "2026-11-26T20:18:52.000Z"
+    },
+    {
+      "ID": "f7ca68af-e337-11f1-904e-002b67aa92f3",
+      "OrderNumber": "SM261118F7CA68",
+      "UserID": "1a696152-e03d-11f1-a297-002b67aa92f3",
+      "PickupID": "pp-1",
+      "ShippingAddress": "Tomsk, Lenin Ave, 54",
+      "ShippingPhone": "0999999999",
+      "DeliveryType": "pickup",
+      "ShippingFee": 0.0,
+      "Subtotal": 10791.0,
+      "PaymentType": "СБП",
+      "TotalAmount": 10791.0,
+      "DiscountAmount": 0.0,
+      "Status": 1,
+      "CreateDate": "2026-11-18T17:08:14.000Z"
+    },
+    {
+      "ID": "o1111111-1111-1111-1111-111111111111",
+      "OrderNumber": "SM260101ABC123",
+      "UserID": "u1111111-1111-1111-1111-111111111111",
+      "PickupID": "pp-1",
+      "ShippingAddress": null,
+      "ShippingPhone": "+79099089012",
+      "DeliveryType": "pickup",
+      "ShippingFee": 0.0,
+      "Subtotal": 3399.0,
+      "PaymentType": "СБП",
+      "TotalAmount": 3399.0,
+      "DiscountAmount": 0.0,
+      "Status": 2,
+      "CreateDate": "2026-11-14T21:35:41.000Z"
+    }
+  ],
+  "pickup_points": [
+    {
+      "PickupID": "d07ccdf3-e173-11f1-904e-002b67aa92f3",
+      "Name": "Пункт выдачи Яндекс Маркет",
+      "Address": "Томск, улица Гоголя, Дом 36/5",
+      "Latitude": 56.4846,
+      "Longitude": 84.9482,
+      "WorkingHours": "Пн-Вс: 10:00 - 20:00",
+      "StorageDays": 7,
+      "IsActive": 1,
+      "PointType": "partner",
+      "PickupFee": 290.0,
+      "EtaDaysMin": 1,
+      "EtaDaysMax": 2,
+      "IsInstant": 0,
+      "PrepayPercent": 100
+    },
+    {
+      "PickupID": "d07ce8e0-e173-11f1-904e-002b67aa92f3",
+      "Name": "Пункт выдачи Яндекс Маркет",
+      "Address": "Томск, Комсомольский проспект, Дом 48Б",
+      "Latitude": 56.4977,
+      "Longitude": 84.9744,
+      "WorkingHours": "Пн-Вс: 10:00 - 20:00",
+      "StorageDays": 7,
+      "IsActive": 1,
+      "PointType": "partner",
+      "PickupFee": 290.0,
+      "EtaDaysMin": 1,
+      "EtaDaysMax": 2,
+      "IsInstant": 0,
+      "PrepayPercent": 100
+    },
+    {
+      "PickupID": "d07ceaa2-e173-11f1-904e-002b67aa92f3",
+      "Name": "Пункт выдачи Яндекс Маркет",
+      "Address": "Томск, Грузинская улица, Дом 14",
+      "Latitude": 56.501,
+      "Longitude": 84.98,
+      "WorkingHours": "Пн-Вс: 10:00 - 20:00",
+      "StorageDays": 7,
+      "IsActive": 1,
+      "PointType": "partner",
+      "PickupFee": 290.0,
+      "EtaDaysMin": 1,
+      "EtaDaysMax": 2,
+      "IsInstant": 0,
+      "PrepayPercent": 100
+    },
+    {
+      "PickupID": "d07ceb40-e173-11f1-904e-002b67aa92f3",
+      "Name": "Пункт выдачи Яндекс Маркет",
+      "Address": "Томск, улица Ломоносова, Дом 5",
+      "Latitude": 56.495,
+      "Longitude": 84.96,
+      "WorkingHours": "Пн-Вс: 10:00 - 20:00",
+      "StorageDays": 7,
+      "IsActive": 1,
+      "PointType": "partner",
+      "PickupFee": 290.0,
+      "EtaDaysMin": 1,
+      "EtaDaysMax": 2,
+      "IsInstant": 0,
+      "PrepayPercent": 100
+    },
+    {
+      "PickupID": "d07cebbc-e173-11f1-904e-002b67aa92f3",
+      "Name": "Пункт выдачи Яндекс Маркет",
+      "Address": "Томск, Речной переулок, Дом 6",
+      "Latitude": 56.488,
+      "Longitude": 84.97,
+      "WorkingHours": "Пн-Вс: 10:00 - 20:00",
+      "StorageDays": 7,
+      "IsActive": 1,
+      "PointType": "partner",
+      "PickupFee": 290.0,
+      "EtaDaysMin": 1,
+      "EtaDaysMax": 2,
+      "IsInstant": 0,
+      "PrepayPercent": 100
+    },
+    {
+      "PickupID": "d07cec59-e173-11f1-904e-002b67aa92f3",
+      "Name": "Пункт выдачи Яндекс Маркет",
+      "Address": "Томск, проспект Фрунзе, Дом 94",
+      "Latitude": 56.49,
+      "Longitude": 84.955,
+      "WorkingHours": "Пн-Вс: 10:00 - 20:00",
+      "StorageDays": 7,
+      "IsActive": 1,
+      "PointType": "partner",
+      "PickupFee": 290.0,
+      "EtaDaysMin": 1,
+      "EtaDaysMax": 2,
+      "IsInstant": 0,
+      "PrepayPercent": 100
+    },
+    {
+      "PickupID": "pp-1",
+      "Name": "Спортмастер Томск",
+      "Address": "г. Томск, ТЦ \"Мегаполис\", пр-т. Ленина, д. 217/14",
+      "Latitude": 56.4977,
+      "Longitude": 84.9744,
+      "WorkingHours": "Пн-Вс: 10:00 - 22:00",
+      "StorageDays": 14,
+      "IsActive": 1,
+      "PointType": "store",
+      "PickupFee": 100.0,
+      "EtaDaysMin": 0,
+      "EtaDaysMax": 1,
+      "IsInstant": 1,
+      "PrepayPercent": 100
+    },
+    {
+      "PickupID": "pp-2",
+      "Name": "Пункт выдачи Boxberry",
+      "Address": "Томск, пр. Ленина, 54",
+      "Latitude": 56.4846,
+      "Longitude": 84.9482,
+      "WorkingHours": "Пн-Пт: 09:00 - 20:00",
+      "StorageDays": 7,
+      "IsActive": 1,
+      "PointType": "partner",
+      "PickupFee": 150.0,
+      "EtaDaysMin": 1,
+      "EtaDaysMax": 3,
+      "IsInstant": 0,
+      "PrepayPercent": 100
+    }
+  ],
+  "product_characteristics": [
+    {
+      "CharateristicID": "aaae22a9-e038-11f1-a297-002b67aa92f3",
+      "CharKey": "Тип",
+      "CharValue": "Кроссовки",
+      "ProductID": "p1111111-1111-1111-1111-111111111111",
+      "GroupTitle": "Основные",
+      "SortOrder": 1
+    },
+    {
+      "CharateristicID": "aaae2596-e038-11f1-a297-002b67aa92f3",
+      "CharKey": "Вид спорта",
+      "CharValue": "Лайфстайл",
+      "ProductID": "p1111111-1111-1111-1111-111111111111",
+      "GroupTitle": "Основные",
+      "SortOrder": 2
+    },
+    {
+      "CharateristicID": "aaae2689-e038-11f1-a297-002b67aa92f3",
+      "CharKey": "Сезон",
+      "CharValue": "Демисезон",
+      "ProductID": "p1111111-1111-1111-1111-111111111111",
+      "GroupTitle": "Основные",
+      "SortOrder": 3
+    }
+  ],
+  "product_collections": [
+    {
+      "ProductID": "p1111111-1111-1111-1111-111111111111",
+      "CollectionID": "col-1"
+    },
+    {
+      "ProductID": "p6666666-6666-6666-6666-666666666666",
+      "CollectionID": "col-1"
+    },
+    {
+      "ProductID": "p3333333-3333-3333-3333-333333333333",
+      "CollectionID": "col-3"
+    },
+    {
+      "ProductID": "p7777777-7777-7777-7777-777777777777",
+      "CollectionID": "col-3"
+    }
+  ],
+  "product_colors": [
+    {
+      "ProductID": "p01",
+      "ColorID": "col11111-1111-1111-1111-111111111111"
+    },
+    {
+      "ProductID": "p02",
+      "ColorID": "col11111-1111-1111-1111-111111111111"
+    },
+    {
+      "ProductID": "p03",
+      "ColorID": "col11111-1111-1111-1111-111111111111"
+    },
+    {
+      "ProductID": "p04",
+      "ColorID": "col11111-1111-1111-1111-111111111111"
+    },
+    {
+      "ProductID": "p05",
+      "ColorID": "col11111-1111-1111-1111-111111111111"
+    },
+    {
+      "ProductID": "p06",
+      "ColorID": "col11111-1111-1111-1111-111111111111"
+    },
+    {
+      "ProductID": "p07",
+      "ColorID": "col11111-1111-1111-1111-111111111111"
+    },
+    {
+      "ProductID": "p08",
+      "ColorID": "col11111-1111-1111-1111-111111111111"
+    },
+    {
+      "ProductID": "p09",
+      "ColorID": "col11111-1111-1111-1111-111111111111"
+    },
+    {
+      "ProductID": "p10",
+      "ColorID": "col11111-1111-1111-1111-111111111111"
+    },
+    {
+      "ProductID": "p11",
+      "ColorID": "col11111-1111-1111-1111-111111111111"
+    },
+    {
+      "ProductID": "p12",
+      "ColorID": "col11111-1111-1111-1111-111111111111"
+    },
+    {
+      "ProductID": "p13",
+      "ColorID": "col11111-1111-1111-1111-111111111111"
+    },
+    {
+      "ProductID": "p14",
+      "ColorID": "col11111-1111-1111-1111-111111111111"
+    },
+    {
+      "ProductID": "p15",
+      "ColorID": "col11111-1111-1111-1111-111111111111"
+    },
+    {
+      "ProductID": "p16",
+      "ColorID": "col11111-1111-1111-1111-111111111111"
+    },
+    {
+      "ProductID": "p17",
+      "ColorID": "col11111-1111-1111-1111-111111111111"
+    },
+    {
+      "ProductID": "p18",
+      "ColorID": "col11111-1111-1111-1111-111111111111"
+    },
+    {
+      "ProductID": "p19",
+      "ColorID": "col11111-1111-1111-1111-111111111111"
+    },
+    {
+      "ProductID": "p20",
+      "ColorID": "col11111-1111-1111-1111-111111111111"
+    },
+    {
+      "ProductID": "p21",
+      "ColorID": "col11111-1111-1111-1111-111111111111"
+    },
+    {
+      "ProductID": "p22",
+      "ColorID": "col11111-1111-1111-1111-111111111111"
+    },
+    {
+      "ProductID": "p23",
+      "ColorID": "col11111-1111-1111-1111-111111111111"
+    },
+    {
+      "ProductID": "p24",
+      "ColorID": "col11111-1111-1111-1111-111111111111"
+    },
+    {
+      "ProductID": "p25",
+      "ColorID": "col11111-1111-1111-1111-111111111111"
+    },
+    {
+      "ProductID": "p26",
+      "ColorID": "col11111-1111-1111-1111-111111111111"
+    },
+    {
+      "ProductID": "p27",
+      "ColorID": "col11111-1111-1111-1111-111111111111"
+    },
+    {
+      "ProductID": "p28",
+      "ColorID": "col11111-1111-1111-1111-111111111111"
+    },
+    {
+      "ProductID": "p29",
+      "ColorID": "col11111-1111-1111-1111-111111111111"
+    },
+    {
+      "ProductID": "p30",
+      "ColorID": "col11111-1111-1111-1111-111111111111"
+    },
+    {
+      "ProductID": "p31",
+      "ColorID": "col11111-1111-1111-1111-111111111111"
+    },
+    {
+      "ProductID": "p32",
+      "ColorID": "col11111-1111-1111-1111-111111111111"
+    },
+    {
+      "ProductID": "p33",
+      "ColorID": "col11111-1111-1111-1111-111111111111"
+    },
+    {
+      "ProductID": "p34",
+      "ColorID": "col11111-1111-1111-1111-111111111111"
+    },
+    {
+      "ProductID": "p35",
+      "ColorID": "col11111-1111-1111-1111-111111111111"
+    },
+    {
+      "ProductID": "p36",
+      "ColorID": "col11111-1111-1111-1111-111111111111"
+    },
+    {
+      "ProductID": "p37",
+      "ColorID": "col11111-1111-1111-1111-111111111111"
+    },
+    {
+      "ProductID": "p38",
+      "ColorID": "col11111-1111-1111-1111-111111111111"
+    },
+    {
+      "ProductID": "p39",
+      "ColorID": "col11111-1111-1111-1111-111111111111"
+    },
+    {
+      "ProductID": "p40",
+      "ColorID": "col11111-1111-1111-1111-111111111111"
+    },
+    {
+      "ProductID": "p41",
+      "ColorID": "col11111-1111-1111-1111-111111111111"
+    },
+    {
+      "ProductID": "p42",
+      "ColorID": "col11111-1111-1111-1111-111111111111"
+    },
+    {
+      "ProductID": "p43",
+      "ColorID": "col11111-1111-1111-1111-111111111111"
+    },
+    {
+      "ProductID": "p44",
+      "ColorID": "col11111-1111-1111-1111-111111111111"
+    },
+    {
+      "ProductID": "p45",
+      "ColorID": "col11111-1111-1111-1111-111111111111"
+    },
+    {
+      "ProductID": "p46",
+      "ColorID": "col11111-1111-1111-1111-111111111111"
+    },
+    {
+      "ProductID": "p47",
+      "ColorID": "col11111-1111-1111-1111-111111111111"
+    },
+    {
+      "ProductID": "p48",
+      "ColorID": "col11111-1111-1111-1111-111111111111"
+    },
+    {
+      "ProductID": "p49",
+      "ColorID": "col11111-1111-1111-1111-111111111111"
+    },
+    {
+      "ProductID": "p50",
+      "ColorID": "col11111-1111-1111-1111-111111111111"
+    },
+    {
+      "ProductID": "p01",
+      "ColorID": "col22222-2222-2222-2222-222222222222"
+    },
+    {
+      "ProductID": "p02",
+      "ColorID": "col22222-2222-2222-2222-222222222222"
+    },
+    {
+      "ProductID": "p03",
+      "ColorID": "col22222-2222-2222-2222-222222222222"
+    },
+    {
+      "ProductID": "p04",
+      "ColorID": "col22222-2222-2222-2222-222222222222"
+    },
+    {
+      "ProductID": "p05",
+      "ColorID": "col22222-2222-2222-2222-222222222222"
+    },
+    {
+      "ProductID": "p06",
+      "ColorID": "col22222-2222-2222-2222-222222222222"
+    },
+    {
+      "ProductID": "p07",
+      "ColorID": "col22222-2222-2222-2222-222222222222"
+    },
+    {
+      "ProductID": "p08",
+      "ColorID": "col22222-2222-2222-2222-222222222222"
+    },
+    {
+      "ProductID": "p09",
+      "ColorID": "col22222-2222-2222-2222-222222222222"
+    },
+    {
+      "ProductID": "p10",
+      "ColorID": "col22222-2222-2222-2222-222222222222"
+    },
+    {
+      "ProductID": "p11",
+      "ColorID": "col22222-2222-2222-2222-222222222222"
+    },
+    {
+      "ProductID": "p12",
+      "ColorID": "col22222-2222-2222-2222-222222222222"
+    },
+    {
+      "ProductID": "p13",
+      "ColorID": "col22222-2222-2222-2222-222222222222"
+    },
+    {
+      "ProductID": "p14",
+      "ColorID": "col22222-2222-2222-2222-222222222222"
+    },
+    {
+      "ProductID": "p15",
+      "ColorID": "col22222-2222-2222-2222-222222222222"
+    },
+    {
+      "ProductID": "p16",
+      "ColorID": "col22222-2222-2222-2222-222222222222"
+    },
+    {
+      "ProductID": "p17",
+      "ColorID": "col22222-2222-2222-2222-222222222222"
+    },
+    {
+      "ProductID": "p18",
+      "ColorID": "col22222-2222-2222-2222-222222222222"
+    },
+    {
+      "ProductID": "p19",
+      "ColorID": "col22222-2222-2222-2222-222222222222"
+    },
+    {
+      "ProductID": "p20",
+      "ColorID": "col22222-2222-2222-2222-222222222222"
+    },
+    {
+      "ProductID": "p21",
+      "ColorID": "col22222-2222-2222-2222-222222222222"
+    },
+    {
+      "ProductID": "p22",
+      "ColorID": "col22222-2222-2222-2222-222222222222"
+    },
+    {
+      "ProductID": "p23",
+      "ColorID": "col22222-2222-2222-2222-222222222222"
+    },
+    {
+      "ProductID": "p24",
+      "ColorID": "col22222-2222-2222-2222-222222222222"
+    },
+    {
+      "ProductID": "p25",
+      "ColorID": "col22222-2222-2222-2222-222222222222"
+    },
+    {
+      "ProductID": "p26",
+      "ColorID": "col22222-2222-2222-2222-222222222222"
+    },
+    {
+      "ProductID": "p27",
+      "ColorID": "col22222-2222-2222-2222-222222222222"
+    },
+    {
+      "ProductID": "p28",
+      "ColorID": "col22222-2222-2222-2222-222222222222"
+    },
+    {
+      "ProductID": "p29",
+      "ColorID": "col22222-2222-2222-2222-222222222222"
+    },
+    {
+      "ProductID": "p30",
+      "ColorID": "col22222-2222-2222-2222-222222222222"
+    },
+    {
+      "ProductID": "p31",
+      "ColorID": "col22222-2222-2222-2222-222222222222"
+    },
+    {
+      "ProductID": "p32",
+      "ColorID": "col22222-2222-2222-2222-222222222222"
+    },
+    {
+      "ProductID": "p33",
+      "ColorID": "col22222-2222-2222-2222-222222222222"
+    },
+    {
+      "ProductID": "p34",
+      "ColorID": "col22222-2222-2222-2222-222222222222"
+    },
+    {
+      "ProductID": "p35",
+      "ColorID": "col22222-2222-2222-2222-222222222222"
+    },
+    {
+      "ProductID": "p36",
+      "ColorID": "col22222-2222-2222-2222-222222222222"
+    },
+    {
+      "ProductID": "p37",
+      "ColorID": "col22222-2222-2222-2222-222222222222"
+    },
+    {
+      "ProductID": "p38",
+      "ColorID": "col22222-2222-2222-2222-222222222222"
+    },
+    {
+      "ProductID": "p39",
+      "ColorID": "col22222-2222-2222-2222-222222222222"
+    },
+    {
+      "ProductID": "p40",
+      "ColorID": "col22222-2222-2222-2222-222222222222"
+    },
+    {
+      "ProductID": "p41",
+      "ColorID": "col22222-2222-2222-2222-222222222222"
+    },
+    {
+      "ProductID": "p42",
+      "ColorID": "col22222-2222-2222-2222-222222222222"
+    },
+    {
+      "ProductID": "p43",
+      "ColorID": "col22222-2222-2222-2222-222222222222"
+    },
+    {
+      "ProductID": "p44",
+      "ColorID": "col22222-2222-2222-2222-222222222222"
+    },
+    {
+      "ProductID": "p45",
+      "ColorID": "col22222-2222-2222-2222-222222222222"
+    },
+    {
+      "ProductID": "p46",
+      "ColorID": "col22222-2222-2222-2222-222222222222"
+    },
+    {
+      "ProductID": "p47",
+      "ColorID": "col22222-2222-2222-2222-222222222222"
+    },
+    {
+      "ProductID": "p48",
+      "ColorID": "col22222-2222-2222-2222-222222222222"
+    },
+    {
+      "ProductID": "p49",
+      "ColorID": "col22222-2222-2222-2222-222222222222"
+    },
+    {
+      "ProductID": "p50",
+      "ColorID": "col22222-2222-2222-2222-222222222222"
+    }
+  ],
+  "product_reviews": [
+    {
+      "ReviewID": "59f59834-e03d-11f1-a297-002b67aa92f3",
+      "ProductID": "p1111111-1111-1111-1111-111111111111",
+      "UserID": "1a696152-e03d-11f1-a297-002b67aa92f3",
+      "Rating": 5,
+      "comment": "Отличный товар!",
+      "CreateDate": "2026-11-14T22:09:37.000Z"
+    },
+    {
+      "ReviewID": "aab0c561-e038-11f1-a297-002b67aa92f3",
+      "ProductID": "p1111111-1111-1111-1111-111111111111",
+      "UserID": "u1111111-1111-1111-1111-111111111111",
+      "Rating": 5,
+      "comment": "Отличные кроссовки, очень удобные!",
+      "CreateDate": "2026-11-14T21:35:41.000Z"
+    },
+    {
+      "ReviewID": "aab0d399-e038-11f1-a297-002b67aa92f3",
+      "ProductID": "p5555555-5555-5555-5555-555555555555",
+      "UserID": "u1111111-1111-1111-1111-111111111111",
+      "Rating": 4,
+      "comment": "Хорошие, но маломерят.",
+      "CreateDate": "2026-11-14T21:35:41.000Z"
+    }
+  ],
+  "product_sections": [],
+  "product_sizes": [
+    {
+      "ID": "fa4f5f92-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "S",
+      "StockQuantity": 19,
+      "ProductID": "p01",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa4f6212-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "S",
+      "StockQuantity": 19,
+      "ProductID": "p02",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa4f62f0-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "S",
+      "StockQuantity": 14,
+      "ProductID": "p03",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa4f635a-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "S",
+      "StockQuantity": 9,
+      "ProductID": "p04",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa4f63b4-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "S",
+      "StockQuantity": 20,
+      "ProductID": "p05",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa4f6408-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "S",
+      "StockQuantity": 5,
+      "ProductID": "p06",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa4f645b-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "S",
+      "StockQuantity": 22,
+      "ProductID": "p07",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa4f64b3-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "S",
+      "StockQuantity": 12,
+      "ProductID": "p08",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa4f6509-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "S",
+      "StockQuantity": 7,
+      "ProductID": "p09",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa4f655b-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "S",
+      "StockQuantity": 14,
+      "ProductID": "p10",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa4f65ae-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "S",
+      "StockQuantity": 5,
+      "ProductID": "p11",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa4f6600-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "S",
+      "StockQuantity": 19,
+      "ProductID": "p12",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa4f6651-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "S",
+      "StockQuantity": 14,
+      "ProductID": "p13",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa4f66a0-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "S",
+      "StockQuantity": 12,
+      "ProductID": "p14",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa4f66f0-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "S",
+      "StockQuantity": 10,
+      "ProductID": "p15",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa4f6740-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "S",
+      "StockQuantity": 10,
+      "ProductID": "p16",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa4f6790-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "S",
+      "StockQuantity": 16,
+      "ProductID": "p17",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa4f67f1-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "S",
+      "StockQuantity": 7,
+      "ProductID": "p18",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa4f6842-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "S",
+      "StockQuantity": 21,
+      "ProductID": "p19",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa4f6892-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "S",
+      "StockQuantity": 19,
+      "ProductID": "p20",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa4f68e0-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "S",
+      "StockQuantity": 6,
+      "ProductID": "p21",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa4f6932-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "S",
+      "StockQuantity": 11,
+      "ProductID": "p22",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa4f698c-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "S",
+      "StockQuantity": 11,
+      "ProductID": "p23",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa4f69dc-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "S",
+      "StockQuantity": 17,
+      "ProductID": "p24",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa4f6a2b-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "S",
+      "StockQuantity": 7,
+      "ProductID": "p25",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa4f6a79-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "S",
+      "StockQuantity": 19,
+      "ProductID": "p26",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa4f6ac6-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "S",
+      "StockQuantity": 11,
+      "ProductID": "p27",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa4f6b15-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "S",
+      "StockQuantity": 13,
+      "ProductID": "p28",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa4f6b64-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "S",
+      "StockQuantity": 5,
+      "ProductID": "p29",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa4f6bb3-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "S",
+      "StockQuantity": 5,
+      "ProductID": "p30",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa4f6c04-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "S",
+      "StockQuantity": 5,
+      "ProductID": "p31",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa4f6c53-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "S",
+      "StockQuantity": 5,
+      "ProductID": "p32",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa4f6ca3-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "S",
+      "StockQuantity": 7,
+      "ProductID": "p33",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa4f6cf1-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "S",
+      "StockQuantity": 15,
+      "ProductID": "p34",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa4f6d43-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "S",
+      "StockQuantity": 11,
+      "ProductID": "p35",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa4f6d91-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "S",
+      "StockQuantity": 23,
+      "ProductID": "p36",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa4f6ddf-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "S",
+      "StockQuantity": 20,
+      "ProductID": "p37",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa4f6e31-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "S",
+      "StockQuantity": 22,
+      "ProductID": "p38",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa4f6eb6-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "S",
+      "StockQuantity": 14,
+      "ProductID": "p39",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa4f6f39-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "S",
+      "StockQuantity": 15,
+      "ProductID": "p40",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa4f6fb6-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "S",
+      "StockQuantity": 9,
+      "ProductID": "p41",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa4f7032-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "S",
+      "StockQuantity": 14,
+      "ProductID": "p42",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa4f70bc-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "S",
+      "StockQuantity": 21,
+      "ProductID": "p43",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa4f7139-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "S",
+      "StockQuantity": 15,
+      "ProductID": "p44",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa4f718b-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "S",
+      "StockQuantity": 10,
+      "ProductID": "p45",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa4f71de-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "S",
+      "StockQuantity": 21,
+      "ProductID": "p46",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa4f722b-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "S",
+      "StockQuantity": 9,
+      "ProductID": "p47",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa4f7279-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "S",
+      "StockQuantity": 16,
+      "ProductID": "p48",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa4f72c5-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "S",
+      "StockQuantity": 10,
+      "ProductID": "p49",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa4f7311-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "S",
+      "StockQuantity": 19,
+      "ProductID": "p50",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa507fb0-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "M",
+      "StockQuantity": 20,
+      "ProductID": "p01",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa50823f-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "M",
+      "StockQuantity": 19,
+      "ProductID": "p02",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa5082bd-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "M",
+      "StockQuantity": 11,
+      "ProductID": "p03",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa508312-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "M",
+      "StockQuantity": 14,
+      "ProductID": "p04",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa50835c-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "M",
+      "StockQuantity": 10,
+      "ProductID": "p05",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa5083a6-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "M",
+      "StockQuantity": 24,
+      "ProductID": "p06",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa5083f1-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "M",
+      "StockQuantity": 24,
+      "ProductID": "p07",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa50843d-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "M",
+      "StockQuantity": 5,
+      "ProductID": "p08",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa508486-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "M",
+      "StockQuantity": 8,
+      "ProductID": "p09",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa5084d1-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "M",
+      "StockQuantity": 20,
+      "ProductID": "p10",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa508518-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "M",
+      "StockQuantity": 10,
+      "ProductID": "p11",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa508560-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "M",
+      "StockQuantity": 7,
+      "ProductID": "p12",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa5085c4-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "M",
+      "StockQuantity": 22,
+      "ProductID": "p13",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa50860e-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "M",
+      "StockQuantity": 24,
+      "ProductID": "p14",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa50865c-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "M",
+      "StockQuantity": 11,
+      "ProductID": "p15",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa5086a6-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "M",
+      "StockQuantity": 17,
+      "ProductID": "p16",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa5086ee-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "M",
+      "StockQuantity": 10,
+      "ProductID": "p17",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa508743-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "M",
+      "StockQuantity": 12,
+      "ProductID": "p18",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa50878b-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "M",
+      "StockQuantity": 5,
+      "ProductID": "p19",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa5087d3-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "M",
+      "StockQuantity": 6,
+      "ProductID": "p20",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa50881a-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "M",
+      "StockQuantity": 12,
+      "ProductID": "p21",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa50885f-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "M",
+      "StockQuantity": 14,
+      "ProductID": "p22",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa5088b6-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "M",
+      "StockQuantity": 13,
+      "ProductID": "p23",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa508900-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "M",
+      "StockQuantity": 17,
+      "ProductID": "p24",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa508948-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "M",
+      "StockQuantity": 20,
+      "ProductID": "p25",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa508991-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "M",
+      "StockQuantity": 7,
+      "ProductID": "p26",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa5089db-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "M",
+      "StockQuantity": 10,
+      "ProductID": "p27",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa508a23-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "M",
+      "StockQuantity": 22,
+      "ProductID": "p28",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa508a69-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "M",
+      "StockQuantity": 18,
+      "ProductID": "p29",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa508aae-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "M",
+      "StockQuantity": 20,
+      "ProductID": "p30",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa508af3-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "M",
+      "StockQuantity": 19,
+      "ProductID": "p31",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa508b3f-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "M",
+      "StockQuantity": 14,
+      "ProductID": "p32",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa508b85-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "M",
+      "StockQuantity": 6,
+      "ProductID": "p33",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa508bcc-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "M",
+      "StockQuantity": 24,
+      "ProductID": "p34",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa508c12-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "M",
+      "StockQuantity": 16,
+      "ProductID": "p35",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa508c5a-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "M",
+      "StockQuantity": 23,
+      "ProductID": "p36",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa508ca0-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "M",
+      "StockQuantity": 23,
+      "ProductID": "p37",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa508ce7-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "M",
+      "StockQuantity": 21,
+      "ProductID": "p38",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa508d2f-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "M",
+      "StockQuantity": 10,
+      "ProductID": "p39",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa508d77-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "M",
+      "StockQuantity": 6,
+      "ProductID": "p40",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa508dbc-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "M",
+      "StockQuantity": 13,
+      "ProductID": "p41",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa508e01-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "M",
+      "StockQuantity": 24,
+      "ProductID": "p42",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa508e48-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "M",
+      "StockQuantity": 15,
+      "ProductID": "p43",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa508e99-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "M",
+      "StockQuantity": 18,
+      "ProductID": "p44",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa508ee0-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "M",
+      "StockQuantity": 22,
+      "ProductID": "p45",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa508f26-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "M",
+      "StockQuantity": 13,
+      "ProductID": "p46",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa508f6b-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "M",
+      "StockQuantity": 14,
+      "ProductID": "p47",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa508fb5-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "M",
+      "StockQuantity": 5,
+      "ProductID": "p48",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa508ffb-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "M",
+      "StockQuantity": 18,
+      "ProductID": "p49",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa509041-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "M",
+      "StockQuantity": 10,
+      "ProductID": "p50",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa51b7f5-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "L",
+      "StockQuantity": 14,
+      "ProductID": "p01",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa51bad2-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "L",
+      "StockQuantity": 13,
+      "ProductID": "p02",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa51bb45-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "L",
+      "StockQuantity": 20,
+      "ProductID": "p03",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa51bb96-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "L",
+      "StockQuantity": 16,
+      "ProductID": "p04",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa51bbe9-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "L",
+      "StockQuantity": 18,
+      "ProductID": "p05",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa51bc37-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "L",
+      "StockQuantity": 14,
+      "ProductID": "p06",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa51bc84-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "L",
+      "StockQuantity": 13,
+      "ProductID": "p07",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa51bccd-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "L",
+      "StockQuantity": 20,
+      "ProductID": "p08",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa51bd1a-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "L",
+      "StockQuantity": 17,
+      "ProductID": "p09",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa51bd6c-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "L",
+      "StockQuantity": 20,
+      "ProductID": "p10",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa51bdb4-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "L",
+      "StockQuantity": 24,
+      "ProductID": "p11",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa51bdfb-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "L",
+      "StockQuantity": 14,
+      "ProductID": "p12",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa51be47-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "L",
+      "StockQuantity": 13,
+      "ProductID": "p13",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa51be94-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "L",
+      "StockQuantity": 19,
+      "ProductID": "p14",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa51bedc-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "L",
+      "StockQuantity": 14,
+      "ProductID": "p15",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa51bf24-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "L",
+      "StockQuantity": 5,
+      "ProductID": "p16",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa51bf6f-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "L",
+      "StockQuantity": 20,
+      "ProductID": "p17",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa51bfcc-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "L",
+      "StockQuantity": 6,
+      "ProductID": "p18",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa51c015-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "L",
+      "StockQuantity": 22,
+      "ProductID": "p19",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa51c05e-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "L",
+      "StockQuantity": 6,
+      "ProductID": "p20",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa51c0a7-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "L",
+      "StockQuantity": 22,
+      "ProductID": "p21",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa51c0ed-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "L",
+      "StockQuantity": 5,
+      "ProductID": "p22",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa51c13b-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "L",
+      "StockQuantity": 15,
+      "ProductID": "p23",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa51c185-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "L",
+      "StockQuantity": 14,
+      "ProductID": "p24",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa51c1ce-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "L",
+      "StockQuantity": 23,
+      "ProductID": "p25",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa51c216-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "L",
+      "StockQuantity": 7,
+      "ProductID": "p26",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa51c25e-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "L",
+      "StockQuantity": 22,
+      "ProductID": "p27",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa51c2a7-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "L",
+      "StockQuantity": 24,
+      "ProductID": "p28",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa51c2ee-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "L",
+      "StockQuantity": 8,
+      "ProductID": "p29",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa51c332-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "L",
+      "StockQuantity": 6,
+      "ProductID": "p30",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa51c377-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "L",
+      "StockQuantity": 21,
+      "ProductID": "p31",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa51c3bc-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "L",
+      "StockQuantity": 23,
+      "ProductID": "p32",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa51c404-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "L",
+      "StockQuantity": 7,
+      "ProductID": "p33",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa51c449-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "L",
+      "StockQuantity": 21,
+      "ProductID": "p34",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa51c48f-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "L",
+      "StockQuantity": 20,
+      "ProductID": "p35",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa51c4d4-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "L",
+      "StockQuantity": 12,
+      "ProductID": "p36",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa51c51a-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "L",
+      "StockQuantity": 18,
+      "ProductID": "p37",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa51c561-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "L",
+      "StockQuantity": 7,
+      "ProductID": "p38",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa51c5a6-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "L",
+      "StockQuantity": 18,
+      "ProductID": "p39",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa51c5ec-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "L",
+      "StockQuantity": 5,
+      "ProductID": "p40",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa51c633-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "L",
+      "StockQuantity": 24,
+      "ProductID": "p41",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa51c679-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "L",
+      "StockQuantity": 24,
+      "ProductID": "p42",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa51c6bf-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "L",
+      "StockQuantity": 21,
+      "ProductID": "p43",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa51c70f-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "L",
+      "StockQuantity": 7,
+      "ProductID": "p44",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa51c759-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "L",
+      "StockQuantity": 10,
+      "ProductID": "p45",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa51c79d-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "L",
+      "StockQuantity": 23,
+      "ProductID": "p46",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa51c7e2-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "L",
+      "StockQuantity": 22,
+      "ProductID": "p47",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa51c827-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "L",
+      "StockQuantity": 17,
+      "ProductID": "p48",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa51c870-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "L",
+      "StockQuantity": 13,
+      "ProductID": "p49",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa51c92b-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "L",
+      "StockQuantity": 10,
+      "ProductID": "p50",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa52ab79-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "40",
+      "StockQuantity": 0,
+      "ProductID": "p01",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa52aea5-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "40",
+      "StockQuantity": 9,
+      "ProductID": "p02",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa52af2a-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "40",
+      "StockQuantity": 8,
+      "ProductID": "p03",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa52af82-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "40",
+      "StockQuantity": 5,
+      "ProductID": "p04",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa52afd5-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "40",
+      "StockQuantity": 9,
+      "ProductID": "p05",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa52b02c-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "40",
+      "StockQuantity": 1,
+      "ProductID": "p06",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa52b07b-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "40",
+      "StockQuantity": 5,
+      "ProductID": "p07",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa52b0ca-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "40",
+      "StockQuantity": 8,
+      "ProductID": "p08",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa52b11a-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "40",
+      "StockQuantity": 9,
+      "ProductID": "p09",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa52b16a-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "40",
+      "StockQuantity": 3,
+      "ProductID": "p10",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa52b1b7-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "40",
+      "StockQuantity": 9,
+      "ProductID": "p11",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa52b204-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "40",
+      "StockQuantity": 2,
+      "ProductID": "p12",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa52b251-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "40",
+      "StockQuantity": 6,
+      "ProductID": "p13",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa52b29f-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "40",
+      "StockQuantity": 1,
+      "ProductID": "p14",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa52b2ee-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "40",
+      "StockQuantity": 6,
+      "ProductID": "p15",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa53ee5c-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "41",
+      "StockQuantity": 0,
+      "ProductID": "p01",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa53f05a-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "41",
+      "StockQuantity": 6,
+      "ProductID": "p02",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa53f0c6-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "41",
+      "StockQuantity": 1,
+      "ProductID": "p03",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa53f120-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "41",
+      "StockQuantity": 7,
+      "ProductID": "p04",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa53f16d-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "41",
+      "StockQuantity": 3,
+      "ProductID": "p05",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa53f1bb-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "41",
+      "StockQuantity": 2,
+      "ProductID": "p06",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa53f208-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "41",
+      "StockQuantity": 2,
+      "ProductID": "p07",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa53f251-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "41",
+      "StockQuantity": 2,
+      "ProductID": "p08",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa53f29d-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "41",
+      "StockQuantity": 2,
+      "ProductID": "p09",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa53f2ee-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "41",
+      "StockQuantity": 5,
+      "ProductID": "p10",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa53f336-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "41",
+      "StockQuantity": 1,
+      "ProductID": "p11",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa53f37f-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "41",
+      "StockQuantity": 6,
+      "ProductID": "p12",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa53f3c6-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "41",
+      "StockQuantity": 7,
+      "ProductID": "p13",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa53f40e-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "41",
+      "StockQuantity": 6,
+      "ProductID": "p14",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa53f455-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "41",
+      "StockQuantity": 9,
+      "ProductID": "p15",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa55186e-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "42",
+      "StockQuantity": 8,
+      "ProductID": "p01",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa551a4f-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "42",
+      "StockQuantity": 10,
+      "ProductID": "p02",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa551aba-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "42",
+      "StockQuantity": 8,
+      "ProductID": "p03",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa551b0a-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "42",
+      "StockQuantity": 10,
+      "ProductID": "p04",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa551b57-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "42",
+      "StockQuantity": 4,
+      "ProductID": "p05",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa551ba1-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "42",
+      "StockQuantity": 1,
+      "ProductID": "p06",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa551be8-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "42",
+      "StockQuantity": 10,
+      "ProductID": "p07",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa551c2e-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "42",
+      "StockQuantity": 8,
+      "ProductID": "p08",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa551c72-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "42",
+      "StockQuantity": 1,
+      "ProductID": "p09",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa551cba-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "42",
+      "StockQuantity": 10,
+      "ProductID": "p10",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa551d01-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "42",
+      "StockQuantity": 6,
+      "ProductID": "p11",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa551d47-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "42",
+      "StockQuantity": 9,
+      "ProductID": "p12",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa551d91-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "42",
+      "StockQuantity": 6,
+      "ProductID": "p13",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa551dd9-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "42",
+      "StockQuantity": 1,
+      "ProductID": "p14",
+      "FootLengthCm": null
+    },
+    {
+      "ID": "fa551e1e-e0ac-11f1-a297-002b67aa92f3",
+      "Size": "42",
+      "StockQuantity": 9,
+      "ProductID": "p15",
+      "FootLengthCm": null
+    }
+  ],
+  "product_technologies": [
+    {
+      "ID": "6f816f41-e29a-11f1-904e-002b67aa92f3",
+      "ProductID": "p01",
+      "Technology": "EVA"
+    },
+    {
+      "ID": "6f816f95-e29a-11f1-904e-002b67aa92f3",
+      "ProductID": "p02",
+      "Technology": "EVA"
+    },
+    {
+      "ID": "6f816fa4-e29a-11f1-904e-002b67aa92f3",
+      "ProductID": "p03",
+      "Technology": "EVA"
+    },
+    {
+      "ID": "6f816fb1-e29a-11f1-904e-002b67aa92f3",
+      "ProductID": "p04",
+      "Technology": "EVA"
+    },
+    {
+      "ID": "6f816fbc-e29a-11f1-904e-002b67aa92f3",
+      "ProductID": "p05",
+      "Technology": "EVA"
+    },
+    {
+      "ID": "6f816fc9-e29a-11f1-904e-002b67aa92f3",
+      "ProductID": "p06",
+      "Technology": "EVA"
+    },
+    {
+      "ID": "6f816fd5-e29a-11f1-904e-002b67aa92f3",
+      "ProductID": "p07",
+      "Technology": "EVA"
+    },
+    {
+      "ID": "6f816fe1-e29a-11f1-904e-002b67aa92f3",
+      "ProductID": "p08",
+      "Technology": "EVA"
+    },
+    {
+      "ID": "6f816fec-e29a-11f1-904e-002b67aa92f3",
+      "ProductID": "p09",
+      "Technology": "EVA"
+    },
+    {
+      "ID": "6f816ff8-e29a-11f1-904e-002b67aa92f3",
+      "ProductID": "p10",
+      "Technology": "EVA"
+    },
+    {
+      "ID": "6f817004-e29a-11f1-904e-002b67aa92f3",
+      "ProductID": "p11",
+      "Technology": "EVA"
+    },
+    {
+      "ID": "6f81700f-e29a-11f1-904e-002b67aa92f3",
+      "ProductID": "p12",
+      "Technology": "EVA"
+    },
+    {
+      "ID": "6f81701d-e29a-11f1-904e-002b67aa92f3",
+      "ProductID": "p13",
+      "Technology": "EVA"
+    },
+    {
+      "ID": "6f817028-e29a-11f1-904e-002b67aa92f3",
+      "ProductID": "p14",
+      "Technology": "EVA"
+    },
+    {
+      "ID": "6f817035-e29a-11f1-904e-002b67aa92f3",
+      "ProductID": "p15",
+      "Technology": "EVA"
+    },
+    {
+      "ID": "6f817042-e29a-11f1-904e-002b67aa92f3",
+      "ProductID": "p16",
+      "Technology": "EVA"
+    },
+    {
+      "ID": "6f81704e-e29a-11f1-904e-002b67aa92f3",
+      "ProductID": "p17",
+      "Technology": "EVA"
+    },
+    {
+      "ID": "6f81705a-e29a-11f1-904e-002b67aa92f3",
+      "ProductID": "p18",
+      "Technology": "EVA"
+    },
+    {
+      "ID": "6f817066-e29a-11f1-904e-002b67aa92f3",
+      "ProductID": "p19",
+      "Technology": "EVA"
+    },
+    {
+      "ID": "6f817071-e29a-11f1-904e-002b67aa92f3",
+      "ProductID": "p20",
+      "Technology": "EVA"
+    },
+    {
+      "ID": "6f81707c-e29a-11f1-904e-002b67aa92f3",
+      "ProductID": "p21",
+      "Technology": "EVA"
+    },
+    {
+      "ID": "6f817089-e29a-11f1-904e-002b67aa92f3",
+      "ProductID": "p22",
+      "Technology": "EVA"
+    },
+    {
+      "ID": "6f817093-e29a-11f1-904e-002b67aa92f3",
+      "ProductID": "p23",
+      "Technology": "EVA"
+    },
+    {
+      "ID": "6f81709f-e29a-11f1-904e-002b67aa92f3",
+      "ProductID": "p24",
+      "Technology": "EVA"
+    },
+    {
+      "ID": "6f8170a9-e29a-11f1-904e-002b67aa92f3",
+      "ProductID": "p25",
+      "Technology": "EVA"
+    },
+    {
+      "ID": "6f8170b7-e29a-11f1-904e-002b67aa92f3",
+      "ProductID": "p26",
+      "Technology": "EVA"
+    },
+    {
+      "ID": "6f8170c1-e29a-11f1-904e-002b67aa92f3",
+      "ProductID": "p27",
+      "Technology": "EVA"
+    },
+    {
+      "ID": "6f8170cc-e29a-11f1-904e-002b67aa92f3",
+      "ProductID": "p28",
+      "Technology": "EVA"
+    },
+    {
+      "ID": "6f8170d6-e29a-11f1-904e-002b67aa92f3",
+      "ProductID": "p29",
+      "Technology": "EVA"
+    },
+    {
+      "ID": "6f8170e1-e29a-11f1-904e-002b67aa92f3",
+      "ProductID": "p30",
+      "Technology": "EVA"
+    },
+    {
+      "ID": "6f8170eb-e29a-11f1-904e-002b67aa92f3",
+      "ProductID": "p31",
+      "Technology": "EVA"
+    },
+    {
+      "ID": "6f817106-e29a-11f1-904e-002b67aa92f3",
+      "ProductID": "p32",
+      "Technology": "EVA"
+    },
+    {
+      "ID": "6f817111-e29a-11f1-904e-002b67aa92f3",
+      "ProductID": "p33",
+      "Technology": "EVA"
+    },
+    {
+      "ID": "6f81711c-e29a-11f1-904e-002b67aa92f3",
+      "ProductID": "p34",
+      "Technology": "EVA"
+    },
+    {
+      "ID": "6f817127-e29a-11f1-904e-002b67aa92f3",
+      "ProductID": "p35",
+      "Technology": "EVA"
+    },
+    {
+      "ID": "6f817132-e29a-11f1-904e-002b67aa92f3",
+      "ProductID": "p36",
+      "Technology": "EVA"
+    },
+    {
+      "ID": "6f81713c-e29a-11f1-904e-002b67aa92f3",
+      "ProductID": "p37",
+      "Technology": "EVA"
+    },
+    {
+      "ID": "6f817147-e29a-11f1-904e-002b67aa92f3",
+      "ProductID": "p38",
+      "Technology": "EVA"
+    },
+    {
+      "ID": "6f817151-e29a-11f1-904e-002b67aa92f3",
+      "ProductID": "p39",
+      "Technology": "EVA"
+    },
+    {
+      "ID": "6f81715c-e29a-11f1-904e-002b67aa92f3",
+      "ProductID": "p40",
+      "Technology": "EVA"
+    },
+    {
+      "ID": "6f817166-e29a-11f1-904e-002b67aa92f3",
+      "ProductID": "p41",
+      "Technology": "EVA"
+    },
+    {
+      "ID": "6f817171-e29a-11f1-904e-002b67aa92f3",
+      "ProductID": "p42",
+      "Technology": "EVA"
+    },
+    {
+      "ID": "6f81717c-e29a-11f1-904e-002b67aa92f3",
+      "ProductID": "p43",
+      "Technology": "EVA"
+    },
+    {
+      "ID": "6f817186-e29a-11f1-904e-002b67aa92f3",
+      "ProductID": "p44",
+      "Technology": "EVA"
+    },
+    {
+      "ID": "6f817191-e29a-11f1-904e-002b67aa92f3",
+      "ProductID": "p45",
+      "Technology": "EVA"
+    },
+    {
+      "ID": "6f81719c-e29a-11f1-904e-002b67aa92f3",
+      "ProductID": "p46",
+      "Technology": "EVA"
+    },
+    {
+      "ID": "6f8171a6-e29a-11f1-904e-002b67aa92f3",
+      "ProductID": "p47",
+      "Technology": "EVA"
+    },
+    {
+      "ID": "6f8171b2-e29a-11f1-904e-002b67aa92f3",
+      "ProductID": "p48",
+      "Technology": "EVA"
+    },
+    {
+      "ID": "6f8171bd-e29a-11f1-904e-002b67aa92f3",
+      "ProductID": "p49",
+      "Technology": "EVA"
+    },
+    {
+      "ID": "6f8171c7-e29a-11f1-904e-002b67aa92f3",
+      "ProductID": "p50",
+      "Technology": "EVA"
+    },
+    {
+      "ID": "aaac72ed-e038-11f1-a297-002b67aa92f3",
+      "ProductID": "p1111111-1111-1111-1111-111111111111",
+      "Technology": "SoftFoam+"
+    },
+    {
+      "ID": "aaac768d-e038-11f1-a297-002b67aa92f3",
+      "ProductID": "p1111111-1111-1111-1111-111111111111",
+      "Technology": "IMEVA"
+    },
+    {
+      "ID": "aaac7787-e038-11f1-a297-002b67aa92f3",
+      "ProductID": "p5555555-5555-5555-5555-555555555555",
+      "Technology": "Nike Air"
+    },
+    {
+      "ID": "aaac77e7-e038-11f1-a297-002b67aa92f3",
+      "ProductID": "p6666666-6666-6666-6666-666666666666",
+      "Technology": "Cloudfoam"
+    }
+  ],
+  "product_views": [
+    {
+      "UserID": "1a696152-e03d-11f1-a297-002b67aa92f3",
+      "ProductID": "p1111111-1111-1111-1111-111111111111",
+      "ViewedAt": "2026-11-14T22:09:37.000Z"
+    },
+    {
+      "UserID": "1a696152-e03d-11f1-a297-002b67aa92f3",
+      "ProductID": "p01",
+      "ViewedAt": "2026-11-18T17:08:14.000Z"
+    }
+  ],
+  "products": [
+    {
+      "ProductID": "p01",
+      "ProductName": "Кроссовки мужские Nike Air Zoom Pegasus",
+      "SKU": "SKU-P01",
+      "Price": 11990.0,
+      "Discount": 10,
+      "CategoryID": "c1111111-1111-1111-1111-111111111111",
+      "BrandID": "b7777777-7777-7777-7777-777777777777",
+      "Gender": 1,
+      "Season": "Лето",
+      "SportType": "Бег",
+      "UpperMaterial": "Сетка",
+      "Fastener": "Шнуровка",
+      "WaterProtection": "Отсутствует",
+      "Insulation": "Без утеплителя",
+      "IsSale": 1,
+      "IsBestPrice": 1,
+      "IsNewCollection": 0,
+      "IsComingSoon": 0,
+      "IsExclusive": 0,
+      "IsPremium": 0,
+      "IsEco": 0,
+      "ImageUrl": "https://tse4.mm.bing.net/th/id/OIP.dNlcgsRUMglBAe3d5krDcgHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "Description": "Легендарная амортизация для ежедневных пробежек.",
+      "CreatedDate": "2026-11-15T11:28:16.000Z",
+      "Pronation": "Нейтральная",
+      "TrainingType": "Бег по асфальту",
+      "ShoeWidth": "Стандартная",
+      "SoleColor": "Белый",
+      "IsBarefoot": 0
+    },
+    {
+      "ProductID": "p02",
+      "ProductName": "Кроссовки женские adidas Ultraboost Light",
+      "SKU": "SKU-P02",
+      "Price": 15990.0,
+      "Discount": 20,
+      "CategoryID": "c1111111-1111-1111-1111-111111111111",
+      "BrandID": "b8888888-8888-8888-8888-888888888888",
+      "Gender": 2,
+      "Season": "Всесезон",
+      "SportType": "Бег",
+      "UpperMaterial": "Текстиль",
+      "Fastener": "Шнуровка",
+      "WaterProtection": "Отсутствует",
+      "Insulation": "Без утеплителя",
+      "IsSale": 1,
+      "IsBestPrice": 1,
+      "IsNewCollection": 1,
+      "IsComingSoon": 0,
+      "IsExclusive": 0,
+      "IsPremium": 0,
+      "IsEco": 0,
+      "ImageUrl": "https://th.bing.com/th/id/OIP.wNL5NvN0PJ5V_GLgQR4lMAHaHa?r=0&o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "Description": "Самый легкий буст за всю историю adidas.",
+      "CreatedDate": "2026-11-15T11:28:16.000Z",
+      "Pronation": "Нейтральная",
+      "TrainingType": "Бег по асфальту",
+      "ShoeWidth": "Стандартная",
+      "SoleColor": "Белый",
+      "IsBarefoot": 0
+    },
+    {
+      "ProductID": "p03",
+      "ProductName": "Кеды Puma Smash v2",
+      "SKU": "SKU-P03",
+      "Price": 4990.0,
+      "Discount": 0,
+      "CategoryID": "c1111111-1111-1111-1111-111111111111",
+      "BrandID": "b1111111-1111-1111-1111-111111111111",
+      "Gender": 3,
+      "Season": "Демисезон",
+      "SportType": "Лайфстайл",
+      "UpperMaterial": "Кожа",
+      "Fastener": "Шнуровка",
+      "WaterProtection": "Отсутствует",
+      "Insulation": "Без утеплителя",
+      "IsSale": 0,
+      "IsBestPrice": 0,
+      "IsNewCollection": 0,
+      "IsComingSoon": 0,
+      "IsExclusive": 0,
+      "IsPremium": 0,
+      "IsEco": 0,
+      "ImageUrl": "https://th.bing.com/th/id/OIP.88HNbdzUqn7iVciI7ORLwQHaJQ?r=0&o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "Description": "Вечная классика в минималистичном дизайне.",
+      "CreatedDate": "2026-11-15T11:28:16.000Z",
+      "Pronation": "Нейтральная",
+      "TrainingType": "Бег по асфальту",
+      "ShoeWidth": "Стандартная",
+      "SoleColor": "Белый",
+      "IsBarefoot": 0
+    },
+    {
+      "ProductID": "p04",
+      "ProductName": "Ботинки Timberland Premium 6-Inch",
+      "SKU": "SKU-P04",
+      "Price": 18990.0,
+      "Discount": 15,
+      "CategoryID": "c1111111-1111-1111-1111-111111111111",
+      "BrandID": "b9999999-9999-9999-9999-999999999999",
+      "Gender": 1,
+      "Season": "Зима",
+      "SportType": "Туризм",
+      "UpperMaterial": "Натуральная кожа",
+      "Fastener": "Шнуровка",
+      "WaterProtection": "Отсутствует",
+      "Insulation": "Без утеплителя",
+      "IsSale": 1,
+      "IsBestPrice": 1,
+      "IsNewCollection": 0,
+      "IsComingSoon": 0,
+      "IsExclusive": 0,
+      "IsPremium": 0,
+      "IsEco": 0,
+      "ImageUrl": "https://th.bing.com/th/id/OIP.R-LvoT5Pr9H5cbXq2Ly_VwHaHY?r=0&o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "Description": "Водонепроницаемые ботинки, проверенные временем.",
+      "CreatedDate": "2026-11-15T11:28:16.000Z",
+      "Pronation": "Нейтральная",
+      "TrainingType": "Бег по асфальту",
+      "ShoeWidth": "Стандартная",
+      "SoleColor": "Белый",
+      "IsBarefoot": 0
+    },
+    {
+      "ProductID": "p05",
+      "ProductName": "Кроссовки детские Reebok Royal Classic",
+      "SKU": "SKU-P05",
+      "Price": 3490.0,
+      "Discount": 25,
+      "CategoryID": "c1111111-1111-1111-1111-111111111111",
+      "BrandID": "baaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+      "Gender": 4,
+      "Season": "Всесезон",
+      "SportType": "Лайфстайл",
+      "UpperMaterial": "Текстиль",
+      "Fastener": "Липучки",
+      "WaterProtection": "Отсутствует",
+      "Insulation": "Без утеплителя",
+      "IsSale": 1,
+      "IsBestPrice": 0,
+      "IsNewCollection": 1,
+      "IsComingSoon": 0,
+      "IsExclusive": 0,
+      "IsPremium": 0,
+      "IsEco": 0,
+      "ImageUrl": "https://tse2.mm.bing.net/th/id/OIP.Ub1zGQEKIDVDLWzNJbd3WQHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "Description": "Удобные кеды для активных детей.",
+      "CreatedDate": "2026-11-15T11:28:16.000Z",
+      "Pronation": "Нейтральная",
+      "TrainingType": "Бег по асфальту",
+      "ShoeWidth": "Стандартная",
+      "SoleColor": "Белый",
+      "IsBarefoot": 0
+    },
+    {
+      "ProductID": "p06",
+      "ProductName": "Кроссовки женские Salomon Speedcross 6",
+      "SKU": "SKU-P06",
+      "Price": 13990.0,
+      "Discount": 0,
+      "CategoryID": "c1111111-1111-1111-1111-111111111111",
+      "BrandID": "b4444444-4444-4444-4444-444444444444",
+      "Gender": 2,
+      "Season": "Лето",
+      "SportType": "Трейлраннинг",
+      "UpperMaterial": "Сетка",
+      "Fastener": "Шнуровка Quicklace",
+      "WaterProtection": "Отсутствует",
+      "Insulation": "Без утеплителя",
+      "IsSale": 0,
+      "IsBestPrice": 0,
+      "IsNewCollection": 1,
+      "IsComingSoon": 0,
+      "IsExclusive": 0,
+      "IsPremium": 0,
+      "IsEco": 0,
+      "ImageUrl": "https://tse1.mm.bing.net/th/id/OIP.UFVd7LYND-A7CCDehCaiwAHaHa?r=0&w=1500&h=1500&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "Description": "Сцепление и защита для агрессивного бега по бездорожью.",
+      "CreatedDate": "2026-11-15T11:28:16.000Z",
+      "Pronation": "Нейтральная",
+      "TrainingType": "Бег по асфальту",
+      "ShoeWidth": "Стандартная",
+      "SoleColor": "Белый",
+      "IsBarefoot": 0
+    },
+    {
+      "ProductID": "p07",
+      "ProductName": "Сандалии мужские Merrell Sandspur",
+      "SKU": "SKU-P07",
+      "Price": 6490.0,
+      "Discount": 30,
+      "CategoryID": "c1111111-1111-1111-1111-111111111111",
+      "BrandID": "b5555555-5555-5555-5555-555555555555",
+      "Gender": 1,
+      "Season": "Лето",
+      "SportType": "Туризм",
+      "UpperMaterial": "Кожа",
+      "Fastener": "Липучки",
+      "WaterProtection": "Отсутствует",
+      "Insulation": "Без утеплителя",
+      "IsSale": 1,
+      "IsBestPrice": 0,
+      "IsNewCollection": 0,
+      "IsComingSoon": 0,
+      "IsExclusive": 0,
+      "IsPremium": 0,
+      "IsEco": 0,
+      "ImageUrl": "https://content2.rozetka.com.ua/goods/images/big/421085528.jpg",
+      "Description": "Надежные сандалии для походов и прогулок.",
+      "CreatedDate": "2026-11-15T11:28:16.000Z",
+      "Pronation": "Нейтральная",
+      "TrainingType": "Бег по асфальту",
+      "ShoeWidth": "Стандартная",
+      "SoleColor": "Белый",
+      "IsBarefoot": 0
+    },
+    {
+      "ProductID": "p08",
+      "ProductName": "Кроссовки унисекс Asics Gel-Kayano 30",
+      "SKU": "SKU-P08",
+      "Price": 17990.0,
+      "Discount": 10,
+      "CategoryID": "c1111111-1111-1111-1111-111111111111",
+      "BrandID": "b6666666-6666-6666-6666-666666666666",
+      "Gender": 3,
+      "Season": "Всесезон",
+      "SportType": "Бег",
+      "UpperMaterial": "Сетка",
+      "Fastener": "Шнуровка",
+      "WaterProtection": "Отсутствует",
+      "Insulation": "Без утеплителя",
+      "IsSale": 1,
+      "IsBestPrice": 1,
+      "IsNewCollection": 1,
+      "IsComingSoon": 0,
+      "IsExclusive": 0,
+      "IsPremium": 0,
+      "IsEco": 0,
+      "ImageUrl": "https://tse1.mm.bing.net/th/id/OIP.omNXsB6WcWUg76D-XBoE4gHaFj?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "Description": "Максимальный комфорт и поддержка на длинных дистанциях.",
+      "CreatedDate": "2026-11-15T11:28:16.000Z",
+      "Pronation": "Нейтральная",
+      "TrainingType": "Бег по асфальту",
+      "ShoeWidth": "Стандартная",
+      "SoleColor": "Белый",
+      "IsBarefoot": 0
+    },
+    {
+      "ProductID": "p09",
+      "ProductName": "Кеды женские Converse Chuck Taylor",
+      "SKU": "SKU-P09",
+      "Price": 6990.0,
+      "Discount": 0,
+      "CategoryID": "c1111111-1111-1111-1111-111111111111",
+      "BrandID": "b2222222-2222-2222-2222-222222222222",
+      "Gender": 2,
+      "Season": "Демисезон",
+      "SportType": "Лайфстайл",
+      "UpperMaterial": "Текстиль",
+      "Fastener": "Шнуровка",
+      "WaterProtection": "Отсутствует",
+      "Insulation": "Без утеплителя",
+      "IsSale": 0,
+      "IsBestPrice": 0,
+      "IsNewCollection": 0,
+      "IsComingSoon": 0,
+      "IsExclusive": 0,
+      "IsPremium": 0,
+      "IsEco": 0,
+      "ImageUrl": "https://tse4.mm.bing.net/th/id/OIP.vpMSdY9FloAti27P3sYzQAHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "Description": "Культовые кеды, которые подходят ко всему.",
+      "CreatedDate": "2026-11-15T11:28:16.000Z",
+      "Pronation": "Нейтральная",
+      "TrainingType": "Бег по асфальту",
+      "ShoeWidth": "Стандартная",
+      "SoleColor": "Белый",
+      "IsBarefoot": 0
+    },
+    {
+      "ProductID": "p10",
+      "ProductName": "Ботинки зимние детские Demix",
+      "SKU": "SKU-P10",
+      "Price": 4590.0,
+      "Discount": 20,
+      "CategoryID": "c1111111-1111-1111-1111-111111111111",
+      "BrandID": "b5555555-5555-5555-5555-555555555555",
+      "Gender": 4,
+      "Season": "Зима",
+      "SportType": "Лайфстайл",
+      "UpperMaterial": "Искусственная кожа",
+      "Fastener": "Молния",
+      "WaterProtection": "Отсутствует",
+      "Insulation": "Без утеплителя",
+      "IsSale": 1,
+      "IsBestPrice": 0,
+      "IsNewCollection": 0,
+      "IsComingSoon": 0,
+      "IsExclusive": 0,
+      "IsPremium": 0,
+      "IsEco": 0,
+      "ImageUrl": "https://tse4.mm.bing.net/th/id/OIP.XkGai6GsOdDz29NKcdWgMgHaJ4?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "Description": "Теплые и непромокаемые ботинки для суровых зим.",
+      "CreatedDate": "2026-11-15T11:28:16.000Z",
+      "Pronation": "Нейтральная",
+      "TrainingType": "Бег по асфальту",
+      "ShoeWidth": "Стандартная",
+      "SoleColor": "Белый",
+      "IsBarefoot": 0
+    },
+    {
+      "ProductID": "p11",
+      "ProductName": "Кроссовки мужские Under Armour Charged",
+      "SKU": "SKU-P11",
+      "Price": 8990.0,
+      "Discount": 25,
+      "CategoryID": "c1111111-1111-1111-1111-111111111111",
+      "BrandID": "b3333333-3333-3333-3333-333333333333",
+      "Gender": 1,
+      "Season": "Всесезон",
+      "SportType": "Тренажерный зал",
+      "UpperMaterial": "Текстиль",
+      "Fastener": "Шнуровка",
+      "WaterProtection": "Отсутствует",
+      "Insulation": "Без утеплителя",
+      "IsSale": 1,
+      "IsBestPrice": 1,
+      "IsNewCollection": 0,
+      "IsComingSoon": 0,
+      "IsExclusive": 0,
+      "IsPremium": 0,
+      "IsEco": 0,
+      "ImageUrl": "https://tse4.mm.bing.net/th/id/OIP.7quPoDvXX8XE4YZddUETfwHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3",
+      "Description": "Отличная фиксация и амортизация для тренировок.",
+      "CreatedDate": "2026-11-15T11:28:16.000Z",
+      "Pronation": "Нейтральная",
+      "TrainingType": "Бег по асфальту",
+      "ShoeWidth": "Стандартная",
+      "SoleColor": "Белый",
+      "IsBarefoot": 0
+    },
+    {
+      "ProductID": "p12",
+      "ProductName": "Кроссовки женские New Balance 574",
+      "SKU": "SKU-P12",
+      "Price": 9990.0,
+      "Discount": 0,
+      "CategoryID": "c1111111-1111-1111-1111-111111111111",
+      "BrandID": "b7777777-7777-7777-7777-777777777777",
+      "Gender": 2,
+      "Season": "Демисезон",
+      "SportType": "Лайфстайл",
+      "UpperMaterial": "Замша",
+      "Fastener": "Шнуровка",
+      "WaterProtection": "Отсутствует",
+      "Insulation": "Без утеплителя",
+      "IsSale": 0,
+      "IsBestPrice": 0,
+      "IsNewCollection": 1,
+      "IsComingSoon": 0,
+      "IsExclusive": 0,
+      "IsPremium": 0,
+      "IsEco": 0,
+      "ImageUrl": "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=500&q=80",
+      "Description": "Ретро-стиль и непревзойденный комфорт на каждый день.",
+      "CreatedDate": "2026-11-15T11:28:16.000Z",
+      "Pronation": "Нейтральная",
+      "TrainingType": "Бег по асфальту",
+      "ShoeWidth": "Стандартная",
+      "SoleColor": "Белый",
+      "IsBarefoot": 0
+    },
+    {
+      "ProductID": "p13",
+      "ProductName": "Слипоны мужские Vans Classic",
+      "SKU": "SKU-P13",
+      "Price": 5490.0,
+      "Discount": 15,
+      "CategoryID": "c1111111-1111-1111-1111-111111111111",
+      "BrandID": "b4444444-4444-4444-4444-444444444444",
+      "Gender": 1,
+      "Season": "Лето",
+      "SportType": "Скейтбординг",
+      "UpperMaterial": "Текстиль",
+      "Fastener": "Без застежки",
+      "WaterProtection": "Отсутствует",
+      "Insulation": "Без утеплителя",
+      "IsSale": 1,
+      "IsBestPrice": 0,
+      "IsNewCollection": 0,
+      "IsComingSoon": 0,
+      "IsExclusive": 0,
+      "IsPremium": 0,
+      "IsEco": 0,
+      "ImageUrl": "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=500&q=80",
+      "Description": "Классические слипоны для скейт-парка и улиц.",
+      "CreatedDate": "2026-11-15T11:28:16.000Z",
+      "Pronation": "Нейтральная",
+      "TrainingType": "Бег по асфальту",
+      "ShoeWidth": "Стандартная",
+      "SoleColor": "Белый",
+      "IsBarefoot": 0
+    },
+    {
+      "ProductID": "p14",
+      "ProductName": "Кроссовки детские adidas Runfalcon",
+      "SKU": "SKU-P14",
+      "Price": 3990.0,
+      "Discount": 0,
+      "CategoryID": "c1111111-1111-1111-1111-111111111111",
+      "BrandID": "b8888888-8888-8888-8888-888888888888",
+      "Gender": 4,
+      "Season": "Всесезон",
+      "SportType": "Бег",
+      "UpperMaterial": "Текстиль",
+      "Fastener": "Шнуровка",
+      "WaterProtection": "Отсутствует",
+      "Insulation": "Без утеплителя",
+      "IsSale": 0,
+      "IsBestPrice": 0,
+      "IsNewCollection": 0,
+      "IsComingSoon": 0,
+      "IsExclusive": 0,
+      "IsPremium": 0,
+      "IsEco": 0,
+      "ImageUrl": "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=500&q=80",
+      "Description": "Универсальные беговые кроссовки для юных спортсменов.",
+      "CreatedDate": "2026-11-15T11:28:16.000Z",
+      "Pronation": "Нейтральная",
+      "TrainingType": "Бег по асфальту",
+      "ShoeWidth": "Стандартная",
+      "SoleColor": "Белый",
+      "IsBarefoot": 0
+    },
+    {
+      "ProductID": "p15",
+      "ProductName": "Кроссовки женские Fila Disruptor II",
+      "SKU": "SKU-P15",
+      "Price": 7490.0,
+      "Discount": 30,
+      "CategoryID": "c1111111-1111-1111-1111-111111111111",
+      "BrandID": "b2222222-2222-2222-2222-222222222222",
+      "Gender": 2,
+      "Season": "Демисезон",
+      "SportType": "Лайфстайл",
+      "UpperMaterial": "Кожа",
+      "Fastener": "Шнуровка",
+      "WaterProtection": "Отсутствует",
+      "Insulation": "Без утеплителя",
+      "IsSale": 1,
+      "IsBestPrice": 1,
+      "IsNewCollection": 0,
+      "IsComingSoon": 0,
+      "IsExclusive": 0,
+      "IsPremium": 0,
+      "IsEco": 0,
+      "ImageUrl": "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=500&q=80",
+      "Description": "Массивная подошва и дерзкий дизайн в стиле 90-х.",
+      "CreatedDate": "2026-11-15T11:28:16.000Z",
+      "Pronation": "Нейтральная",
+      "TrainingType": "Бег по асфальту",
+      "ShoeWidth": "Стандартная",
+      "SoleColor": "Белый",
+      "IsBarefoot": 0
+    },
+    {
+      "ProductID": "p16",
+      "ProductName": "Куртка мужская The North Face 1996 Retro Nuptse",
+      "SKU": "SKU-P16",
+      "Price": 27990.0,
+      "Discount": 0,
+      "CategoryID": "c2222222-2222-2222-2222-222222222222",
+      "BrandID": "b9999999-9999-9999-9999-999999999999",
+      "Gender": 1,
+      "Season": "Зима",
+      "SportType": "Лайфстайл",
+      "UpperMaterial": "Текстиль",
+      "Fastener": "Молния",
+      "WaterProtection": "Отсутствует",
+      "Insulation": "Без утеплителя",
+      "IsSale": 0,
+      "IsBestPrice": 0,
+      "IsNewCollection": 0,
+      "IsComingSoon": 0,
+      "IsExclusive": 0,
+      "IsPremium": 0,
+      "IsEco": 0,
+      "ImageUrl": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500&q=80",
+      "Description": "Культовый пуховик, который согреет в любой мороз.",
+      "CreatedDate": "2026-11-15T11:28:16.000Z",
+      "Pronation": "Нейтральная",
+      "TrainingType": "Бег по асфальту",
+      "ShoeWidth": "Стандартная",
+      "SoleColor": "Белый",
+      "IsBarefoot": 0
+    },
+    {
+      "ProductID": "p17",
+      "ProductName": "Худи женское Puma Essentials",
+      "SKU": "SKU-P17",
+      "Price": 3990.0,
+      "Discount": 20,
+      "CategoryID": "c2222222-2222-2222-2222-222222222222",
+      "BrandID": "b1111111-1111-1111-1111-111111111111",
+      "Gender": 2,
+      "Season": "Демисезон",
+      "SportType": "Лайфстайл",
+      "UpperMaterial": "Текстиль",
+      "Fastener": "Без застежки",
+      "WaterProtection": "Отсутствует",
+      "Insulation": "Без утеплителя",
+      "IsSale": 1,
+      "IsBestPrice": 0,
+      "IsNewCollection": 0,
+      "IsComingSoon": 0,
+      "IsExclusive": 0,
+      "IsPremium": 0,
+      "IsEco": 0,
+      "ImageUrl": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500&q=80",
+      "Description": "Базовое худи из мягкого хлопка с логотипом бренда.",
+      "CreatedDate": "2026-11-15T11:28:16.000Z",
+      "Pronation": "Нейтральная",
+      "TrainingType": "Бег по асфальту",
+      "ShoeWidth": "Стандартная",
+      "SoleColor": "Белый",
+      "IsBarefoot": 0
+    },
+    {
+      "ProductID": "p18",
+      "ProductName": "Шорты мужские Nike Dri-FIT",
+      "SKU": "SKU-P18",
+      "Price": 2990.0,
+      "Discount": 15,
+      "CategoryID": "c2222222-2222-2222-2222-222222222222",
+      "BrandID": "b7777777-7777-7777-7777-777777777777",
+      "Gender": 1,
+      "Season": "Лето",
+      "SportType": "Бег",
+      "UpperMaterial": "Текстиль",
+      "Fastener": "Без застежки",
+      "WaterProtection": "Отсутствует",
+      "Insulation": "Без утеплителя",
+      "IsSale": 1,
+      "IsBestPrice": 0,
+      "IsNewCollection": 1,
+      "IsComingSoon": 0,
+      "IsExclusive": 0,
+      "IsPremium": 0,
+      "IsEco": 0,
+      "ImageUrl": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500&q=80",
+      "Description": "Легкие шорты, отводящие влагу во время тренировок.",
+      "CreatedDate": "2026-11-15T11:28:16.000Z",
+      "Pronation": "Нейтральная",
+      "TrainingType": "Бег по асфальту",
+      "ShoeWidth": "Стандартная",
+      "SoleColor": "Белый",
+      "IsBarefoot": 0
+    },
+    {
+      "ProductID": "p19",
+      "ProductName": "Джинсы женские Levi's 501 Original",
+      "SKU": "SKU-P19",
+      "Price": 8990.0,
+      "Discount": 0,
+      "CategoryID": "c2222222-2222-2222-2222-222222222222",
+      "BrandID": "b4444444-4444-4444-4444-444444444444",
+      "Gender": 2,
+      "Season": "Всесезон",
+      "SportType": "Лайфстайл",
+      "UpperMaterial": "Текстиль",
+      "Fastener": "Пуговицы",
+      "WaterProtection": "Отсутствует",
+      "Insulation": "Без утеплителя",
+      "IsSale": 0,
+      "IsBestPrice": 0,
+      "IsNewCollection": 0,
+      "IsComingSoon": 0,
+      "IsExclusive": 0,
+      "IsPremium": 0,
+      "IsEco": 0,
+      "ImageUrl": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500&q=80",
+      "Description": "Легендарные прямые джинсы, которые всегда в моде.",
+      "CreatedDate": "2026-11-15T11:28:16.000Z",
+      "Pronation": "Нейтральная",
+      "TrainingType": "Бег по асфальту",
+      "ShoeWidth": "Стандартная",
+      "SoleColor": "Белый",
+      "IsBarefoot": 0
+    },
+    {
+      "ProductID": "p20",
+      "ProductName": "Футболка мужская adidas Badge of Sport",
+      "SKU": "SKU-P20",
+      "Price": 1990.0,
+      "Discount": 25,
+      "CategoryID": "c2222222-2222-2222-2222-222222222222",
+      "BrandID": "b8888888-8888-8888-8888-888888888888",
+      "Gender": 1,
+      "Season": "Всесезон",
+      "SportType": "Фитнес",
+      "UpperMaterial": "Текстиль",
+      "Fastener": "Без застежки",
+      "WaterProtection": "Отсутствует",
+      "Insulation": "Без утеплителя",
+      "IsSale": 1,
+      "IsBestPrice": 0,
+      "IsNewCollection": 0,
+      "IsComingSoon": 0,
+      "IsExclusive": 0,
+      "IsPremium": 0,
+      "IsEco": 0,
+      "ImageUrl": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500&q=80",
+      "Description": "Спортивная футболка с логотипом adidas.",
+      "CreatedDate": "2026-11-15T11:28:16.000Z",
+      "Pronation": "Нейтральная",
+      "TrainingType": "Бег по асфальту",
+      "ShoeWidth": "Стандартная",
+      "SoleColor": "Белый",
+      "IsBarefoot": 0
+    },
+    {
+      "ProductID": "p21",
+      "ProductName": "Платье спортивное Reebok",
+      "SKU": "SKU-P21",
+      "Price": 4990.0,
+      "Discount": 10,
+      "CategoryID": "c2222222-2222-2222-2222-222222222222",
+      "BrandID": "baaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+      "Gender": 2,
+      "Season": "Лето",
+      "SportType": "Теннис",
+      "UpperMaterial": "Текстиль",
+      "Fastener": "Без застежки",
+      "WaterProtection": "Отсутствует",
+      "Insulation": "Без утеплителя",
+      "IsSale": 1,
+      "IsBestPrice": 0,
+      "IsNewCollection": 1,
+      "IsComingSoon": 0,
+      "IsExclusive": 0,
+      "IsPremium": 0,
+      "IsEco": 0,
+      "ImageUrl": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=500&q=80",
+      "Description": "Удобное платье для тенниса и активного отдыха.",
+      "CreatedDate": "2026-11-15T11:28:16.000Z",
+      "Pronation": "Нейтральная",
+      "TrainingType": "Бег по асфальту",
+      "ShoeWidth": "Стандартная",
+      "SoleColor": "Белый",
+      "IsBarefoot": 0
+    },
+    {
+      "ProductID": "p22",
+      "ProductName": "Ветровка женская Outventure",
+      "SKU": "SKU-P22",
+      "Price": 5490.0,
+      "Discount": 30,
+      "CategoryID": "c2222222-2222-2222-2222-222222222222",
+      "BrandID": "b4444444-4444-4444-4444-444444444444",
+      "Gender": 2,
+      "Season": "Демисезон",
+      "SportType": "Туризм",
+      "UpperMaterial": "Текстиль",
+      "Fastener": "Молния",
+      "WaterProtection": "Отсутствует",
+      "Insulation": "Без утеплителя",
+      "IsSale": 1,
+      "IsBestPrice": 1,
+      "IsNewCollection": 0,
+      "IsComingSoon": 0,
+      "IsExclusive": 0,
+      "IsPremium": 0,
+      "IsEco": 0,
+      "ImageUrl": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=500&q=80",
+      "Description": "Ветрозащитная куртка для походов и прогулок.",
+      "CreatedDate": "2026-11-15T11:28:16.000Z",
+      "Pronation": "Нейтральная",
+      "TrainingType": "Бег по асфальту",
+      "ShoeWidth": "Стандартная",
+      "SoleColor": "Белый",
+      "IsBarefoot": 0
+    },
+    {
+      "ProductID": "p23",
+      "ProductName": "Рубашка мужская Columbia Tamiami II",
+      "SKU": "SKU-P23",
+      "Price": 5990.0,
+      "Discount": 0,
+      "CategoryID": "c2222222-2222-2222-2222-222222222222",
+      "BrandID": "b5555555-5555-5555-5555-555555555555",
+      "Gender": 1,
+      "Season": "Лето",
+      "SportType": "Рыбалка",
+      "UpperMaterial": "Текстиль",
+      "Fastener": "Пуговицы",
+      "WaterProtection": "Отсутствует",
+      "Insulation": "Без утеплителя",
+      "IsSale": 0,
+      "IsBestPrice": 0,
+      "IsNewCollection": 0,
+      "IsComingSoon": 0,
+      "IsExclusive": 0,
+      "IsPremium": 0,
+      "IsEco": 0,
+      "ImageUrl": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=500&q=80",
+      "Description": "Рубашка с защитой от солнца и вентиляцией.",
+      "CreatedDate": "2026-11-15T11:28:16.000Z",
+      "Pronation": "Нейтральная",
+      "TrainingType": "Бег по асфальту",
+      "ShoeWidth": "Стандартная",
+      "SoleColor": "Белый",
+      "IsBarefoot": 0
+    },
+    {
+      "ProductID": "p24",
+      "ProductName": "Толстовка детская Demix",
+      "SKU": "SKU-P24",
+      "Price": 2990.0,
+      "Discount": 15,
+      "CategoryID": "c2222222-2222-2222-2222-222222222222",
+      "BrandID": "b5555555-5555-5555-5555-555555555555",
+      "Gender": 4,
+      "Season": "Демисезон",
+      "SportType": "Школа",
+      "UpperMaterial": "Текстиль",
+      "Fastener": "Молния",
+      "WaterProtection": "Отсутствует",
+      "Insulation": "Без утеплителя",
+      "IsSale": 1,
+      "IsBestPrice": 0,
+      "IsNewCollection": 0,
+      "IsComingSoon": 0,
+      "IsExclusive": 0,
+      "IsPremium": 0,
+      "IsEco": 0,
+      "ImageUrl": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=500&q=80",
+      "Description": "Яркая и теплая толстовка для активных детей.",
+      "CreatedDate": "2026-11-15T11:28:16.000Z",
+      "Pronation": "Нейтральная",
+      "TrainingType": "Бег по асфальту",
+      "ShoeWidth": "Стандартная",
+      "SoleColor": "Белый",
+      "IsBarefoot": 0
+    },
+    {
+      "ProductID": "p25",
+      "ProductName": "Леггинсы женские Nike Sculpt",
+      "SKU": "SKU-P25",
+      "Price": 4490.0,
+      "Discount": 20,
+      "CategoryID": "c2222222-2222-2222-2222-222222222222",
+      "BrandID": "b7777777-7777-7777-7777-777777777777",
+      "Gender": 2,
+      "Season": "Всесезон",
+      "SportType": "Йога",
+      "UpperMaterial": "Текстиль",
+      "Fastener": "Без застежки",
+      "WaterProtection": "Отсутствует",
+      "Insulation": "Без утеплителя",
+      "IsSale": 1,
+      "IsBestPrice": 0,
+      "IsNewCollection": 1,
+      "IsComingSoon": 0,
+      "IsExclusive": 0,
+      "IsPremium": 0,
+      "IsEco": 0,
+      "ImageUrl": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=500&q=80",
+      "Description": "Плотные леггинсы с эффектом пуш-ап.",
+      "CreatedDate": "2026-11-15T11:28:16.000Z",
+      "Pronation": "Нейтральная",
+      "TrainingType": "Бег по асфальту",
+      "ShoeWidth": "Стандартная",
+      "SoleColor": "Белый",
+      "IsBarefoot": 0
+    },
+    {
+      "ProductID": "p26",
+      "ProductName": "Куртка зимняя детская Kappa",
+      "SKU": "SKU-P26",
+      "Price": 7990.0,
+      "Discount": 25,
+      "CategoryID": "c2222222-2222-2222-2222-222222222222",
+      "BrandID": "b3333333-3333-3333-3333-333333333333",
+      "Gender": 4,
+      "Season": "Зима",
+      "SportType": "Лайфстайл",
+      "UpperMaterial": "Текстиль",
+      "Fastener": "Молния",
+      "WaterProtection": "Отсутствует",
+      "Insulation": "Без утеплителя",
+      "IsSale": 1,
+      "IsBestPrice": 1,
+      "IsNewCollection": 0,
+      "IsComingSoon": 0,
+      "IsExclusive": 0,
+      "IsPremium": 0,
+      "IsEco": 0,
+      "ImageUrl": "https://images.unsplash.com/photo-1578587018452-892bacefd3f2?w=500&q=80",
+      "Description": "Теплая куртка с капюшоном для зимних игр.",
+      "CreatedDate": "2026-11-15T11:28:16.000Z",
+      "Pronation": "Нейтральная",
+      "TrainingType": "Бег по асфальту",
+      "ShoeWidth": "Стандартная",
+      "SoleColor": "Белый",
+      "IsBarefoot": 0
+    },
+    {
+      "ProductID": "p27",
+      "ProductName": "Свитшот женский FILA",
+      "SKU": "SKU-P27",
+      "Price": 3990.0,
+      "Discount": 0,
+      "CategoryID": "c2222222-2222-2222-2222-222222222222",
+      "BrandID": "b2222222-2222-2222-2222-222222222222",
+      "Gender": 2,
+      "Season": "Демисезон",
+      "SportType": "Лайфстайл",
+      "UpperMaterial": "Текстиль",
+      "Fastener": "Без застежки",
+      "WaterProtection": "Отсутствует",
+      "Insulation": "Без утеплителя",
+      "IsSale": 0,
+      "IsBestPrice": 0,
+      "IsNewCollection": 0,
+      "IsComingSoon": 0,
+      "IsExclusive": 0,
+      "IsPremium": 0,
+      "IsEco": 0,
+      "ImageUrl": "https://images.unsplash.com/photo-1578587018452-892bacefd3f2?w=500&q=80",
+      "Description": "Уютный свитшот с логотипом FILA.",
+      "CreatedDate": "2026-11-15T11:28:16.000Z",
+      "Pronation": "Нейтральная",
+      "TrainingType": "Бег по асфальту",
+      "ShoeWidth": "Стандартная",
+      "SoleColor": "Белый",
+      "IsBarefoot": 0
+    },
+    {
+      "ProductID": "p28",
+      "ProductName": "Брюки карго мужские The North Face",
+      "SKU": "SKU-P28",
+      "Price": 6990.0,
+      "Discount": 10,
+      "CategoryID": "c2222222-2222-2222-2222-222222222222",
+      "BrandID": "b9999999-9999-9999-9999-999999999999",
+      "Gender": 1,
+      "Season": "Всесезон",
+      "SportType": "Туризм",
+      "UpperMaterial": "Текстиль",
+      "Fastener": "Пуговицы",
+      "WaterProtection": "Отсутствует",
+      "Insulation": "Без утеплителя",
+      "IsSale": 1,
+      "IsBestPrice": 0,
+      "IsNewCollection": 0,
+      "IsComingSoon": 0,
+      "IsExclusive": 0,
+      "IsPremium": 0,
+      "IsEco": 0,
+      "ImageUrl": "https://images.unsplash.com/photo-1578587018452-892bacefd3f2?w=500&q=80",
+      "Description": "Прочные брюки с множеством карманов.",
+      "CreatedDate": "2026-11-15T11:28:16.000Z",
+      "Pronation": "Нейтральная",
+      "TrainingType": "Бег по асфальту",
+      "ShoeWidth": "Стандартная",
+      "SoleColor": "Белый",
+      "IsBarefoot": 0
+    },
+    {
+      "ProductID": "p29",
+      "ProductName": "Спортивный костюм детский adidas",
+      "SKU": "SKU-P29",
+      "Price": 5990.0,
+      "Discount": 20,
+      "CategoryID": "c2222222-2222-2222-2222-222222222222",
+      "BrandID": "b8888888-8888-8888-8888-888888888888",
+      "Gender": 4,
+      "Season": "Всесезон",
+      "SportType": "Фитнес",
+      "UpperMaterial": "Текстиль",
+      "Fastener": "Молния",
+      "WaterProtection": "Отсутствует",
+      "Insulation": "Без утеплителя",
+      "IsSale": 1,
+      "IsBestPrice": 0,
+      "IsNewCollection": 1,
+      "IsComingSoon": 0,
+      "IsExclusive": 0,
+      "IsPremium": 0,
+      "IsEco": 0,
+      "ImageUrl": "https://images.unsplash.com/photo-1578587018452-892bacefd3f2?w=500&q=80",
+      "Description": "Классический костюм в стиле adidas.",
+      "CreatedDate": "2026-11-15T11:28:16.000Z",
+      "Pronation": "Нейтральная",
+      "TrainingType": "Бег по асфальту",
+      "ShoeWidth": "Стандартная",
+      "SoleColor": "Белый",
+      "IsBarefoot": 0
+    },
+    {
+      "ProductID": "p30",
+      "ProductName": "Джемпер женский Reebok",
+      "SKU": "SKU-P30",
+      "Price": 3490.0,
+      "Discount": 0,
+      "CategoryID": "c2222222-2222-2222-2222-222222222222",
+      "BrandID": "baaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+      "Gender": 2,
+      "Season": "Зима",
+      "SportType": "Лайфстайл",
+      "UpperMaterial": "Текстиль",
+      "Fastener": "Без застежки",
+      "WaterProtection": "Отсутствует",
+      "Insulation": "Без утеплителя",
+      "IsSale": 0,
+      "IsBestPrice": 0,
+      "IsNewCollection": 0,
+      "IsComingSoon": 0,
+      "IsExclusive": 0,
+      "IsPremium": 0,
+      "IsEco": 0,
+      "ImageUrl": "https://images.unsplash.com/photo-1578587018452-892bacefd3f2?w=500&q=80",
+      "Description": "Теплый джемпер из флиса.",
+      "CreatedDate": "2026-11-15T11:28:16.000Z",
+      "Pronation": "Нейтральная",
+      "TrainingType": "Бег по асфальту",
+      "ShoeWidth": "Стандартная",
+      "SoleColor": "Белый",
+      "IsBarefoot": 0
+    },
+    {
+      "ProductID": "p31",
+      "ProductName": "Рюкзак городской Nike Heritage",
+      "SKU": "SKU-P31",
+      "Price": 2990.0,
+      "Discount": 15,
+      "CategoryID": "c3333333-3333-3333-3333-333333333333",
+      "BrandID": "b7777777-7777-7777-7777-777777777777",
+      "Gender": 3,
+      "Season": "Всесезон",
+      "SportType": "Лайфстайл",
+      "UpperMaterial": "Полиэстер",
+      "Fastener": "Молния",
+      "WaterProtection": "Отсутствует",
+      "Insulation": "Без утеплителя",
+      "IsSale": 1,
+      "IsBestPrice": 0,
+      "IsNewCollection": 0,
+      "IsComingSoon": 0,
+      "IsExclusive": 0,
+      "IsPremium": 0,
+      "IsEco": 0,
+      "ImageUrl": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=500&q=80",
+      "Description": "Вместительный рюкзак для школы и тренировок.",
+      "CreatedDate": "2026-11-15T11:28:16.000Z",
+      "Pronation": "Нейтральная",
+      "TrainingType": "Бег по асфальту",
+      "ShoeWidth": "Стандартная",
+      "SoleColor": "Белый",
+      "IsBarefoot": 0
+    },
+    {
+      "ProductID": "p32",
+      "ProductName": "Бутылка для воды Outventure 750 мл",
+      "SKU": "SKU-P32",
+      "Price": 499.0,
+      "Discount": 20,
+      "CategoryID": "c3333333-3333-3333-3333-333333333333",
+      "BrandID": "b4444444-4444-4444-4444-444444444444",
+      "Gender": 3,
+      "Season": "Всесезон",
+      "SportType": "Туризм",
+      "UpperMaterial": "Пластик",
+      "Fastener": "Шнурки",
+      "WaterProtection": "Отсутствует",
+      "Insulation": "Без утеплителя",
+      "IsSale": 1,
+      "IsBestPrice": 0,
+      "IsNewCollection": 1,
+      "IsComingSoon": 0,
+      "IsExclusive": 0,
+      "IsPremium": 0,
+      "IsEco": 0,
+      "ImageUrl": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=500&q=80",
+      "Description": "Удобная спортивная бутылка без BPA.",
+      "CreatedDate": "2026-11-15T11:28:16.000Z",
+      "Pronation": "Нейтральная",
+      "TrainingType": "Бег по асфальту",
+      "ShoeWidth": "Стандартная",
+      "SoleColor": "Белый",
+      "IsBarefoot": 0
+    },
+    {
+      "ProductID": "p33",
+      "ProductName": "Кепка бейсболка adidas",
+      "SKU": "SKU-P33",
+      "Price": 1290.0,
+      "Discount": 10,
+      "CategoryID": "c3333333-3333-3333-3333-333333333333",
+      "BrandID": "b8888888-8888-8888-8888-888888888888",
+      "Gender": 1,
+      "Season": "Лето",
+      "SportType": "Лайфстайл",
+      "UpperMaterial": "Хлопок",
+      "Fastener": "Липучка",
+      "WaterProtection": "Отсутствует",
+      "Insulation": "Без утеплителя",
+      "IsSale": 1,
+      "IsBestPrice": 0,
+      "IsNewCollection": 0,
+      "IsComingSoon": 0,
+      "IsExclusive": 0,
+      "IsPremium": 0,
+      "IsEco": 0,
+      "ImageUrl": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=500&q=80",
+      "Description": "Классическая бейсболка с логотипом.",
+      "CreatedDate": "2026-11-15T11:28:16.000Z",
+      "Pronation": "Нейтральная",
+      "TrainingType": "Бег по асфальту",
+      "ShoeWidth": "Стандартная",
+      "SoleColor": "Белый",
+      "IsBarefoot": 0
+    },
+    {
+      "ProductID": "p34",
+      "ProductName": "Перчатки для фитнеса Demix",
+      "SKU": "SKU-P34",
+      "Price": 899.0,
+      "Discount": 0,
+      "CategoryID": "c3333333-3333-3333-3333-333333333333",
+      "BrandID": "b5555555-5555-5555-5555-555555555555",
+      "Gender": 3,
+      "Season": "Всесезон",
+      "SportType": "Фитнес",
+      "UpperMaterial": "Синтетика",
+      "Fastener": "Липучка",
+      "WaterProtection": "Отсутствует",
+      "Insulation": "Без утеплителя",
+      "IsSale": 0,
+      "IsBestPrice": 0,
+      "IsNewCollection": 0,
+      "IsComingSoon": 0,
+      "IsExclusive": 0,
+      "IsPremium": 0,
+      "IsEco": 0,
+      "ImageUrl": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=500&q=80",
+      "Description": "Защита рук при работе с тяжестями.",
+      "CreatedDate": "2026-11-15T11:28:16.000Z",
+      "Pronation": "Нейтральная",
+      "TrainingType": "Бег по асфальту",
+      "ShoeWidth": "Стандартная",
+      "SoleColor": "Белый",
+      "IsBarefoot": 0
+    },
+    {
+      "ProductID": "p35",
+      "ProductName": "Сумка спортивная Puma Phase",
+      "SKU": "SKU-P35",
+      "Price": 2490.0,
+      "Discount": 20,
+      "CategoryID": "c3333333-3333-3333-3333-333333333333",
+      "BrandID": "b1111111-1111-1111-1111-111111111111",
+      "Gender": 3,
+      "Season": "Всесезон",
+      "SportType": "Фитнес",
+      "UpperMaterial": "Полиэстер",
+      "Fastener": "Молния",
+      "WaterProtection": "Отсутствует",
+      "Insulation": "Без утеплителя",
+      "IsSale": 1,
+      "IsBestPrice": 0,
+      "IsNewCollection": 0,
+      "IsComingSoon": 0,
+      "IsExclusive": 0,
+      "IsPremium": 0,
+      "IsEco": 0,
+      "ImageUrl": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=500&q=80",
+      "Description": "Сумка для тренировок и поездок.",
+      "CreatedDate": "2026-11-15T11:28:16.000Z",
+      "Pronation": "Нейтральная",
+      "TrainingType": "Бег по асфальту",
+      "ShoeWidth": "Стандартная",
+      "SoleColor": "Белый",
+      "IsBarefoot": 0
+    },
+    {
+      "ProductID": "p36",
+      "ProductName": "Шапка вязаная The North Face",
+      "SKU": "SKU-P36",
+      "Price": 1990.0,
+      "Discount": 15,
+      "CategoryID": "c3333333-3333-3333-3333-333333333333",
+      "BrandID": "b9999999-9999-9999-9999-999999999999",
+      "Gender": 3,
+      "Season": "Зима",
+      "SportType": "Лайфстайл",
+      "UpperMaterial": "Акрил",
+      "Fastener": "Шнурки",
+      "WaterProtection": "Отсутствует",
+      "Insulation": "Без утеплителя",
+      "IsSale": 1,
+      "IsBestPrice": 0,
+      "IsNewCollection": 1,
+      "IsComingSoon": 0,
+      "IsExclusive": 0,
+      "IsPremium": 0,
+      "IsEco": 0,
+      "ImageUrl": "https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=500&q=80",
+      "Description": "Теплая шапка с помпоном.",
+      "CreatedDate": "2026-11-15T11:28:16.000Z",
+      "Pronation": "Нейтральная",
+      "TrainingType": "Бег по асфальту",
+      "ShoeWidth": "Стандартная",
+      "SoleColor": "Белый",
+      "IsBarefoot": 0
+    },
+    {
+      "ProductID": "p37",
+      "ProductName": "Очки солнцезащитные Nike",
+      "SKU": "SKU-P37",
+      "Price": 3490.0,
+      "Discount": 0,
+      "CategoryID": "c3333333-3333-3333-3333-333333333333",
+      "BrandID": "b7777777-7777-7777-7777-777777777777",
+      "Gender": 3,
+      "Season": "Лето",
+      "SportType": "Бег",
+      "UpperMaterial": "Пластик",
+      "Fastener": "Шнурки",
+      "WaterProtection": "Отсутствует",
+      "Insulation": "Без утеплителя",
+      "IsSale": 0,
+      "IsBestPrice": 0,
+      "IsNewCollection": 0,
+      "IsComingSoon": 0,
+      "IsExclusive": 0,
+      "IsPremium": 0,
+      "IsEco": 0,
+      "ImageUrl": "https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=500&q=80",
+      "Description": "Спортивные очки с защитой от УФ.",
+      "CreatedDate": "2026-11-15T11:28:16.000Z",
+      "Pronation": "Нейтральная",
+      "TrainingType": "Бег по асфальту",
+      "ShoeWidth": "Стандартная",
+      "SoleColor": "Белый",
+      "IsBarefoot": 0
+    },
+    {
+      "ProductID": "p38",
+      "ProductName": "Носки спортивные 3 пары",
+      "SKU": "SKU-P38",
+      "Price": 599.0,
+      "Discount": 30,
+      "CategoryID": "c3333333-3333-3333-3333-333333333333",
+      "BrandID": "b8888888-8888-8888-8888-888888888888",
+      "Gender": 3,
+      "Season": "Всесезон",
+      "SportType": "Фитнес",
+      "UpperMaterial": "Хлопок",
+      "Fastener": "Шнурки",
+      "WaterProtection": "Отсутствует",
+      "Insulation": "Без утеплителя",
+      "IsSale": 1,
+      "IsBestPrice": 0,
+      "IsNewCollection": 0,
+      "IsComingSoon": 0,
+      "IsExclusive": 0,
+      "IsPremium": 0,
+      "IsEco": 0,
+      "ImageUrl": "https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=500&q=80",
+      "Description": "Комфортные носки для ежедневного ношения.",
+      "CreatedDate": "2026-11-15T11:28:16.000Z",
+      "Pronation": "Нейтральная",
+      "TrainingType": "Бег по асфальту",
+      "ShoeWidth": "Стандартная",
+      "SoleColor": "Белый",
+      "IsBarefoot": 0
+    },
+    {
+      "ProductID": "p39",
+      "ProductName": "Браслет фитнес-трекер Xiaomi",
+      "SKU": "SKU-P39",
+      "Price": 2990.0,
+      "Discount": 10,
+      "CategoryID": "c3333333-3333-3333-3333-333333333333",
+      "BrandID": "b6666666-6666-6666-6666-666666666666",
+      "Gender": 3,
+      "Season": "Всесезон",
+      "SportType": "Фитнес",
+      "UpperMaterial": "Силикон",
+      "Fastener": "Шнурки",
+      "WaterProtection": "Отсутствует",
+      "Insulation": "Без утеплителя",
+      "IsSale": 1,
+      "IsBestPrice": 0,
+      "IsNewCollection": 0,
+      "IsComingSoon": 0,
+      "IsExclusive": 0,
+      "IsPremium": 0,
+      "IsEco": 0,
+      "ImageUrl": "https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=500&q=80",
+      "Description": "Отслеживание активности и сна.",
+      "CreatedDate": "2026-11-15T11:28:16.000Z",
+      "Pronation": "Нейтральная",
+      "TrainingType": "Бег по асфальту",
+      "ShoeWidth": "Стандартная",
+      "SoleColor": "Белый",
+      "IsBarefoot": 0
+    },
+    {
+      "ProductID": "p40",
+      "ProductName": "Ремень для брюк мужской",
+      "SKU": "SKU-P40",
+      "Price": 1290.0,
+      "Discount": 0,
+      "CategoryID": "c3333333-3333-3333-3333-333333333333",
+      "BrandID": "b4444444-4444-4444-4444-444444444444",
+      "Gender": 1,
+      "Season": "Всесезон",
+      "SportType": "Лайфстайл",
+      "UpperMaterial": "Кожа",
+      "Fastener": "Пряжка",
+      "WaterProtection": "Отсутствует",
+      "Insulation": "Без утеплителя",
+      "IsSale": 0,
+      "IsBestPrice": 0,
+      "IsNewCollection": 0,
+      "IsComingSoon": 0,
+      "IsExclusive": 0,
+      "IsPremium": 0,
+      "IsEco": 0,
+      "ImageUrl": "https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=500&q=80",
+      "Description": "Классический кожаный ремень.",
+      "CreatedDate": "2026-11-15T11:28:16.000Z",
+      "Pronation": "Нейтральная",
+      "TrainingType": "Бег по асфальту",
+      "ShoeWidth": "Стандартная",
+      "SoleColor": "Белый",
+      "IsBarefoot": 0
+    },
+    {
+      "ProductID": "p41",
+      "ProductName": "Зонт автоматический",
+      "SKU": "SKU-P41",
+      "Price": 1490.0,
+      "Discount": 20,
+      "CategoryID": "c3333333-3333-3333-3333-333333333333",
+      "BrandID": "b5555555-5555-5555-5555-555555555555",
+      "Gender": 3,
+      "Season": "Всесезон",
+      "SportType": "Лайфстайл",
+      "UpperMaterial": "Нейлон",
+      "Fastener": "Кнопка",
+      "WaterProtection": "Отсутствует",
+      "Insulation": "Без утеплителя",
+      "IsSale": 1,
+      "IsBestPrice": 0,
+      "IsNewCollection": 1,
+      "IsComingSoon": 0,
+      "IsExclusive": 0,
+      "IsPremium": 0,
+      "IsEco": 0,
+      "ImageUrl": "https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=500&q=80",
+      "Description": "Надежный зонт для любой погоды.",
+      "CreatedDate": "2026-11-15T11:28:16.000Z",
+      "Pronation": "Нейтральная",
+      "TrainingType": "Бег по асфальту",
+      "ShoeWidth": "Стандартная",
+      "SoleColor": "Белый",
+      "IsBarefoot": 0
+    },
+    {
+      "ProductID": "p42",
+      "ProductName": "Поясная сумка (бананка) Puma",
+      "SKU": "SKU-P42",
+      "Price": 1890.0,
+      "Discount": 15,
+      "CategoryID": "c3333333-3333-3333-3333-333333333333",
+      "BrandID": "b1111111-1111-1111-1111-111111111111",
+      "Gender": 3,
+      "Season": "Всесезон",
+      "SportType": "Лайфстайл",
+      "UpperMaterial": "Полиэстер",
+      "Fastener": "Молния",
+      "WaterProtection": "Отсутствует",
+      "Insulation": "Без утеплителя",
+      "IsSale": 1,
+      "IsBestPrice": 0,
+      "IsNewCollection": 0,
+      "IsComingSoon": 0,
+      "IsExclusive": 0,
+      "IsPremium": 0,
+      "IsEco": 0,
+      "ImageUrl": "https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=500&q=80",
+      "Description": "Стильная сумка для документов и телефона.",
+      "CreatedDate": "2026-11-15T11:28:16.000Z",
+      "Pronation": "Нейтральная",
+      "TrainingType": "Бег по асфальту",
+      "ShoeWidth": "Стандартная",
+      "SoleColor": "Белый",
+      "IsBarefoot": 0
+    },
+    {
+      "ProductID": "p43",
+      "ProductName": "Гантели разборные 10 кг",
+      "SKU": "SKU-P43",
+      "Price": 3990.0,
+      "Discount": 0,
+      "CategoryID": "c4444444-4444-4444-4444-444444444444",
+      "BrandID": "b5555555-5555-5555-5555-555555555555",
+      "Gender": 3,
+      "Season": "Всесезон",
+      "SportType": "Тренажерный зал",
+      "UpperMaterial": "Металл",
+      "Fastener": "Шнурки",
+      "WaterProtection": "Отсутствует",
+      "Insulation": "Без утеплителя",
+      "IsSale": 0,
+      "IsBestPrice": 0,
+      "IsNewCollection": 0,
+      "IsComingSoon": 0,
+      "IsExclusive": 0,
+      "IsPremium": 0,
+      "IsEco": 0,
+      "ImageUrl": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=500&q=80",
+      "Description": "Набор для домашних тренировок.",
+      "CreatedDate": "2026-11-15T11:28:16.000Z",
+      "Pronation": "Нейтральная",
+      "TrainingType": "Бег по асфальту",
+      "ShoeWidth": "Стандартная",
+      "SoleColor": "Белый",
+      "IsBarefoot": 0
+    },
+    {
+      "ProductID": "p44",
+      "ProductName": "Коврик для йоги Outventure",
+      "SKU": "SKU-P44",
+      "Price": 1990.0,
+      "Discount": 10,
+      "CategoryID": "c4444444-4444-4444-4444-444444444444",
+      "BrandID": "b4444444-4444-4444-4444-444444444444",
+      "Gender": 3,
+      "Season": "Всесезон",
+      "SportType": "Йога",
+      "UpperMaterial": "Резина",
+      "Fastener": "Шнурки",
+      "WaterProtection": "Отсутствует",
+      "Insulation": "Без утеплителя",
+      "IsSale": 1,
+      "IsBestPrice": 0,
+      "IsNewCollection": 0,
+      "IsComingSoon": 0,
+      "IsExclusive": 0,
+      "IsPremium": 0,
+      "IsEco": 0,
+      "ImageUrl": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=500&q=80",
+      "Description": "Нескользящий коврик для комфортных занятий.",
+      "CreatedDate": "2026-11-15T11:28:16.000Z",
+      "Pronation": "Нейтральная",
+      "TrainingType": "Бег по асфальту",
+      "ShoeWidth": "Стандартная",
+      "SoleColor": "Белый",
+      "IsBarefoot": 0
+    },
+    {
+      "ProductID": "p45",
+      "ProductName": "Скакалка скоростная",
+      "SKU": "SKU-P45",
+      "Price": 690.0,
+      "Discount": 20,
+      "CategoryID": "c4444444-4444-4444-4444-444444444444",
+      "BrandID": "b7777777-7777-7777-7777-777777777777",
+      "Gender": 3,
+      "Season": "Всесезон",
+      "SportType": "Фитнес",
+      "UpperMaterial": "Пластик",
+      "Fastener": "Шнурки",
+      "WaterProtection": "Отсутствует",
+      "Insulation": "Без утеплителя",
+      "IsSale": 1,
+      "IsBestPrice": 0,
+      "IsNewCollection": 1,
+      "IsComingSoon": 0,
+      "IsExclusive": 0,
+      "IsPremium": 0,
+      "IsEco": 0,
+      "ImageUrl": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=500&q=80",
+      "Description": "Скакалка для кардио и разминки.",
+      "CreatedDate": "2026-11-15T11:28:16.000Z",
+      "Pronation": "Нейтральная",
+      "TrainingType": "Бег по асфальту",
+      "ShoeWidth": "Стандартная",
+      "SoleColor": "Белый",
+      "IsBarefoot": 0
+    },
+    {
+      "ProductID": "p46",
+      "ProductName": "Эспандер кистевой",
+      "SKU": "SKU-P46",
+      "Price": 390.0,
+      "Discount": 0,
+      "CategoryID": "c4444444-4444-4444-4444-444444444444",
+      "BrandID": "b5555555-5555-5555-5555-555555555555",
+      "Gender": 3,
+      "Season": "Всесезон",
+      "SportType": "Фитнес",
+      "UpperMaterial": "Резина",
+      "Fastener": "Шнурки",
+      "WaterProtection": "Отсутствует",
+      "Insulation": "Без утеплителя",
+      "IsSale": 0,
+      "IsBestPrice": 0,
+      "IsNewCollection": 0,
+      "IsComingSoon": 0,
+      "IsExclusive": 0,
+      "IsPremium": 0,
+      "IsEco": 0,
+      "ImageUrl": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=500&q=80",
+      "Description": "Укрепляет мышцы рук и запястий.",
+      "CreatedDate": "2026-11-15T11:28:16.000Z",
+      "Pronation": "Нейтральная",
+      "TrainingType": "Бег по асфальту",
+      "ShoeWidth": "Стандартная",
+      "SoleColor": "Белый",
+      "IsBarefoot": 0
+    },
+    {
+      "ProductID": "p47",
+      "ProductName": "Бинт эластичный спортивный",
+      "SKU": "SKU-P47",
+      "Price": 290.0,
+      "Discount": 10,
+      "CategoryID": "c4444444-4444-4444-4444-444444444444",
+      "BrandID": "b4444444-4444-4444-4444-444444444444",
+      "Gender": 3,
+      "Season": "Всесезон",
+      "SportType": "Травматология",
+      "UpperMaterial": "Текстиль",
+      "Fastener": "Шнурки",
+      "WaterProtection": "Отсутствует",
+      "Insulation": "Без утеплителя",
+      "IsSale": 1,
+      "IsBestPrice": 0,
+      "IsNewCollection": 0,
+      "IsComingSoon": 0,
+      "IsExclusive": 0,
+      "IsPremium": 0,
+      "IsEco": 0,
+      "ImageUrl": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=500&q=80",
+      "Description": "Для фиксации суставов при тренировках.",
+      "CreatedDate": "2026-11-15T11:28:16.000Z",
+      "Pronation": "Нейтральная",
+      "TrainingType": "Бег по асфальту",
+      "ShoeWidth": "Стандартная",
+      "SoleColor": "Белый",
+      "IsBarefoot": 0
+    },
+    {
+      "ProductID": "p48",
+      "ProductName": "Массажный ролл Demix",
+      "SKU": "SKU-P48",
+      "Price": 1590.0,
+      "Discount": 20,
+      "CategoryID": "c4444444-4444-4444-4444-444444444444",
+      "BrandID": "b5555555-5555-5555-5555-555555555555",
+      "Gender": 3,
+      "Season": "Всесезон",
+      "SportType": "Восстановление",
+      "UpperMaterial": "Пенополиуретан",
+      "Fastener": "Шнурки",
+      "WaterProtection": "Отсутствует",
+      "Insulation": "Без утеплителя",
+      "IsSale": 1,
+      "IsBestPrice": 0,
+      "IsNewCollection": 1,
+      "IsComingSoon": 0,
+      "IsExclusive": 0,
+      "IsPremium": 0,
+      "IsEco": 0,
+      "ImageUrl": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=500&q=80",
+      "Description": "Для миофасциального массажа после тренировок.",
+      "CreatedDate": "2026-11-15T11:28:16.000Z",
+      "Pronation": "Нейтральная",
+      "TrainingType": "Бег по асфальту",
+      "ShoeWidth": "Стандартная",
+      "SoleColor": "Белый",
+      "IsBarefoot": 0
+    },
+    {
+      "ProductID": "p49",
+      "ProductName": "Фитнес-резинка (набор)",
+      "SKU": "SKU-P49",
+      "Price": 890.0,
+      "Discount": 15,
+      "CategoryID": "c4444444-4444-4444-4444-444444444444",
+      "BrandID": "b7777777-7777-7777-7777-777777777777",
+      "Gender": 3,
+      "Season": "Всесезон",
+      "SportType": "Фитнес",
+      "UpperMaterial": "Латекс",
+      "Fastener": "Шнурки",
+      "WaterProtection": "Отсутствует",
+      "Insulation": "Без утеплителя",
+      "IsSale": 1,
+      "IsBestPrice": 0,
+      "IsNewCollection": 0,
+      "IsComingSoon": 0,
+      "IsExclusive": 0,
+      "IsPremium": 0,
+      "IsEco": 0,
+      "ImageUrl": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=500&q=80",
+      "Description": "Набор из 3 резинок разной жесткости.",
+      "CreatedDate": "2026-11-15T11:28:16.000Z",
+      "Pronation": "Нейтральная",
+      "TrainingType": "Бег по асфальту",
+      "ShoeWidth": "Стандартная",
+      "SoleColor": "Белый",
+      "IsBarefoot": 0
+    },
+    {
+      "ProductID": "p50",
+      "ProductName": "Подушка для шеи (дорожная)",
+      "SKU": "SKU-P50",
+      "Price": 790.0,
+      "Discount": 0,
+      "CategoryID": "c3333333-3333-3333-3333-333333333333",
+      "BrandID": "b4444444-4444-4444-4444-444444444444",
+      "Gender": 3,
+      "Season": "Всесезон",
+      "SportType": "Туризм",
+      "UpperMaterial": "Пена с эффектом памяти",
+      "Fastener": "Шнурки",
+      "WaterProtection": "Отсутствует",
+      "Insulation": "Без утеплителя",
+      "IsSale": 0,
+      "IsBestPrice": 0,
+      "IsNewCollection": 0,
+      "IsComingSoon": 0,
+      "IsExclusive": 0,
+      "IsPremium": 0,
+      "IsEco": 0,
+      "ImageUrl": "https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=500&q=80",
+      "Description": "Для комфортного сна в путешествиях.",
+      "CreatedDate": "2026-11-15T11:28:16.000Z",
+      "Pronation": "Нейтральная",
+      "TrainingType": "Бег по асфальту",
+      "ShoeWidth": "Стандартная",
+      "SoleColor": "Белый",
+      "IsBarefoot": 0
+    }
+  ],
+  "profile_menu_items": [
+    {
+      "MenuID": "912fa760-e1c4-11f1-904e-002b67aa92f3",
+      "Title": "Мои заказы",
+      "Icon": "bag-handle-outline",
+      "BadgeText": null,
+      "IsNew": 0,
+      "SortOrder": 1,
+      "IsActive": 1
+    },
+    {
+      "MenuID": "912fad8a-e1c4-11f1-904e-002b67aa92f3",
+      "Title": "Мои возвраты",
+      "Icon": "return-down-back-outline",
+      "BadgeText": null,
+      "IsNew": 0,
+      "SortOrder": 2,
+      "IsActive": 1
+    },
+    {
+      "MenuID": "912faf15-e1c4-11f1-904e-002b67aa92f3",
+      "Title": "Мои разряды",
+      "Icon": "ribbon-outline",
+      "BadgeText": null,
+      "IsNew": 0,
+      "SortOrder": 3,
+      "IsActive": 1
+    },
+    {
+      "MenuID": "912faf86-e1c4-11f1-904e-002b67aa92f3",
+      "Title": "Промокоды и акции",
+      "Icon": "ticket-outline",
+      "BadgeText": null,
+      "IsNew": 0,
+      "SortOrder": 4,
+      "IsActive": 1
+    },
+    {
+      "MenuID": "912fafd5-e1c4-11f1-904e-002b67aa92f3",
+      "Title": "Мои скидки",
+      "Icon": "pricetag-outline",
+      "BadgeText": "1",
+      "IsNew": 0,
+      "SortOrder": 5,
+      "IsActive": 1
+    },
+    {
+      "MenuID": "912fb026-e1c4-11f1-904e-002b67aa92f3",
+      "Title": "Семейный счёт",
+      "Icon": "people-outline",
+      "BadgeText": null,
+      "IsNew": 1,
+      "SortOrder": 6,
+      "IsActive": 1
+    },
+    {
+      "MenuID": "912fb09b-e1c4-11f1-904e-002b67aa92f3",
+      "Title": "Витрина предложений",
+      "Icon": "storefront-outline",
+      "BadgeText": null,
+      "IsNew": 1,
+      "SortOrder": 7,
+      "IsActive": 1
+    },
+    {
+      "MenuID": "912fb0e6-e1c4-11f1-904e-002b67aa92f3",
+      "Title": "Список сравнения",
+      "Icon": "git-compare-outline",
+      "BadgeText": null,
+      "IsNew": 0,
+      "SortOrder": 8,
+      "IsActive": 1
+    },
+    {
+      "MenuID": "912fb12d-e1c4-11f1-904e-002b67aa92f3",
+      "Title": "Избранное",
+      "Icon": "heart-outline",
+      "BadgeText": null,
+      "IsNew": 0,
+      "SortOrder": 9,
+      "IsActive": 1
+    },
+    {
+      "MenuID": "912fb172-e1c4-11f1-904e-002b67aa92f3",
+      "Title": "Мои магазины",
+      "Icon": "storefront-outline",
+      "BadgeText": null,
+      "IsNew": 0,
+      "SortOrder": 10,
+      "IsActive": 1
+    },
+    {
+      "MenuID": "912fb1b8-e1c4-11f1-904e-002b67aa92f3",
+      "Title": "Адреса доставки",
+      "Icon": "location-outline",
+      "BadgeText": null,
+      "IsNew": 0,
+      "SortOrder": 11,
+      "IsActive": 1
+    },
+    {
+      "MenuID": "912fb1fe-e1c4-11f1-904e-002b67aa92f3",
+      "Title": "История просмотров",
+      "Icon": "time-outline",
+      "BadgeText": null,
+      "IsNew": 0,
+      "SortOrder": 12,
+      "IsActive": 1
+    },
+    {
+      "MenuID": "912fb28d-e1c4-11f1-904e-002b67aa92f3",
+      "Title": "Управление подписками",
+      "Icon": "settings-outline",
+      "BadgeText": null,
+      "IsNew": 0,
+      "SortOrder": 13,
+      "IsActive": 1
+    },
+    {
+      "MenuID": "912fb2dc-e1c4-11f1-904e-002b67aa92f3",
+      "Title": "Пригласи друга",
+      "Icon": "person-add-outline",
+      "BadgeText": null,
+      "IsNew": 1,
+      "SortOrder": 14,
+      "IsActive": 1
+    }
+  ],
+  "system_key": [
+    {
+      "ID": 1,
+      "ParentID": 0,
+      "CodeKey": "ORDER_STATUS",
+      "CodeValue": "0",
+      "Description": "Статус заказа",
+      "SortOrder": 0,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 2,
+      "ParentID": 1,
+      "CodeKey": "ORDER_STATUS_1",
+      "CodeValue": "1",
+      "Description": "Создан",
+      "SortOrder": 1,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 3,
+      "ParentID": 1,
+      "CodeKey": "ORDER_STATUS_2",
+      "CodeValue": "2",
+      "Description": "В пути",
+      "SortOrder": 2,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 4,
+      "ParentID": 1,
+      "CodeKey": "ORDER_STATUS_3",
+      "CodeValue": "3",
+      "Description": "Выполнен",
+      "SortOrder": 3,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 5,
+      "ParentID": 1,
+      "CodeKey": "ORDER_STATUS_4",
+      "CodeValue": "4",
+      "Description": "Отменён",
+      "SortOrder": 4,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 10,
+      "ParentID": 0,
+      "CodeKey": "PAYMENT_TYPE",
+      "CodeValue": "0",
+      "Description": "Способ оплаты",
+      "SortOrder": 0,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 11,
+      "ParentID": 10,
+      "CodeKey": "PAYMENT_TYPE_SBP",
+      "CodeValue": "СБП",
+      "Description": "СБП",
+      "SortOrder": 1,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 12,
+      "ParentID": 10,
+      "CodeKey": "PAYMENT_TYPE_SBERPAY",
+      "CodeValue": "SberPay",
+      "Description": "SberPay",
+      "SortOrder": 2,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 13,
+      "ParentID": 10,
+      "CodeKey": "PAYMENT_TYPE_CARD",
+      "CodeValue": "Картой",
+      "Description": "Картой",
+      "SortOrder": 3,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 14,
+      "ParentID": 10,
+      "CodeKey": "PAYMENT_TYPE_CASH",
+      "CodeValue": "При получении",
+      "Description": "При получении",
+      "SortOrder": 4,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 20,
+      "ParentID": 0,
+      "CodeKey": "DELIVERY_TYPE",
+      "CodeValue": "0",
+      "Description": "Способ получения",
+      "SortOrder": 0,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 21,
+      "ParentID": 20,
+      "CodeKey": "DELIVERY_TYPE_PICKUP",
+      "CodeValue": "pickup",
+      "Description": "Самовывоз",
+      "SortOrder": 1,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 22,
+      "ParentID": 20,
+      "CodeKey": "DELIVERY_TYPE_DELIVERY",
+      "CodeValue": "delivery",
+      "Description": "Доставка",
+      "SortOrder": 2,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 30,
+      "ParentID": 0,
+      "CodeKey": "POINT_TYPE",
+      "CodeValue": "0",
+      "Description": "Тип пункта выдачи",
+      "SortOrder": 0,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 31,
+      "ParentID": 30,
+      "CodeKey": "POINT_TYPE_STORE",
+      "CodeValue": "store",
+      "Description": "Магазин",
+      "SortOrder": 1,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 32,
+      "ParentID": 30,
+      "CodeKey": "POINT_TYPE_PARTNER",
+      "CodeValue": "partner",
+      "Description": "Партнер",
+      "SortOrder": 2,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 33,
+      "ParentID": 30,
+      "CodeKey": "POINT_TYPE_LOCKER",
+      "CodeValue": "locker",
+      "Description": "Постамат",
+      "SortOrder": 3,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 40,
+      "ParentID": 0,
+      "CodeKey": "SEX_TYPE",
+      "CodeValue": "0",
+      "Description": "Пол",
+      "SortOrder": 0,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 41,
+      "ParentID": 40,
+      "CodeKey": "SEX_TYPE_MALE",
+      "CodeValue": "1",
+      "Description": "Мужской",
+      "SortOrder": 1,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 42,
+      "ParentID": 40,
+      "CodeKey": "SEX_TYPE_FEMALE",
+      "CodeValue": "0",
+      "Description": "Женский",
+      "SortOrder": 2,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 50,
+      "ParentID": 0,
+      "CodeKey": "MEMBERSHIP_RANK",
+      "CodeValue": "0",
+      "Description": "Уровень участия",
+      "SortOrder": 0,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 51,
+      "ParentID": 50,
+      "CodeKey": "MEMBERSHIP_RANK_NORMAL",
+      "CodeValue": "1",
+      "Description": "Стандартный",
+      "SortOrder": 1,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 52,
+      "ParentID": 50,
+      "CodeKey": "MEMBERSHIP_RANK_GOLD",
+      "CodeValue": "2",
+      "Description": "Золотой",
+      "SortOrder": 2,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 53,
+      "ParentID": 50,
+      "CodeKey": "MEMBERSHIP_RANK_VIP",
+      "CodeValue": "3",
+      "Description": "VIP",
+      "SortOrder": 3,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 60,
+      "ParentID": 0,
+      "CodeKey": "BANNER_TYPE",
+      "CodeValue": "0",
+      "Description": "Тип баннера",
+      "SortOrder": 0,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 61,
+      "ParentID": 60,
+      "CodeKey": "BANNER_TYPE_MAIN",
+      "CodeValue": "1",
+      "Description": "Главный",
+      "SortOrder": 1,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 62,
+      "ParentID": 60,
+      "CodeKey": "BANNER_TYPE_DISCOUNT",
+      "CodeValue": "2",
+      "Description": "Скидочный",
+      "SortOrder": 2,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 63,
+      "ParentID": 60,
+      "CodeKey": "BANNER_TYPE_SINGLE",
+      "CodeValue": "3",
+      "Description": "Одиночный",
+      "SortOrder": 3,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 70,
+      "ParentID": 0,
+      "CodeKey": "SECTION_TYPE",
+      "CodeValue": "0",
+      "Description": "Тип секции",
+      "SortOrder": 0,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 71,
+      "ParentID": 70,
+      "CodeKey": "SECTION_TYPE_SERVICE",
+      "CodeValue": "service",
+      "Description": "Сервис",
+      "SortOrder": 1,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 72,
+      "ParentID": 70,
+      "CodeKey": "SECTION_TYPE_GENDER",
+      "CodeValue": "gender",
+      "Description": "Пол",
+      "SortOrder": 2,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 73,
+      "ParentID": 70,
+      "CodeKey": "SECTION_TYPE_CATEGORY",
+      "CodeValue": "category",
+      "Description": "Категория",
+      "SortOrder": 3,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 74,
+      "ParentID": 70,
+      "CodeKey": "SECTION_TYPE_SPORT",
+      "CodeValue": "sport",
+      "Description": "Вид спорта",
+      "SortOrder": 4,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 80,
+      "ParentID": 0,
+      "CodeKey": "FILE_TYPE",
+      "CodeValue": "0",
+      "Description": "Тип файла",
+      "SortOrder": 0,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 81,
+      "ParentID": 80,
+      "CodeKey": "FILE_TYPE_PNG",
+      "CodeValue": ".png",
+      "Description": "PNG",
+      "SortOrder": 1,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 82,
+      "ParentID": 80,
+      "CodeKey": "FILE_TYPE_JPG",
+      "CodeValue": ".jpg",
+      "Description": "JPG",
+      "SortOrder": 2,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 83,
+      "ParentID": 80,
+      "CodeKey": "FILE_TYPE_SVG",
+      "CodeValue": ".svg",
+      "Description": "SVG",
+      "SortOrder": 3,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 90,
+      "ParentID": 0,
+      "CodeKey": "SORT_TYPE",
+      "CodeValue": "0",
+      "Description": "Сортировка",
+      "SortOrder": 0,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 100,
+      "ParentID": 0,
+      "CodeKey": "QUICK_FILTER",
+      "CodeValue": "0",
+      "Description": "Быстрые фильтры",
+      "SortOrder": 0,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 110,
+      "ParentID": 0,
+      "CodeKey": "MATERIAL",
+      "CodeValue": "0",
+      "Description": "Материал верха",
+      "SortOrder": 0,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 120,
+      "ParentID": 0,
+      "CodeKey": "FASTENER",
+      "CodeValue": "0",
+      "Description": "Застежка",
+      "SortOrder": 0,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 130,
+      "ParentID": 0,
+      "CodeKey": "PRONATION",
+      "CodeValue": "0",
+      "Description": "Тип пронации",
+      "SortOrder": 0,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 140,
+      "ParentID": 0,
+      "CodeKey": "TRAINING",
+      "CodeValue": "0",
+      "Description": "Тип тренировки",
+      "SortOrder": 0,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 144,
+      "ParentID": 90,
+      "CodeKey": "SORT_NEWEST",
+      "CodeValue": "newest",
+      "Description": "По новизне",
+      "SortOrder": 1,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 145,
+      "ParentID": 90,
+      "CodeKey": "SORT_PRICE_ASC",
+      "CodeValue": "price_asc",
+      "Description": "Сначала дешевле",
+      "SortOrder": 2,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 146,
+      "ParentID": 90,
+      "CodeKey": "SORT_PRICE_DESC",
+      "CodeValue": "price_desc",
+      "Description": "Сначала дороже",
+      "SortOrder": 3,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 147,
+      "ParentID": 90,
+      "CodeKey": "SORT_DISCOUNT",
+      "CodeValue": "discount_desc",
+      "Description": "По размеру скидки",
+      "SortOrder": 4,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 148,
+      "ParentID": 90,
+      "CodeKey": "SORT_NAME_ASC",
+      "CodeValue": "name_asc",
+      "Description": "По названию (А-Я)",
+      "SortOrder": 5,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 149,
+      "ParentID": 100,
+      "CodeKey": "QUICK_SALE",
+      "CodeValue": "ONLY_SALE",
+      "Description": "Со скидкой",
+      "SortOrder": 1,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 150,
+      "ParentID": 100,
+      "CodeKey": "QUICK_NEW",
+      "CodeValue": "IS_NEW",
+      "Description": "Новинки",
+      "SortOrder": 2,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 151,
+      "ParentID": 100,
+      "CodeKey": "QUICK_PRICE_5000",
+      "CodeValue": "FILTER_PRICE",
+      "Description": "До 5 000 ₽",
+      "SortOrder": 3,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 152,
+      "ParentID": 100,
+      "CodeKey": "QUICK_BEST_PRICE",
+      "CodeValue": "BEST_PRICE",
+      "Description": "Лучшая цена",
+      "SortOrder": 4,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 153,
+      "ParentID": 300,
+      "CodeKey": "sizes",
+      "CodeValue": "150",
+      "Description": "Размер",
+      "SortOrder": 1,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 154,
+      "ParentID": 300,
+      "CodeKey": "sportType",
+      "CodeValue": "160",
+      "Description": "Вид спорта",
+      "SortOrder": 2,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 155,
+      "ParentID": 300,
+      "CodeKey": "season",
+      "CodeValue": "170",
+      "Description": "Сезон",
+      "SortOrder": 3,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 156,
+      "ParentID": 300,
+      "CodeKey": "fastener",
+      "CodeValue": "120",
+      "Description": "Застежка",
+      "SortOrder": 4,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 157,
+      "ParentID": 300,
+      "CodeKey": "material",
+      "CodeValue": "110",
+      "Description": "Материал верха",
+      "SortOrder": 5,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 158,
+      "ParentID": 300,
+      "CodeKey": "pronation",
+      "CodeValue": "130",
+      "Description": "Пронация",
+      "SortOrder": 6,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 159,
+      "ParentID": 300,
+      "CodeKey": "training",
+      "CodeValue": "140",
+      "Description": "Тип тренировки",
+      "SortOrder": 7,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 160,
+      "ParentID": 300,
+      "CodeKey": "waterProtection",
+      "CodeValue": "180",
+      "Description": "Защита от влаги",
+      "SortOrder": 8,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 161,
+      "ParentID": 300,
+      "CodeKey": "insulation",
+      "CodeValue": "190",
+      "Description": "Утеплитель",
+      "SortOrder": 9,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 162,
+      "ParentID": 300,
+      "CodeKey": "shoeWidth",
+      "CodeValue": "200",
+      "Description": "Полнота",
+      "SortOrder": 10,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 163,
+      "ParentID": 300,
+      "CodeKey": "soleColor",
+      "CodeValue": "210",
+      "Description": "Цвет подошвы",
+      "SortOrder": 11,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 164,
+      "ParentID": 300,
+      "CodeKey": "technologies",
+      "CodeValue": "220",
+      "Description": "Технологии",
+      "SortOrder": 12,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 165,
+      "ParentID": 310,
+      "CodeKey": "FLAG_SALE",
+      "CodeValue": "onlySale",
+      "Description": "Товары со скидкой",
+      "SortOrder": 1,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 166,
+      "ParentID": 310,
+      "CodeKey": "FLAG_BEST_PRICE",
+      "CodeValue": "isBestPrice",
+      "Description": "Лучшая цена",
+      "SortOrder": 2,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 167,
+      "ParentID": 310,
+      "CodeKey": "FLAG_NEW",
+      "CodeValue": "isNew",
+      "Description": "Новинка",
+      "SortOrder": 3,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 168,
+      "ParentID": 310,
+      "CodeKey": "FLAG_COMING_SOON",
+      "CodeValue": "isComingSoon",
+      "Description": "Скоро в продаже",
+      "SortOrder": 4,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 169,
+      "ParentID": 310,
+      "CodeKey": "FLAG_EXCLUSIVE",
+      "CodeValue": "isExclusive",
+      "Description": "Эксклюзив",
+      "SortOrder": 5,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 170,
+      "ParentID": 310,
+      "CodeKey": "FLAG_PREMIUM",
+      "CodeValue": "isPremium",
+      "Description": "Премиум",
+      "SortOrder": 6,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 171,
+      "ParentID": 310,
+      "CodeKey": "FLAG_ECO",
+      "CodeValue": "isEco",
+      "Description": "Эко-товары",
+      "SortOrder": 7,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 172,
+      "ParentID": 310,
+      "CodeKey": "FLAG_BAREFOOT",
+      "CodeValue": "isBarefoot",
+      "Description": "Босоногая обувь",
+      "SortOrder": 8,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 173,
+      "ParentID": 320,
+      "CodeKey": "GENDER_MEN",
+      "CodeValue": "1",
+      "Description": "Мужчинам",
+      "SortOrder": 1,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 174,
+      "ParentID": 320,
+      "CodeKey": "GENDER_WOMEN",
+      "CodeValue": "2",
+      "Description": "Женщинам",
+      "SortOrder": 2,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 175,
+      "ParentID": 320,
+      "CodeKey": "GENDER_UNISEX",
+      "CodeValue": "3",
+      "Description": "Унисекс",
+      "SortOrder": 3,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 176,
+      "ParentID": 110,
+      "CodeKey": "MAT_TEXTILE",
+      "CodeValue": "Текстиль",
+      "Description": "Текстиль",
+      "SortOrder": 1,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 177,
+      "ParentID": 110,
+      "CodeKey": "MAT_LEATHER",
+      "CodeValue": "Натуральная кожа",
+      "Description": "Натуральная кожа",
+      "SortOrder": 2,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 178,
+      "ParentID": 110,
+      "CodeKey": "MAT_SYNTHETIC",
+      "CodeValue": "Синтетика",
+      "Description": "Синтетика",
+      "SortOrder": 3,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 179,
+      "ParentID": 110,
+      "CodeKey": "MAT_MESH",
+      "CodeValue": "Сетка",
+      "Description": "Сетка",
+      "SortOrder": 4,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 180,
+      "ParentID": 120,
+      "CodeKey": "FAST_LACES",
+      "CodeValue": "Шнурки",
+      "Description": "Шнурки",
+      "SortOrder": 1,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 181,
+      "ParentID": 120,
+      "CodeKey": "FAST_VELCRO",
+      "CodeValue": "Липучка",
+      "Description": "Липучка",
+      "SortOrder": 2,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 182,
+      "ParentID": 120,
+      "CodeKey": "FAST_NONE",
+      "CodeValue": "Без застежки",
+      "Description": "Без застежки",
+      "SortOrder": 3,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 183,
+      "ParentID": 120,
+      "CodeKey": "FAST_ZIPPER",
+      "CodeValue": "Молния",
+      "Description": "Молния",
+      "SortOrder": 4,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 184,
+      "ParentID": 130,
+      "CodeKey": "PRON_NEUTRAL",
+      "CodeValue": "Нейтральная",
+      "Description": "Нейтральная",
+      "SortOrder": 1,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 185,
+      "ParentID": 130,
+      "CodeKey": "PRON_HYPER",
+      "CodeValue": "Гиперпронация",
+      "Description": "Гиперпронация",
+      "SortOrder": 2,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 186,
+      "ParentID": 130,
+      "CodeKey": "PRON_HYPO",
+      "CodeValue": "Гипопронация",
+      "Description": "Гипопронация",
+      "SortOrder": 3,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 187,
+      "ParentID": 140,
+      "CodeKey": "TRN_ROAD",
+      "CodeValue": "Бег по асфальту",
+      "Description": "Бег по асфальту",
+      "SortOrder": 1,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 188,
+      "ParentID": 140,
+      "CodeKey": "TRN_TRAIL",
+      "CodeValue": "Бег по бездорожью",
+      "Description": "Бег по бездорожью",
+      "SortOrder": 2,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 189,
+      "ParentID": 140,
+      "CodeKey": "TRN_GYM",
+      "CodeValue": "Тренажерный зал",
+      "Description": "Тренажерный зал",
+      "SortOrder": 3,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 190,
+      "ParentID": 150,
+      "CodeKey": "SIZE_38",
+      "CodeValue": "38",
+      "Description": "38",
+      "SortOrder": 1,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 191,
+      "ParentID": 150,
+      "CodeKey": "SIZE_39",
+      "CodeValue": "39",
+      "Description": "39",
+      "SortOrder": 2,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 192,
+      "ParentID": 150,
+      "CodeKey": "SIZE_40",
+      "CodeValue": "40",
+      "Description": "40",
+      "SortOrder": 3,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 193,
+      "ParentID": 150,
+      "CodeKey": "SIZE_41",
+      "CodeValue": "41",
+      "Description": "41",
+      "SortOrder": 4,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 194,
+      "ParentID": 150,
+      "CodeKey": "SIZE_42",
+      "CodeValue": "42",
+      "Description": "42",
+      "SortOrder": 5,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 195,
+      "ParentID": 150,
+      "CodeKey": "SIZE_43",
+      "CodeValue": "43",
+      "Description": "43",
+      "SortOrder": 6,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 196,
+      "ParentID": 150,
+      "CodeKey": "SIZE_44",
+      "CodeValue": "44",
+      "Description": "44",
+      "SortOrder": 7,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 197,
+      "ParentID": 160,
+      "CodeKey": "SPORT_RUN",
+      "CodeValue": "Бег",
+      "Description": "Бег",
+      "SortOrder": 1,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 198,
+      "ParentID": 160,
+      "CodeKey": "SPORT_FITNESS",
+      "CodeValue": "Фитнес",
+      "Description": "Фитнес",
+      "SortOrder": 2,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 199,
+      "ParentID": 160,
+      "CodeKey": "SPORT_FOOTBALL",
+      "CodeValue": "Футбол",
+      "Description": "Футбол",
+      "SortOrder": 3,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 200,
+      "ParentID": 160,
+      "CodeKey": "SPORT_OUTDOOR",
+      "CodeValue": "Туризм",
+      "Description": "Туризм",
+      "SortOrder": 4,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 201,
+      "ParentID": 160,
+      "CodeKey": "SPORT_CASUAL",
+      "CodeValue": "Спортстиль",
+      "Description": "Спортстиль",
+      "SortOrder": 5,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 202,
+      "ParentID": 170,
+      "CodeKey": "SEASON_SUMMER",
+      "CodeValue": "Лето",
+      "Description": "Лето",
+      "SortOrder": 1,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 203,
+      "ParentID": 170,
+      "CodeKey": "SEASON_DEMI",
+      "CodeValue": "Демисезон",
+      "Description": "Демисезон",
+      "SortOrder": 2,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 204,
+      "ParentID": 170,
+      "CodeKey": "SEASON_WINTER",
+      "CodeValue": "Зима",
+      "Description": "Зима",
+      "SortOrder": 3,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 205,
+      "ParentID": 170,
+      "CodeKey": "SEASON_ALL",
+      "CodeValue": "Всесезонный",
+      "Description": "Всесезонный",
+      "SortOrder": 4,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 206,
+      "ParentID": 180,
+      "CodeKey": "WP_MEMBRANE",
+      "CodeValue": "Мембрана",
+      "Description": "Мембрана",
+      "SortOrder": 1,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 207,
+      "ParentID": 180,
+      "CodeKey": "WP_REPEL",
+      "CodeValue": "Водоотталкивающая пропитка",
+      "Description": "Водоотталкивающая пропитка",
+      "SortOrder": 2,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 208,
+      "ParentID": 180,
+      "CodeKey": "WP_NONE",
+      "CodeValue": "Отсутствует",
+      "Description": "Отсутствует",
+      "SortOrder": 3,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 209,
+      "ParentID": 190,
+      "CodeKey": "INS_NONE",
+      "CodeValue": "Без утеплителя",
+      "Description": "Без утеплителя",
+      "SortOrder": 1,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 210,
+      "ParentID": 190,
+      "CodeKey": "INS_FLEECE",
+      "CodeValue": "Флис",
+      "Description": "Флис",
+      "SortOrder": 2,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 211,
+      "ParentID": 190,
+      "CodeKey": "INS_SYNTH",
+      "CodeValue": "Синтепон",
+      "Description": "Синтепон",
+      "SortOrder": 3,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 212,
+      "ParentID": 200,
+      "CodeKey": "WIDTH_STD",
+      "CodeValue": "Стандартная",
+      "Description": "Стандартная",
+      "SortOrder": 1,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 213,
+      "ParentID": 200,
+      "CodeKey": "WIDTH_WIDE",
+      "CodeValue": "Широкая",
+      "Description": "Широкая",
+      "SortOrder": 2,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 214,
+      "ParentID": 210,
+      "CodeKey": "SOLE_WHITE",
+      "CodeValue": "Белый",
+      "Description": "Белый",
+      "SortOrder": 1,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 215,
+      "ParentID": 210,
+      "CodeKey": "SOLE_BLACK",
+      "CodeValue": "Черный",
+      "Description": "Черный",
+      "SortOrder": 2,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 216,
+      "ParentID": 210,
+      "CodeKey": "SOLE_GUM",
+      "CodeValue": "Бежевый",
+      "Description": "Бежевый",
+      "SortOrder": 3,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 217,
+      "ParentID": 220,
+      "CodeKey": "TECH_GORETEX",
+      "CodeValue": "GORE-TEX",
+      "Description": "GORE-TEX",
+      "SortOrder": 1,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 218,
+      "ParentID": 220,
+      "CodeKey": "TECH_EVA",
+      "CodeValue": "EVA",
+      "Description": "EVA",
+      "SortOrder": 2,
+      "IsDelete": 0,
+      "DossierCatID": null
+    },
+    {
+      "ID": 219,
+      "ParentID": 220,
+      "CodeKey": "TECH_ORTHO",
+      "CodeValue": "OrthoLite",
+      "Description": "OrthoLite",
+      "SortOrder": 3,
+      "IsDelete": 0,
+      "DossierCatID": null
+    }
+  ],
+  "users": [
+    {
+      "UserID": "1a696152-e03d-11f1-a297-002b67aa92f3",
+      "FullName": "Linh Pham Updated",
+      "UserName": null,
+      "Password": "mock",
+      "Email": "test@sportmaster.com",
+      "Phone": "0999999999",
+      "BonusPoints": 0,
+      "Address": null,
+      "Sex": 1,
+      "UpdateDate": "2026-11-18T17:08:12.000Z",
+      "CreatedDate": "2026-11-14T22:07:26.000Z",
+      "MembershipRank": 1
+    },
+    {
+      "UserID": "u1111111-1111-1111-1111-111111111111",
+      "FullName": "ЛИНЬ",
+      "UserName": "linhpham",
+      "Password": "mock",
+      "Email": "lpham342002@gmail.com",
+      "Phone": "+79099089012",
+      "BonusPoints": 0,
+      "Address": "Томск, Буяновский переулок, 3А",
+      "Sex": 0,
+      "UpdateDate": null,
+      "CreatedDate": "2026-11-14T21:35:41.000Z",
+      "MembershipRank": 2
+    }
+  ]
+}
